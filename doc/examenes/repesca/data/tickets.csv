@@ -1,0 +1,1501 @@
+cliente,supermercado,provincia,fecha_hora,lineas
+C8014,Girasol,Jaén,02/01/2025 11:57,Pechuga de pollo:2:5.14|Galletas:1:1.63|Pan de molde:1:1.57
+C3908,Marisma,Cádiz,02/01/2025 12:41,Leche:1:0.90|Pan de molde:2:1.61
+C6120,Girasol,Sevilla,02/01/2025 17:41,Agua mineral:2:0.53|Huevos:2:2.13|Atún en lata:2:2.66|Garbanzos:2:1.08|Galletas:2:1.63
+C2835,Marisma,Cádiz,03/01/2025 12:40,Huevos:1:2.30|Pan de molde:2:1.61|Leche:1:0.90|Yogur natural:2:1.45
+C9541,Girasol,Córdoba,03/01/2025 19:44,Yogur natural:1:1.26|Huevos:3:2.13|Atún en lata:2:2.66
+C1790,Marisma,Cádiz,03/01/2025 20:26,Jamón cocido:1:2.42|Pan de molde:1:1.61|Atún en lata:3:3.06|Leche:1:0.90|Plátanos:3:1.78
+C6220,Alameda,Granada,04/01/2025 11:36,Manzanas:2:2.12|Macarrones:1:1.09|Yogur natural:1:1.43
+C7126,Olivar,Córdoba,04/01/2025 12:15,Pan de molde:1:1.83|Tomate frito:2:0.87
+C2835,Girasol,Córdoba,04/01/2025 13:13,Galletas:1:1.63|Agua mineral:1:0.53|Leche:2:0.89
+C5923,Girasol,Córdoba,05/01/2025 11:29,Agua mineral:3:0.53|Leche:2:0.89|Tomate frito:3:0.68
+C2564,Alameda,Huelva,05/01/2025 18:28,Jamón cocido:1:2.64
+C6027,Trébol,Sevilla,05/01/2025 18:38,Aceite de oliva:1:10.40|Café molido:1:4.51|Huevos:3:2.95
+C4768,Girasol,Almería,05/01/2025 18:44,Plátanos:1:1.65|Leche:2:0.89|Galletas:4:1.63|Tomate frito:1:0.68|Huevos:4:2.13|Atún en lata:1:2.66
+C9541,Girasol,Córdoba,05/01/2025 19:35,Yogur natural:1:1.26|Pan de molde:2:1.57|Aceite de oliva:2:6.88|Agua mineral:2:0.53|Macarrones:1:0.99|Atún en lata:4:2.66
+C9613,Alameda,Granada,06/01/2025 10:51,Queso curado:1:5.63
+C7086,Trébol,Sevilla,06/01/2025 14:09,Plátanos:1:2.32|Huevos:1:2.95
+C9084,Alameda,Cádiz,06/01/2025 21:15,Tomate frito:1:0.90|Manzanas:2:2.12
+C1712,Levante,Málaga,07/01/2025 10:21,Jamón cocido:2:3.13|Leche:1:1.03
+C1712,Girasol,Almería,07/01/2025 13:40,Macarrones:3:0.99|Tomate frito:1:0.68|Yogur natural:1:1.26
+C7397,Levante,Almería,07/01/2025 16:18,Atún en lata:1:3.37|Aceite de oliva:1:8.44|Galletas:1:2.10|Agua mineral:1:0.68
+C2391,Marisma,Huelva,07/01/2025 18:56,Jamón cocido:2:2.42|Leche:3:0.90|Agua mineral:4:0.58
+C5086,Alameda,Sevilla,08/01/2025 13:21,Tomate frito:3:0.90|Aceite de oliva:1:8.11|Atún en lata:1:3.43|Café molido:1:3.31|Papel higiénico:2:4.42
+C5164,Trébol,Málaga,08/01/2025 20:41,Queso curado:1:7.16|Huevos:6:2.95|Chocolate:1:2.26|Jamón cocido:2:3.43
+C1505,Trébol,Málaga,09/01/2025 10:17,Jamón cocido:2:3.43|Huevos:1:2.95|Pechuga de pollo:4:7.55|Plátanos:2:2.32|Leche:3:1.25
+C6943,Olivar,Granada,09/01/2025 19:15,Café molido:2:3.70|Yogur natural:1:1.54
+C2634,Marisma,Sevilla,10/01/2025 10:37,Huevos:2:2.30
+C4748,Olivar,Granada,10/01/2025 14:07,Huevos:3:2.66|Queso curado:1:5.90|Chocolate:2:1.79|Arroz:3:1.34|Agua mineral:1:0.60
+C3507,Trébol,Málaga,10/01/2025 17:04,Leche:1:1.25|Huevos:2:2.95|Chocolate:2:2.26
+C2755,Girasol,Almería,10/01/2025 18:25,Pizza congelada:3:2.67|Leche:2:0.89
+C5090,Alameda,Granada,10/01/2025 20:34,Zumo de naranja:1:2.18|Yogur natural:3:1.43|Macarrones:2:1.09|Pan de molde:1:1.67
+C3953,Alameda,Cádiz,10/01/2025 21:19,Leche:2:0.91|Jamón cocido:2:2.64|Zumo de naranja:1:2.18|Plátanos:1:2.12|Huevos:1:2.48|Detergente:3:8.51
+C1329,Marisma,Sevilla,11/01/2025 10:06,Plátanos:3:1.78|Leche:1:0.90|Atún en lata:2:3.06
+C3975,Alameda,Cádiz,11/01/2025 21:57,Arroz:1:1.30|Yogur natural:2:1.43|Café molido:1:3.31|Jamón cocido:2:2.64
+C8744,Girasol,Córdoba,12/01/2025 10:52,Plátanos:1:1.65|Tomate frito:1:0.68|Macarrones:2:0.99|Huevos:1:2.13
+C5490,Levante,Granada,12/01/2025 14:17,Jamón cocido:4:3.13|Plátanos:1:2.21|Galletas:1:2.10|Queso curado:1:6.16
+C7387,Olivar,Córdoba,12/01/2025 20:25,Aceite de oliva:1:8.28|Pan de molde:1:1.83|Yogur natural:2:1.54|Garbanzos:3:1.31|Chocolate:1:1.79
+C1160,Levante,Almería,13/01/2025 09:38,Zumo de naranja:1:2.53|Manzanas:2:2.46|Jamón cocido:4:3.13|Queso curado:1:6.16|Aceite de oliva:2:8.44
+C2817,Alameda,Huelva,13/01/2025 09:52,Agua mineral:1:0.57
+C4408,Levante,Almería,13/01/2025 20:27,Gazpacho:1:2.83
+C5697,Olivar,Jaén,13/01/2025 20:33,Leche:3:0.96|Pan de molde:1:1.83
+C8452,Girasol,Jaén,14/01/2025 10:25,Arroz:4:1.16|Papel higiénico:2:3.83|Chocolate:1:1.45|Huevos:1:2.13|Galletas:2:1.63
+C1505,Olivar,Jaén,14/01/2025 19:34,Macarrones:3:1.17|Garbanzos:2:1.31|Yogur natural:2:1.54|Pizza congelada:3:3.35|Arroz:1:1.34
+C1721,Alameda,Granada,15/01/2025 13:17,Huevos:2:2.48|Tomate frito:2:0.90|Plátanos:1:2.12
+C5923,Girasol,Córdoba,15/01/2025 13:17,Pan de molde:1:1.57|Pechuga de pollo:1:5.14|Leche:1:0.89|Atún en lata:1:2.66|Pizza congelada:1:2.67|Huevos:2:2.13
+C3286,Girasol,Sevilla,15/01/2025 17:24,Pan de molde:2:1.57|Agua mineral:2:0.53|Leche:1:0.89
+C3953,Olivar,Córdoba,15/01/2025 20:12,Arroz:2:1.34|Agua mineral:1:0.60|Pizza congelada:1:3.35|Huevos:1:2.66|Leche:2:0.96
+C5743,Girasol,Almería,15/01/2025 21:36,Pan de molde:1:1.57|Yogur natural:1:1.26|Tomate frito:2:0.68|Pechuga de pollo:1:5.14|Leche:1:0.89|Zumo de naranja:1:1.87
+C5852,Levante,Málaga,16/01/2025 10:21,Macarrones:3:1.32|Leche:1:1.03|Detergente:1:9.73
+C6996,Marisma,Sevilla,16/01/2025 10:23,Yogur natural:1:1.45|Leche:6:0.90|Atún en lata:2:3.06
+C5576,Olivar,Córdoba,16/01/2025 11:03,Garbanzos:3:1.31|Pechuga de pollo:3:6.07|Pan de molde:2:1.83|Huevos:1:2.66|Queso curado:2:5.90|Detergente:1:8.55
+C2391,Alameda,Cádiz,16/01/2025 11:16,Salmón:1:9.73|Huevos:3:2.48
+C4074,Marisma,Cádiz,16/01/2025 19:42,Leche:1:0.90|Garbanzos:2:1.21|Aceite de oliva:1:7.38
+C5233,Girasol,Sevilla,16/01/2025 20:54,Yogur natural:1:1.26|Macarrones:1:0.99|Aceite de oliva:1:6.88|Galletas:2:1.63
+C1610,Alameda,Cádiz,16/01/2025 21:00,Agua mineral:1:0.57|Plátanos:1:2.12
+C1327,Levante,Almería,16/01/2025 21:28,Tomate frito:2:0.94|Atún en lata:1:3.37|Manzanas:2:2.46|Agua mineral:1:0.68
+C2131,Marisma,Cádiz,17/01/2025 12:56,Huevos:1:2.30|Agua mineral:1:0.58|Jamón cocido:1:2.42
+C3386,Olivar,Jaén,18/01/2025 10:01,Agua mineral:1:0.60|Macarrones:1:1.17|Huevos:2:2.66
+C7701,Levante,Málaga,18/01/2025 19:12,Tomate frito:1:0.94|Macarrones:1:1.32|Pan de molde:1:1.93|Agua mineral:2:0.68
+C1336,Girasol,Córdoba,18/01/2025 20:09,Aceite de oliva:1:6.88|Pan de molde:2:1.57
+C9981,Levante,Almería,20/01/2025 11:05,Atún en lata:2:3.37|Queso curado:1:6.16|Aceite de oliva:2:8.44|Plátanos:1:2.21
+C3029,Trébol,Sevilla,20/01/2025 12:04,Leche:1:1.25|Aceite de oliva:2:10.40|Detergente:1:10.55|Pan de molde:1:2.08|Huevos:3:2.95
+C7102,Marisma,Huelva,20/01/2025 12:23,Agua mineral:1:0.58|Zumo de naranja:2:2.13|Arroz:1:1.20|Atún en lata:1:3.06
+C1610,Marisma,Cádiz,20/01/2025 12:23,Yogur natural:1:1.45|Pan de molde:1:1.61|Agua mineral:1:0.58
+C8889,Marisma,Cádiz,20/01/2025 14:19,Leche:1:0.90|Atún en lata:1:3.06|Huevos:2:2.30|Pan de molde:1:1.61
+C8050,Alameda,Sevilla,20/01/2025 18:00,Plátanos:2:2.12|Tomate frito:3:0.90
+C9541,Levante,Málaga,20/01/2025 19:25,Leche:6:1.03|Plátanos:2:2.21|Jamón cocido:1:3.13|Galletas:2:2.10
+C7014,Levante,Almería,20/01/2025 20:00,Queso curado:1:6.16|Tomate frito:1:0.94|Atún en lata:2:3.37|Agua mineral:1:0.68
+C1160,Alameda,Cádiz,20/01/2025 20:11,Papel higiénico:1:4.42|Yogur natural:2:1.43|Café molido:1:3.31|Plátanos:1:2.12
+C4716,Girasol,Córdoba,21/01/2025 10:41,Garbanzos:2:1.08|Agua mineral:2:0.53|Leche:2:0.89|Arroz:3:1.16
+C1329,Trébol,Sevilla,21/01/2025 14:49,Leche:1:1.25|Aceite de oliva:3:10.40|Salmón:1:12.46|Huevos:2:2.95
+C3200,Alameda,Granada,21/01/2025 19:51,Leche:1:0.91|Huevos:1:2.48|Agua mineral:1:0.57|Atún en lata:4:3.43
+C6890,Girasol,Almería,21/01/2025 19:58,Pan de molde:2:1.57
+C9913,Levante,Granada,22/01/2025 11:14,Atún en lata:1:3.37|Queso curado:2:6.16|Tomate frito:2:0.94|Plátanos:3:2.21
+C6334,Levante,Granada,22/01/2025 12:16,Agua mineral:1:0.68|Galletas:2:2.10|Plátanos:1:2.21|Jamón cocido:2:3.13|Pan de molde:4:1.93
+C9678,Marisma,Cádiz,22/01/2025 12:28,Gazpacho:2:2.50|Leche:1:0.90|Agua mineral:1:0.58
+C9459,Girasol,Córdoba,22/01/2025 12:48,Zumo de naranja:2:1.87|Yogur natural:2:1.26|Leche:1:0.89|Galletas:1:1.63|Pan de molde:1:1.57
+C8014,Olivar,Jaén,23/01/2025 12:18,Yogur natural:1:1.54|Huevos:1:2.66|Garbanzos:1:1.31
+C4516,Trébol,Málaga,23/01/2025 12:44,Pechuga de pollo:2:7.55|Leche:1:1.25
+C1564,Olivar,Córdoba,23/01/2025 17:45,Leche:1:0.96|Huevos:3:2.66|Manzanas:1:2.27|Gazpacho:1:2.94|Pechuga de pollo:1:6.07
+C7387,Marisma,Cádiz,23/01/2025 18:10,Café molido:2:3.28|Aceite de oliva:3:7.38|Atún en lata:1:3.06|Yogur natural:2:1.45|Pizza congelada:1:2.83|Jamón cocido:1:2.42
+C8288,Olivar,Córdoba,23/01/2025 21:52,Chocolate:2:1.79|Pan de molde:2:1.83|Yogur natural:1:1.54|Aceite de oliva:2:8.28
+C6943,Girasol,Córdoba,24/01/2025 11:11,Galletas:3:1.63
+C9988,Olivar,Jaén,24/01/2025 11:46,Macarrones:2:1.17|Agua mineral:1:0.60|Leche:2:0.96|Manzanas:1:2.27|Pan de molde:2:1.83
+C1900,Girasol,Jaén,24/01/2025 14:10,Macarrones:1:0.99|Plátanos:1:1.65|Leche:6:0.89|Yogur natural:1:1.26
+C7131,Marisma,Huelva,24/01/2025 17:32,Pan de molde:1:1.61
+C5487,Olivar,Córdoba,25/01/2025 10:56,Macarrones:1:1.17|Huevos:1:2.66|Gazpacho:2:2.94|Agua mineral:1:0.60|Café molido:1:3.70|Yogur natural:1:1.54
+C4238,Marisma,Cádiz,25/01/2025 12:07,Plátanos:2:1.78|Arroz:2:1.20|Leche:1:0.90|Huevos:1:2.30
+C1712,Alameda,Sevilla,25/01/2025 14:58,Atún en lata:1:3.43|Leche:1:0.91|Café molido:1:3.31|Plátanos:1:2.12|Macarrones:3:1.09
+C3778,Olivar,Córdoba,25/01/2025 18:55,Aceite de oliva:1:8.28|Garbanzos:1:1.31|Tomate frito:2:0.87|Arroz:1:1.34|Pan de molde:1:1.83|Leche:1:0.96
+C3286,Levante,Málaga,25/01/2025 19:20,Tomate frito:3:0.94|Leche:2:1.03|Aceite de oliva:1:8.44
+C2817,Levante,Málaga,26/01/2025 09:24,Macarrones:2:1.32
+C7491,Alameda,Sevilla,26/01/2025 11:10,Tomate frito:1:0.90|Agua mineral:1:0.57|Detergente:2:8.51|Chocolate:1:1.59
+C1329,Alameda,Huelva,26/01/2025 12:51,Yogur natural:1:1.43|Jamón cocido:2:2.64|Manzanas:3:2.12|Tomate frito:1:0.90|Chocolate:3:1.59
+C7014,Olivar,Jaén,26/01/2025 16:50,Aceite de oliva:1:8.28|Huevos:1:2.66|Pizza congelada:3:3.35
+C5619,Girasol,Jaén,26/01/2025 19:46,Plátanos:1:1.65|Agua mineral:3:0.53|Garbanzos:2:1.08|Leche:2:0.89
+C1023,Alameda,Sevilla,27/01/2025 10:05,Yogur natural:2:1.43|Huevos:2:2.48|Macarrones:3:1.09
+C2391,Trébol,Sevilla,27/01/2025 10:55,Pizza congelada:1:3.91|Pan de molde:1:2.08|Huevos:1:2.95|Manzanas:1:2.57|Jamón cocido:2:3.43
+C6035,Girasol,Córdoba,27/01/2025 18:31,Arroz:2:1.16|Leche:1:0.89|Pan de molde:1:1.57|Papel higiénico:1:3.83
+C1030,Trébol,Málaga,27/01/2025 19:38,Chocolate:2:2.26|Queso curado:1:7.16
+C5256,Girasol,Jaén,27/01/2025 20:11,Macarrones:2:0.99|Galletas:1:1.63|Huevos:2:2.13|Papel higiénico:2:3.83|Tomate frito:2:0.68
+C8744,Alameda,Huelva,28/01/2025 12:44,Leche:1:0.91|Huevos:2:2.48|Atún en lata:2:3.43
+C5599,Girasol,Almería,28/01/2025 12:44,Leche:2:0.89|Atún en lata:3:2.66|Plátanos:1:1.65|Aceite de oliva:3:6.88
+C9442,Levante,Almería,28/01/2025 12:50,Leche:1:1.03|Queso curado:2:6.16|Manzanas:2:2.46|Jamón cocido:4:3.13
+C9586,Girasol,Córdoba,28/01/2025 15:17,Pechuga de pollo:1:5.14|Leche:1:0.89|Agua mineral:4:0.53
+C4544,Marisma,Sevilla,28/01/2025 16:31,Plátanos:1:1.78
+C9613,Girasol,Sevilla,28/01/2025 19:43,Plátanos:3:1.65|Galletas:1:1.63
+C6410,Marisma,Sevilla,28/01/2025 21:24,Yogur natural:2:1.45|Agua mineral:1:0.58|Huevos:1:2.30|Arroz:2:1.20
+C7900,Alameda,Huelva,29/01/2025 10:21,Yogur natural:1:1.43|Pan de molde:1:1.67|Papel higiénico:2:4.42|Huevos:1:2.48
+C1349,Alameda,Sevilla,29/01/2025 10:27,Agua mineral:1:0.57|Manzanas:2:2.12
+C9654,Girasol,Almería,29/01/2025 10:50,Garbanzos:2:1.08|Huevos:1:2.13|Atún en lata:1:2.66|Arroz:1:1.16
+C2875,Girasol,Jaén,29/01/2025 11:19,Papel higiénico:2:3.83
+C2523,Marisma,Cádiz,29/01/2025 15:33,Huevos:2:2.30|Agua mineral:1:0.58|Aceite de oliva:1:7.38|Leche:1:0.90
+C3128,Olivar,Córdoba,29/01/2025 17:44,Tomate frito:1:0.87|Yogur natural:1:1.54|Macarrones:2:1.17|Leche:1:0.96|Arroz:1:1.34
+C1411,Olivar,Granada,29/01/2025 20:34,Pan de molde:2:1.83|Yogur natural:1:1.54|Leche:1:0.96|Agua mineral:6:0.60
+C3243,Girasol,Córdoba,30/01/2025 12:14,Agua mineral:1:0.53|Huevos:1:2.13|Chocolate:1:1.45|Yogur natural:1:1.26|Galletas:3:1.63
+C3497,Alameda,Cádiz,30/01/2025 16:58,Tomate frito:2:0.90|Queso curado:1:5.63|Pechuga de pollo:2:5.77|Pan de molde:3:1.67
+C1564,Girasol,Jaén,30/01/2025 18:18,Atún en lata:3:2.66|Huevos:2:2.13|Chocolate:3:1.45
+C5743,Levante,Almería,30/01/2025 21:00,Galletas:2:2.10
+C2213,Marisma,Cádiz,31/01/2025 10:23,Zumo de naranja:1:2.13|Pan de molde:3:1.61|Huevos:1:2.30
+C7786,Girasol,Almería,31/01/2025 11:30,Chocolate:1:1.45|Pan de molde:2:1.57|Macarrones:1:0.99
+C4603,Alameda,Málaga,31/01/2025 14:31,Manzanas:1:2.12|Arroz:2:1.30|Tomate frito:1:0.90
+C1595,Girasol,Jaén,31/01/2025 17:29,Chocolate:1:1.45|Pan de molde:1:1.57|Garbanzos:3:1.08|Macarrones:1:0.99|Yogur natural:1:1.26|Leche:2:0.89
+C1721,Girasol,Córdoba,31/01/2025 18:36,Pan de molde:1:1.57|Agua mineral:1:0.53
+C3243,Girasol,Jaén,31/01/2025 19:43,Tomate frito:2:0.68|Pan de molde:2:1.57|Huevos:1:2.13|Leche:1:0.89
+C2875,Alameda,Sevilla,01/02/2025 09:16,Salmón:1:9.73|Leche:1:0.91|Plátanos:2:2.12
+C8889,Alameda,Granada,01/02/2025 12:16,Pechuga de pollo:3:5.77|Queso curado:1:5.63
+C2903,Levante,Almería,01/02/2025 14:55,Jamón cocido:1:3.13|Manzanas:1:2.46|Pan de molde:1:1.93
+C9988,Olivar,Jaén,01/02/2025 18:39,Agua mineral:1:0.60|Chocolate:2:1.79|Leche:3:0.96
+C2875,Girasol,Córdoba,01/02/2025 19:27,Macarrones:2:0.99|Arroz:1:1.16
+C2725,Alameda,Granada,02/02/2025 16:40,Café molido:3:3.31|Huevos:1:2.48|Macarrones:1:1.09|Arroz:1:1.30|Pechuga de pollo:1:5.77
+C5685,Olivar,Jaén,02/02/2025 18:09,Arroz:1:1.34|Huevos:1:2.66|Tomate frito:3:0.87
+C7131,Alameda,Sevilla,03/02/2025 09:02,Aceite de oliva:1:8.11|Huevos:1:2.48|Manzanas:4:2.12
+C8493,Alameda,Málaga,03/02/2025 11:31,Huevos:4:2.48|Chocolate:1:1.59|Agua mineral:2:0.57|Yogur natural:1:1.43
+C8148,Trébol,Málaga,03/02/2025 13:09,Pizza congelada:4:3.91|Huevos:2:2.95|Pan de molde:4:2.08
+C4122,Alameda,Cádiz,03/02/2025 18:06,Agua mineral:3:0.57|Jamón cocido:1:2.64|Plátanos:1:2.12
+C8182,Olivar,Córdoba,03/02/2025 18:10,Macarrones:3:1.17|Yogur natural:1:1.54|Queso curado:1:5.90|Huevos:1:2.66
+C5245,Girasol,Sevilla,03/02/2025 18:45,Pizza congelada:1:2.67|Huevos:1:2.13|Garbanzos:2:1.08|Galletas:2:1.63|Aceite de oliva:1:6.88|Pan de molde:1:1.57
+C1739,Olivar,Córdoba,03/02/2025 20:54,Agua mineral:1:0.60|Leche:2:0.96
+C7663,Marisma,Cádiz,04/02/2025 10:01,Jamón cocido:1:2.42|Zumo de naranja:1:2.13
+C8260,Olivar,Jaén,04/02/2025 11:45,Pizza congelada:1:3.35|Pan de molde:1:1.83|Agua mineral:2:0.60|Tomate frito:1:0.87
+C6035,Levante,Málaga,04/02/2025 11:52,Leche:1:1.03|Jamón cocido:1:3.13|Agua mineral:1:0.68|Macarrones:3:1.32
+C2213,Marisma,Cádiz,04/02/2025 11:56,Yogur natural:1:1.45
+C8665,Trébol,Sevilla,04/02/2025 17:15,Pechuga de pollo:1:7.55|Pizza congelada:1:3.91|Plátanos:2:2.32|Café molido:1:4.51
+C1929,Alameda,Sevilla,04/02/2025 19:54,Leche:6:0.91|Agua mineral:3:0.57|Jamón cocido:1:2.64|Pan de molde:1:1.67|Huevos:1:2.48|Manzanas:1:2.12
+C4258,Trébol,Málaga,05/02/2025 11:30,Huevos:1:2.95|Manzanas:1:2.57|Jamón cocido:1:3.43|Pechuga de pollo:3:7.55|Pan de molde:1:2.08|Pizza congelada:2:3.91
+C9654,Levante,Granada,05/02/2025 13:19,Tomate frito:2:0.94|Jamón cocido:2:3.13|Galletas:2:2.10|Pan de molde:4:1.93|Agua mineral:1:0.68|Aceite de oliva:1:8.44
+C8967,Girasol,Jaén,05/02/2025 14:08,Agua mineral:1:0.53|Pizza congelada:2:2.67|Chocolate:1:1.45|Arroz:2:1.16|Galletas:2:1.63|Plátanos:2:1.65
+C2963,Olivar,Granada,05/02/2025 18:59,Leche:1:0.96|Tomate frito:1:0.87
+C4238,Trébol,Málaga,06/02/2025 12:33,Aceite de oliva:1:10.40|Plátanos:4:2.32
+C3228,Marisma,Cádiz,06/02/2025 13:08,Pizza congelada:1:2.83|Huevos:2:2.30|Yogur natural:1:1.45
+C9701,Girasol,Córdoba,06/02/2025 13:36,Zumo de naranja:3:1.87|Chocolate:1:1.45|Pan de molde:1:1.57|Agua mineral:1:0.53|Yogur natural:1:1.26|Aceite de oliva:1:6.88
+C2059,Olivar,Jaén,06/02/2025 20:40,Aceite de oliva:1:8.28|Manzanas:1:2.27|Huevos:1:2.66|Chocolate:1:1.79|Garbanzos:4:1.31
+C2755,Marisma,Cádiz,07/02/2025 11:14,Leche:1:0.90|Huevos:1:2.30|Gazpacho:1:2.50|Arroz:2:1.20|Jamón cocido:1:2.42|Agua mineral:2:0.58
+C5490,Alameda,Málaga,07/02/2025 19:22,Macarrones:2:1.09|Yogur natural:1:1.43
+C7823,Trébol,Málaga,08/02/2025 11:09,Jamón cocido:2:3.43|Pan de molde:1:2.08|Aceite de oliva:2:10.40|Pechuga de pollo:1:7.55|Plátanos:1:2.32
+C5487,Girasol,Córdoba,08/02/2025 13:50,Yogur natural:3:1.26|Huevos:2:2.13
+C1349,Marisma,Huelva,08/02/2025 14:27,Café molido:1:3.28
+C8207,Levante,Almería,08/02/2025 18:04,Leche:1:1.03|Gazpacho:1:2.83|Plátanos:1:2.21|Galletas:3:2.10
+C4428,Marisma,Cádiz,09/02/2025 12:38,Huevos:3:2.30|Plátanos:3:1.78
+C2755,Marisma,Huelva,09/02/2025 13:54,Leche:2:0.90|Agua mineral:6:0.58|Arroz:1:1.20|Jamón cocido:3:2.42|Yogur natural:2:1.45|Aceite de oliva:2:7.38
+C1896,Trébol,Málaga,09/02/2025 21:16,Salmón:3:12.46|Detergente:2:10.55|Huevos:1:2.95|Chocolate:1:2.26|Jamón cocido:1:3.43
+C1918,Alameda,Granada,10/02/2025 11:16,Pechuga de pollo:1:5.77|Yogur natural:1:1.43
+C4240,Alameda,Cádiz,10/02/2025 12:57,Agua mineral:1:0.57|Pechuga de pollo:1:5.77|Arroz:2:1.30|Huevos:3:2.48
+C9913,Olivar,Granada,10/02/2025 16:31,Gazpacho:2:2.94|Yogur natural:1:1.54|Pan de molde:1:1.83|Manzanas:3:2.27|Tomate frito:1:0.87
+C2564,Marisma,Sevilla,10/02/2025 17:20,Yogur natural:1:1.45|Garbanzos:1:1.21|Huevos:2:2.30|Leche:1:0.90|Arroz:1:1.20|Agua mineral:4:0.58
+C2396,Marisma,Sevilla,11/02/2025 17:34,Leche:1:0.90|Plátanos:3:1.78|Jamón cocido:2:2.42|Aceite de oliva:1:7.38|Pizza congelada:2:2.83|Zumo de naranja:1:2.13
+C7301,Alameda,Sevilla,11/02/2025 18:57,Arroz:2:1.30|Huevos:1:2.48|Pan de molde:1:1.67|Manzanas:1:2.12
+C3926,Levante,Almería,11/02/2025 20:52,Leche:6:1.03|Jamón cocido:1:3.13|Gazpacho:4:2.83
+C1741,Marisma,Huelva,12/02/2025 12:01,Leche:1:0.90|Plátanos:6:1.78
+C2835,Girasol,Córdoba,12/02/2025 15:50,Aceite de oliva:3:6.88
+C8765,Levante,Málaga,12/02/2025 19:27,Macarrones:2:1.32|Leche:2:1.03|Manzanas:1:2.46|Plátanos:4:2.21|Agua mineral:2:0.68
+C7728,Marisma,Sevilla,13/02/2025 10:36,Leche:1:0.90|Gazpacho:1:2.50|Pan de molde:1:1.61
+C3584,Girasol,Jaén,13/02/2025 12:15,Atún en lata:4:2.66|Leche:1:0.89|Garbanzos:1:1.08|Tomate frito:2:0.68|Arroz:2:1.16
+C4603,Marisma,Sevilla,13/02/2025 18:13,Leche:2:0.90|Huevos:3:2.30
+C2564,Alameda,Granada,13/02/2025 18:20,Manzanas:1:2.12|Leche:2:0.91|Arroz:2:1.30|Aceite de oliva:3:8.11|Atún en lata:2:3.43
+C5576,Levante,Málaga,13/02/2025 21:10,Plátanos:1:2.21|Agua mineral:2:0.68|Pan de molde:1:1.93|Leche:1:1.03|Papel higiénico:1:5.03
+C7728,Olivar,Granada,14/02/2025 13:45,Leche:4:0.96|Tomate frito:1:0.87|Huevos:3:2.66|Macarrones:4:1.17|Garbanzos:1:1.31|Queso curado:1:5.90
+C2186,Trébol,Sevilla,14/02/2025 19:24,Leche:2:1.25
+C8182,Girasol,Almería,14/02/2025 19:39,Tomate frito:1:0.68|Huevos:1:2.13
+C4238,Alameda,Granada,14/02/2025 20:46,Queso curado:2:5.63|Huevos:1:2.48|Jamón cocido:1:2.64
+C8014,Alameda,Granada,15/02/2025 12:36,Arroz:3:1.30|Pechuga de pollo:2:5.77|Plátanos:1:2.12|Jamón cocido:4:2.64
+C6996,Marisma,Huelva,16/02/2025 09:39,Pan de molde:2:1.61|Pizza congelada:2:2.83|Huevos:1:2.30
+C2103,Girasol,Almería,16/02/2025 10:48,Pechuga de pollo:4:5.14|Arroz:2:1.16|Huevos:1:2.13|Zumo de naranja:3:1.87
+C5427,Trébol,Málaga,16/02/2025 18:47,Pan de molde:2:2.08|Manzanas:2:2.57|Pechuga de pollo:1:7.55|Chocolate:1:2.26|Leche:2:1.25
+C8744,Alameda,Huelva,16/02/2025 19:12,Arroz:1:1.30|Huevos:1:2.48
+C7823,Levante,Málaga,16/02/2025 19:43,Queso curado:2:6.16|Jamón cocido:2:3.13|Zumo de naranja:4:2.53
+C1023,Olivar,Jaén,17/02/2025 09:09,Garbanzos:1:1.31|Leche:1:0.96|Chocolate:1:1.79
+C1183,Alameda,Málaga,17/02/2025 18:47,Pan de molde:1:1.67|Agua mineral:3:0.57|Leche:3:0.91|Arroz:4:1.30
+C1739,Levante,Granada,17/02/2025 19:55,Leche:1:1.03|Aceite de oliva:1:8.44|Manzanas:1:2.46|Galletas:1:2.10|Agua mineral:1:0.68
+C3181,Trébol,Málaga,18/02/2025 12:32,Salmón:1:12.46|Queso curado:2:7.16|Pizza congelada:2:3.91
+C5540,Alameda,Huelva,18/02/2025 12:56,Pechuga de pollo:3:5.77|Chocolate:2:1.59
+C4716,Alameda,Granada,18/02/2025 14:12,Arroz:1:1.30|Zumo de naranja:2:2.18|Chocolate:2:1.59|Macarrones:1:1.09|Agua mineral:1:0.57
+C8182,Trébol,Sevilla,18/02/2025 15:16,Pechuga de pollo:3:7.55|Huevos:2:2.95|Pizza congelada:2:3.91|Café molido:1:4.51|Detergente:1:10.55
+C8944,Levante,Almería,19/02/2025 11:04,Salmón:1:10.70|Pan de molde:2:1.93|Macarrones:2:1.32|Leche:2:1.03
+C3386,Olivar,Granada,19/02/2025 14:01,Garbanzos:1:1.31|Pan de molde:1:1.83|Yogur natural:2:1.54|Arroz:2:1.34|Pechuga de pollo:1:6.07
+C2835,Trébol,Sevilla,19/02/2025 21:24,Plátanos:2:2.32|Leche:2:1.25|Pechuga de pollo:2:7.55
+C2564,Marisma,Sevilla,19/02/2025 21:33,Plátanos:3:1.78|Jamón cocido:4:2.42|Pan de molde:2:1.61
+C5449,Alameda,Granada,20/02/2025 10:40,Macarrones:1:1.09|Huevos:1:2.48|Arroz:1:1.30|Aceite de oliva:1:8.11|Leche:1:0.91
+C5360,Girasol,Córdoba,20/02/2025 12:00,Macarrones:2:0.99|Leche:1:0.89|Galletas:1:1.63|Pan de molde:1:1.57|Pechuga de pollo:1:5.14
+C1595,Olivar,Córdoba,20/02/2025 19:35,Pan de molde:2:1.83|Agua mineral:1:0.60
+C5496,Girasol,Almería,20/02/2025 19:47,Plátanos:2:1.65|Agua mineral:1:0.53|Pizza congelada:2:2.67|Arroz:1:1.16
+C8944,Marisma,Cádiz,20/02/2025 21:44,Gazpacho:2:2.50
+C4516,Olivar,Jaén,21/02/2025 11:08,Huevos:2:2.66|Agua mineral:2:0.60|Pizza congelada:1:3.35|Manzanas:1:2.27
+C8452,Alameda,Granada,21/02/2025 11:23,Plátanos:1:2.12|Tomate frito:3:0.90
+C3926,Alameda,Málaga,21/02/2025 14:26,Manzanas:1:2.12|Jamón cocido:1:2.64|Atún en lata:1:3.43
+C6199,Girasol,Sevilla,21/02/2025 20:46,Pizza congelada:1:2.67
+C2045,Alameda,Huelva,22/02/2025 12:47,Macarrones:1:1.09|Zumo de naranja:3:2.18
+C5487,Girasol,Sevilla,22/02/2025 18:07,Zumo de naranja:2:1.87|Huevos:3:2.13|Atún en lata:2:2.66|Pan de molde:1:1.57
+C2817,Levante,Málaga,22/02/2025 19:31,Pan de molde:3:1.93
+C1183,Marisma,Huelva,22/02/2025 21:17,Huevos:1:2.30|Atún en lata:1:3.06
+C1739,Girasol,Sevilla,23/02/2025 11:19,Atún en lata:1:2.66|Macarrones:2:0.99|Tomate frito:1:0.68
+C4768,Girasol,Sevilla,23/02/2025 13:49,Agua mineral:2:0.53|Yogur natural:1:1.26|Zumo de naranja:1:1.87|Macarrones:1:0.99|Galletas:1:1.63
+C4783,Girasol,Sevilla,23/02/2025 18:11,Galletas:2:1.63|Huevos:1:2.13|Yogur natural:1:1.26|Tomate frito:1:0.68|Macarrones:1:0.99
+C6441,Girasol,Jaén,24/02/2025 11:17,Galletas:2:1.63|Plátanos:1:1.65
+C3128,Trébol,Málaga,24/02/2025 11:41,Jamón cocido:1:3.43|Pan de molde:1:2.08|Leche:2:1.25|Pechuga de pollo:1:7.55|Aceite de oliva:2:10.40
+C8744,Girasol,Almería,24/02/2025 11:59,Papel higiénico:2:3.83|Pechuga de pollo:2:5.14|Yogur natural:1:1.26|Tomate frito:3:0.68
+C3515,Marisma,Huelva,25/02/2025 09:45,Leche:4:0.90|Huevos:1:2.30|Atún en lata:1:3.06
+C6575,Olivar,Granada,25/02/2025 11:10,Leche:2:0.96|Pan de molde:1:1.83
+C4748,Alameda,Huelva,25/02/2025 13:32,Queso curado:1:5.63|Manzanas:3:2.12|Plátanos:2:2.12|Tomate frito:2:0.90|Jamón cocido:2:2.64|Chocolate:4:1.59
+C8260,Marisma,Sevilla,25/02/2025 14:25,Garbanzos:2:1.21|Zumo de naranja:3:2.13
+C6476,Levante,Málaga,25/02/2025 17:09,Leche:6:1.03|Aceite de oliva:3:8.44|Atún en lata:1:3.37|Manzanas:1:2.46
+C3228,Alameda,Sevilla,25/02/2025 19:10,Huevos:2:2.48
+C1918,Levante,Almería,25/02/2025 20:35,Manzanas:2:2.46|Plátanos:4:2.21
+C2384,Marisma,Sevilla,26/02/2025 09:46,Leche:1:0.90|Huevos:3:2.30|Yogur natural:1:1.45|Gazpacho:1:2.50
+C5728,Trébol,Málaga,26/02/2025 10:40,Jamón cocido:1:3.43
+C2131,Alameda,Huelva,26/02/2025 20:32,Aceite de oliva:1:8.11|Pan de molde:1:1.67|Yogur natural:2:1.43|Atún en lata:4:3.43
+C5607,Alameda,Málaga,27/02/2025 11:45,Plátanos:1:2.12|Chocolate:2:1.59|Aceite de oliva:6:8.11|Leche:1:0.91
+C1918,Alameda,Granada,27/02/2025 13:27,Huevos:2:2.48|Zumo de naranja:1:2.18
+C3953,Alameda,Málaga,27/02/2025 15:01,Leche:1:0.91|Atún en lata:3:3.43|Salmón:1:9.73|Manzanas:1:2.12|Tomate frito:2:0.90
+C5086,Alameda,Málaga,27/02/2025 16:43,Agua mineral:2:0.57
+C2460,Olivar,Granada,27/02/2025 18:20,Leche:1:0.96|Huevos:1:2.66
+C9586,Girasol,Córdoba,27/02/2025 18:40,Zumo de naranja:1:1.87
+C1610,Girasol,Sevilla,28/02/2025 12:51,Pizza congelada:2:2.67|Leche:1:0.89|Zumo de naranja:1:1.87
+C9442,Alameda,Granada,28/02/2025 13:45,Arroz:1:1.30|Aceite de oliva:1:8.11|Plátanos:1:2.12|Jamón cocido:2:2.64|Salmón:1:9.73|Leche:2:0.91
+C8288,Levante,Granada,28/02/2025 14:07,Manzanas:1:2.46|Leche:4:1.03|Agua mineral:2:0.68|Galletas:1:2.10
+C7556,Olivar,Jaén,28/02/2025 17:32,Macarrones:2:1.17|Leche:1:0.96|Agua mineral:1:0.60|Garbanzos:1:1.31
+C3948,Alameda,Huelva,28/02/2025 17:57,Leche:1:0.91|Aceite de oliva:1:8.11|Tomate frito:4:0.90
+C4783,Girasol,Córdoba,28/02/2025 18:07,Pizza congelada:1:2.67|Yogur natural:1:1.26|Leche:3:0.89|Pan de molde:1:1.57
+C2186,Girasol,Córdoba,01/03/2025 10:09,Pechuga de pollo:1:5.14|Papel higiénico:2:3.83|Agua mineral:2:0.53|Galletas:3:1.63
+C2818,Girasol,Jaén,01/03/2025 10:25,Plátanos:1:1.65|Huevos:2:2.13|Yogur natural:2:1.26|Arroz:2:1.16
+C7795,Marisma,Cádiz,01/03/2025 11:28,Gazpacho:1:2.50|Arroz:2:1.20
+C1729,Alameda,Granada,01/03/2025 12:03,Jamón cocido:2:2.64|Tomate frito:1:0.90|Manzanas:1:2.12|Plátanos:2:2.12|Leche:6:0.91
+C2755,Marisma,Huelva,01/03/2025 13:16,Agua mineral:1:0.58|Pan de molde:1:1.61|Yogur natural:1:1.45|Jamón cocido:3:2.42|Zumo de naranja:2:2.13
+C6943,Girasol,Almería,01/03/2025 19:11,Papel higiénico:2:3.83|Yogur natural:2:1.26|Arroz:1:1.16|Pan de molde:1:1.57
+C8260,Alameda,Sevilla,03/03/2025 12:00,Yogur natural:4:1.43|Pechuga de pollo:2:5.77|Agua mineral:3:0.57|Leche:1:0.91|Café molido:2:3.31|Macarrones:2:1.09
+C7491,Levante,Málaga,03/03/2025 12:55,Macarrones:3:1.32|Agua mineral:1:0.68|Queso curado:1:6.16|Jamón cocido:1:3.13
+C5599,Alameda,Málaga,03/03/2025 13:57,Pan de molde:1:1.67|Plátanos:3:2.12|Huevos:2:2.48
+C4363,Alameda,Cádiz,03/03/2025 16:42,Manzanas:3:2.12|Arroz:1:1.30|Agua mineral:3:0.57|Aceite de oliva:1:8.11
+C5852,Alameda,Granada,03/03/2025 18:16,Salmón:1:9.73|Pechuga de pollo:4:5.77|Huevos:1:2.48|Pan de molde:1:1.67|Aceite de oliva:3:8.11
+C5685,Girasol,Jaén,03/03/2025 18:23,Tomate frito:1:0.68|Garbanzos:1:1.08|Macarrones:1:0.99
+C5490,Olivar,Granada,03/03/2025 19:24,Pizza congelada:1:3.35|Agua mineral:1:0.60|Yogur natural:1:1.54|Queso curado:2:5.90
+C5922,Olivar,Granada,04/03/2025 14:26,Huevos:2:2.66|Pan de molde:2:1.83|Manzanas:1:2.27
+C1595,Levante,Almería,04/03/2025 14:46,Tomate frito:1:0.94|Leche:2:1.03|Detergente:1:9.73
+C2564,Trébol,Málaga,04/03/2025 20:06,Plátanos:3:2.32|Huevos:2:2.95
+C3181,Girasol,Jaén,05/03/2025 13:15,Pan de molde:1:1.57|Agua mineral:6:0.53|Macarrones:2:0.99|Plátanos:4:1.65
+C5697,Olivar,Granada,05/03/2025 19:16,Pizza congelada:1:3.35|Detergente:3:8.55|Leche:1:0.96
+C2835,Levante,Málaga,05/03/2025 20:49,Agua mineral:1:0.68|Leche:1:1.03|Plátanos:4:2.21|Tomate frito:2:0.94|Salmón:3:10.70|Manzanas:1:2.46
+C4115,Girasol,Almería,05/03/2025 21:29,Garbanzos:1:1.08|Yogur natural:2:1.26|Pan de molde:2:1.57
+C2564,Girasol,Córdoba,06/03/2025 11:05,Pan de molde:1:1.57|Agua mineral:1:0.53|Leche:1:0.89|Aceite de oliva:2:6.88
+C8493,Olivar,Córdoba,06/03/2025 18:52,Aceite de oliva:1:8.28|Macarrones:1:1.17|Tomate frito:3:0.87|Arroz:1:1.34
+C2700,Alameda,Sevilla,08/03/2025 12:07,Aceite de oliva:3:8.11
+C4497,Olivar,Jaén,08/03/2025 12:48,Gazpacho:1:2.94|Arroz:1:1.34
+C5728,Marisma,Huelva,08/03/2025 13:40,Plátanos:1:1.78|Yogur natural:1:1.45|Arroz:1:1.20|Zumo de naranja:2:2.13
+C1878,Trébol,Málaga,08/03/2025 19:04,Pizza congelada:2:3.91|Manzanas:1:2.57|Chocolate:4:2.26
+C8288,Girasol,Córdoba,08/03/2025 20:39,Yogur natural:1:1.26|Arroz:1:1.16|Huevos:1:2.13|Tomate frito:2:0.68
+C1244,Alameda,Cádiz,09/03/2025 12:27,Queso curado:2:5.63|Aceite de oliva:2:8.11|Detergente:1:8.51|Atún en lata:2:3.43
+C8976,Olivar,Jaén,09/03/2025 20:37,Agua mineral:2:0.60|Gazpacho:4:2.94|Aceite de oliva:2:8.28|Pan de molde:1:1.83
+C8493,Levante,Granada,10/03/2025 10:55,Leche:1:1.03|Gazpacho:2:2.83
+C8050,Alameda,Sevilla,10/03/2025 18:24,Aceite de oliva:1:8.11|Yogur natural:2:1.43
+C2880,Girasol,Sevilla,10/03/2025 18:32,Chocolate:3:1.45|Pechuga de pollo:1:5.14|Yogur natural:1:1.26|Macarrones:3:0.99|Arroz:2:1.16
+C7397,Alameda,Cádiz,10/03/2025 19:01,Plátanos:1:2.12|Leche:1:0.91|Papel higiénico:1:4.42|Jamón cocido:2:2.64|Café molido:2:3.31
+C6476,Marisma,Cádiz,10/03/2025 19:41,Arroz:3:1.20|Huevos:2:2.30
+C7556,Girasol,Sevilla,11/03/2025 11:09,Galletas:1:1.63
+C3783,Girasol,Sevilla,11/03/2025 13:31,Pan de molde:1:1.57|Leche:4:0.89|Arroz:1:1.16
+C2460,Marisma,Sevilla,11/03/2025 13:43,Pizza congelada:2:2.83|Jamón cocido:1:2.42|Leche:2:0.90
+C4698,Marisma,Huelva,11/03/2025 20:16,Jamón cocido:1:2.42|Plátanos:4:1.78|Yogur natural:3:1.45|Pan de molde:2:1.61
+C6756,Levante,Almería,13/03/2025 16:06,Salmón:2:10.70|Plátanos:1:2.21|Papel higiénico:2:5.03|Tomate frito:1:0.94
+C5234,Alameda,Málaga,13/03/2025 17:19,Tomate frito:2:0.90|Pechuga de pollo:1:5.77|Macarrones:1:1.09
+C9890,Girasol,Sevilla,13/03/2025 18:23,Huevos:2:2.13|Pizza congelada:1:2.67|Pechuga de pollo:2:5.14|Pan de molde:1:1.57
+C2564,Olivar,Granada,14/03/2025 11:14,Leche:1:0.96|Arroz:1:1.34|Huevos:3:2.66
+C8944,Trébol,Sevilla,14/03/2025 12:25,Jamón cocido:2:3.43|Leche:1:1.25|Salmón:4:12.46|Pan de molde:1:2.08|Detergente:2:10.55
+C3908,Olivar,Jaén,14/03/2025 12:50,Arroz:1:1.34|Pan de molde:1:1.83|Agua mineral:2:0.60
+C4240,Alameda,Málaga,14/03/2025 13:02,Pan de molde:3:1.67|Plátanos:4:2.12|Tomate frito:1:0.90|Salmón:3:9.73|Yogur natural:3:1.43
+C6890,Alameda,Sevilla,14/03/2025 20:03,Tomate frito:1:0.90|Chocolate:2:1.59|Café molido:1:3.31
+C8050,Girasol,Almería,15/03/2025 13:09,Atún en lata:1:2.66|Yogur natural:2:1.26|Pechuga de pollo:2:5.14|Huevos:3:2.13|Macarrones:1:0.99
+C2398,Marisma,Huelva,15/03/2025 14:14,Leche:1:0.90|Arroz:1:1.20|Jamón cocido:1:2.42
+C6943,Alameda,Sevilla,15/03/2025 14:51,Pan de molde:2:1.67|Zumo de naranja:3:2.18|Agua mineral:1:0.57|Atún en lata:1:3.43|Café molido:2:3.31|Leche:1:0.91
+C3584,Alameda,Sevilla,15/03/2025 19:46,Leche:2:0.91|Pechuga de pollo:2:5.77
+C6441,Alameda,Cádiz,15/03/2025 19:54,Zumo de naranja:3:2.18|Huevos:3:2.48
+C1918,Alameda,Málaga,15/03/2025 20:19,Huevos:2:2.48
+C1518,Alameda,Cádiz,16/03/2025 16:47,Chocolate:2:1.59|Papel higiénico:1:4.42|Yogur natural:2:1.43|Agua mineral:3:0.57
+C1739,Trébol,Sevilla,16/03/2025 17:24,Huevos:2:2.95|Pizza congelada:2:3.91|Café molido:1:4.51|Salmón:1:12.46
+C6575,Girasol,Sevilla,16/03/2025 20:30,Pechuga de pollo:2:5.14|Tomate frito:3:0.68|Plátanos:1:1.65
+C6199,Girasol,Córdoba,16/03/2025 20:40,Agua mineral:6:0.53
+C7265,Marisma,Huelva,16/03/2025 20:56,Jamón cocido:1:2.42|Aceite de oliva:2:7.38|Yogur natural:4:1.45|Plátanos:1:1.78|Pan de molde:1:1.61|Arroz:2:1.20
+C4074,Alameda,Huelva,17/03/2025 10:43,Pechuga de pollo:1:5.77|Huevos:1:2.48|Pan de molde:2:1.67|Atún en lata:1:3.43|Arroz:1:1.30
+C1244,Trébol,Málaga,17/03/2025 11:35,Huevos:1:2.95
+C9386,Olivar,Jaén,17/03/2025 12:22,Tomate frito:2:0.87|Huevos:1:2.66|Manzanas:1:2.27|Macarrones:1:1.17
+C7014,Marisma,Sevilla,17/03/2025 13:06,Huevos:2:2.30|Yogur natural:2:1.45|Agua mineral:1:0.58|Café molido:3:3.28|Leche:3:0.90|Pan de molde:1:1.61
+C5727,Marisma,Cádiz,17/03/2025 14:43,Plátanos:1:1.78
+C4122,Olivar,Córdoba,17/03/2025 14:59,Pizza congelada:2:3.35|Leche:1:0.96|Pan de molde:2:1.83
+C5685,Olivar,Córdoba,17/03/2025 16:42,Queso curado:1:5.90|Garbanzos:1:1.31|Café molido:1:3.70|Manzanas:1:2.27|Pan de molde:3:1.83
+C8390,Girasol,Sevilla,17/03/2025 17:16,Garbanzos:2:1.08|Zumo de naranja:4:1.87|Plátanos:1:1.65
+C3425,Trébol,Sevilla,17/03/2025 18:00,Huevos:2:2.95|Café molido:3:4.51|Plátanos:2:2.32|Pechuga de pollo:1:7.55|Detergente:1:10.55
+C8207,Levante,Almería,17/03/2025 18:50,Galletas:2:2.10|Tomate frito:1:0.94|Macarrones:2:1.32
+C2880,Levante,Málaga,17/03/2025 18:51,Zumo de naranja:1:2.53|Leche:3:1.03|Queso curado:2:6.16|Jamón cocido:1:3.13
+C5727,Alameda,Sevilla,17/03/2025 19:10,Atún en lata:2:3.43|Pechuga de pollo:2:5.77|Arroz:2:1.30|Jamón cocido:2:2.64|Leche:3:0.91|Aceite de oliva:2:8.11
+C1244,Alameda,Málaga,17/03/2025 19:10,Plátanos:2:2.12|Chocolate:1:1.59|Atún en lata:1:3.43|Yogur natural:3:1.43|Café molido:2:3.31
+C6410,Marisma,Huelva,18/03/2025 09:57,Arroz:2:1.20|Pizza congelada:3:2.83
+C3682,Girasol,Córdoba,18/03/2025 10:17,Pan de molde:1:1.57|Chocolate:1:1.45
+C6654,Trébol,Málaga,18/03/2025 11:32,Jamón cocido:1:3.43|Leche:2:1.25|Huevos:2:2.95|Pizza congelada:1:3.91
+C2213,Trébol,Málaga,18/03/2025 12:00,Leche:6:1.25|Aceite de oliva:2:10.40|Pizza congelada:3:3.91
+C1336,Marisma,Cádiz,18/03/2025 13:44,Pan de molde:1:1.61|Arroz:1:1.20|Huevos:3:2.30|Leche:3:0.90
+C8260,Trébol,Sevilla,18/03/2025 16:37,Leche:2:1.25|Jamón cocido:2:3.43|Pechuga de pollo:1:7.55|Detergente:1:10.55|Manzanas:1:2.57|Plátanos:2:2.32
+C9056,Alameda,Granada,19/03/2025 12:08,Tomate frito:1:0.90|Leche:3:0.91
+C3386,Alameda,Cádiz,19/03/2025 13:05,Leche:1:0.91|Arroz:1:1.30|Yogur natural:1:1.43|Tomate frito:1:0.90|Agua mineral:1:0.57
+C5301,Alameda,Sevilla,19/03/2025 14:58,Jamón cocido:1:2.64|Papel higiénico:1:4.42|Leche:1:0.91|Huevos:1:2.48|Tomate frito:3:0.90
+C1741,Levante,Almería,19/03/2025 19:49,Leche:2:1.03|Gazpacho:1:2.83|Aceite de oliva:2:8.44|Salmón:2:10.70
+C2398,Olivar,Jaén,19/03/2025 21:05,Chocolate:1:1.79|Pechuga de pollo:1:6.07|Gazpacho:3:2.94
+C4238,Girasol,Jaén,19/03/2025 21:26,Leche:2:0.89|Chocolate:1:1.45
+C4544,Alameda,Sevilla,20/03/2025 10:40,Queso curado:3:5.63|Leche:1:0.91|Jamón cocido:1:2.64
+C9701,Trébol,Sevilla,20/03/2025 12:44,Pan de molde:2:2.08
+C8084,Olivar,Jaén,20/03/2025 13:09,Manzanas:2:2.27
+C3507,Alameda,Málaga,20/03/2025 13:14,Arroz:1:1.30|Pan de molde:1:1.67|Papel higiénico:1:4.42|Agua mineral:2:0.57|Macarrones:2:1.09
+C4074,Alameda,Cádiz,21/03/2025 09:06,Café molido:1:3.31|Huevos:1:2.48|Pan de molde:3:1.67
+C7785,Levante,Granada,21/03/2025 10:44,Pan de molde:4:1.93|Agua mineral:1:0.68|Detergente:1:9.73|Plátanos:1:2.21|Macarrones:1:1.32
+C8207,Marisma,Cádiz,21/03/2025 12:43,Yogur natural:2:1.45|Leche:1:0.90|Agua mineral:1:0.58|Plátanos:2:1.78
+C3228,Alameda,Cádiz,22/03/2025 11:39,Agua mineral:1:0.57|Leche:6:0.91|Pan de molde:1:1.67|Atún en lata:1:3.43
+C5576,Trébol,Málaga,22/03/2025 14:52,Pizza congelada:1:3.91|Café molido:2:4.51|Huevos:1:2.95|Pan de molde:1:2.08|Detergente:1:10.55
+C5923,Alameda,Granada,22/03/2025 20:34,Manzanas:3:2.12|Huevos:1:2.48|Arroz:1:1.30
+C7265,Girasol,Almería,23/03/2025 10:05,Leche:2:0.89|Chocolate:2:1.45|Galletas:1:1.63|Garbanzos:2:1.08
+C7491,Girasol,Almería,23/03/2025 10:14,Huevos:1:2.13|Pechuga de pollo:1:5.14|Galletas:1:1.63
+C4783,Trébol,Málaga,23/03/2025 12:04,Aceite de oliva:1:10.40|Manzanas:2:2.57
+C5233,Alameda,Cádiz,23/03/2025 14:44,Queso curado:1:5.63|Huevos:1:2.48|Pechuga de pollo:1:5.77|Macarrones:2:1.09
+C6199,Trébol,Sevilla,23/03/2025 16:04,Huevos:2:2.95|Pechuga de pollo:2:7.55
+C8889,Olivar,Jaén,23/03/2025 19:21,Queso curado:2:5.90
+C3278,Levante,Almería,23/03/2025 21:21,Macarrones:3:1.32|Manzanas:1:2.46
+C6943,Marisma,Sevilla,24/03/2025 11:15,Pan de molde:1:1.61|Atún en lata:3:3.06
+C8744,Girasol,Almería,25/03/2025 10:01,Pan de molde:6:1.57|Huevos:1:2.13|Macarrones:1:0.99|Agua mineral:1:0.53|Pizza congelada:3:2.67|Leche:1:0.89
+C3200,Alameda,Cádiz,25/03/2025 18:16,Pechuga de pollo:3:5.77|Chocolate:1:1.59|Pan de molde:3:1.67
+C8050,Levante,Almería,25/03/2025 19:17,Papel higiénico:2:5.03|Galletas:1:2.10|Tomate frito:1:0.94|Atún en lata:1:3.37|Leche:1:1.03
+C4408,Alameda,Málaga,25/03/2025 21:54,Huevos:1:2.48|Pechuga de pollo:2:5.77
+C2958,Alameda,Sevilla,26/03/2025 10:20,Agua mineral:1:0.57|Pan de molde:1:1.67|Manzanas:1:2.12|Arroz:4:1.30|Yogur natural:2:1.43
+C9712,Alameda,Málaga,26/03/2025 11:40,Tomate frito:2:0.90|Plátanos:4:2.12|Zumo de naranja:1:2.18|Arroz:1:1.30|Pechuga de pollo:4:5.77|Macarrones:1:1.09
+C3953,Girasol,Jaén,26/03/2025 12:24,Yogur natural:2:1.26|Agua mineral:6:0.53|Macarrones:1:0.99|Leche:1:0.89
+C2398,Alameda,Granada,26/03/2025 12:26,Yogur natural:1:1.43
+C1741,Girasol,Sevilla,26/03/2025 16:13,Zumo de naranja:2:1.87|Huevos:4:2.13|Agua mineral:2:0.53|Plátanos:3:1.65|Tomate frito:1:0.68
+C6168,Marisma,Sevilla,27/03/2025 11:24,Agua mineral:1:0.58|Yogur natural:2:1.45
+C7265,Olivar,Jaén,27/03/2025 19:39,Café molido:1:3.70|Pan de molde:2:1.83|Leche:3:0.96|Queso curado:1:5.90
+C7014,Alameda,Granada,27/03/2025 19:42,Leche:4:0.91|Tomate frito:1:0.90|Pan de molde:2:1.67
+C5933,Alameda,Málaga,27/03/2025 19:51,Leche:1:0.91|Papel higiénico:4:4.42|Aceite de oliva:1:8.11|Yogur natural:1:1.43
+C2564,Marisma,Sevilla,27/03/2025 20:10,Huevos:1:2.30|Yogur natural:4:1.45
+C6962,Alameda,Granada,27/03/2025 21:26,Jamón cocido:2:2.64|Huevos:2:2.48
+C2282,Alameda,Sevilla,27/03/2025 21:31,Leche:2:0.91|Pan de molde:4:1.67|Tomate frito:1:0.90
+C5557,Alameda,Málaga,28/03/2025 13:40,Plátanos:2:2.12|Leche:2:0.91|Yogur natural:1:1.43|Agua mineral:1:0.57
+C3278,Trébol,Málaga,28/03/2025 16:27,Leche:1:1.25|Pan de molde:1:2.08|Pizza congelada:2:3.91|Café molido:1:4.51|Queso curado:2:7.16
+C8976,Marisma,Cádiz,28/03/2025 19:02,Huevos:1:2.30|Plátanos:3:1.78
+C4544,Alameda,Granada,29/03/2025 11:19,Papel higiénico:1:4.42|Queso curado:1:5.63|Chocolate:1:1.59|Huevos:1:2.48
+C7000,Girasol,Sevilla,29/03/2025 13:22,Pan de molde:2:1.57|Plátanos:1:1.65
+C7387,Girasol,Córdoba,29/03/2025 19:37,Leche:1:0.89|Macarrones:1:0.99|Plátanos:1:1.65|Pan de molde:3:1.57
+C6120,Girasol,Jaén,29/03/2025 20:21,Pan de molde:1:1.57|Papel higiénico:2:3.83
+C6460,Marisma,Sevilla,30/03/2025 12:17,Huevos:1:2.30|Leche:1:0.90|Yogur natural:1:1.45
+C3181,Girasol,Sevilla,30/03/2025 12:25,Pechuga de pollo:2:5.14
+C8182,Marisma,Huelva,30/03/2025 17:15,Arroz:3:1.20|Leche:2:0.90|Yogur natural:1:1.45|Pan de molde:1:1.61
+C3029,Levante,Almería,30/03/2025 19:51,Jamón cocido:2:3.13|Zumo de naranja:1:2.53
+C1790,Girasol,Córdoba,30/03/2025 20:37,Papel higiénico:2:3.83|Huevos:1:2.13|Pan de molde:1:1.57|Leche:1:0.89|Atún en lata:1:2.66
+C6943,Alameda,Sevilla,30/03/2025 20:53,Arroz:2:1.30
+C3975,Trébol,Málaga,30/03/2025 21:11,Aceite de oliva:1:10.40|Manzanas:1:2.57|Huevos:2:2.95
+C9913,Olivar,Jaén,31/03/2025 09:45,Pan de molde:1:1.83|Macarrones:1:1.17|Garbanzos:1:1.31|Manzanas:1:2.27
+C5427,Alameda,Granada,31/03/2025 12:26,Huevos:1:2.48|Papel higiénico:1:4.42|Yogur natural:1:1.43|Plátanos:2:2.12|Café molido:1:3.31|Queso curado:1:5.63
+C5256,Olivar,Córdoba,31/03/2025 13:15,Macarrones:1:1.17|Café molido:1:3.70|Aceite de oliva:1:8.28|Queso curado:1:5.90
+C8765,Trébol,Málaga,31/03/2025 15:36,Huevos:2:2.95|Aceite de oliva:2:10.40|Queso curado:3:7.16|Pan de molde:1:2.08
+C1929,Girasol,Sevilla,31/03/2025 16:00,Macarrones:2:0.99|Yogur natural:2:1.26|Huevos:2:2.13|Pechuga de pollo:2:5.14|Agua mineral:1:0.53
+C3584,Marisma,Sevilla,31/03/2025 16:35,Yogur natural:1:1.45
+C3948,Girasol,Córdoba,01/04/2025 12:22,Arroz:1:1.17|Tomate frito:2:0.73|Leche:2:0.92|Zumo de naranja:1:1.91|Macarrones:1:0.96
+C3953,Girasol,Sevilla,01/04/2025 18:56,Agua mineral:1:0.55|Pizza congelada:1:2.63|Macarrones:1:0.96|Galletas:1:1.65
+C2880,Olivar,Jaén,02/04/2025 10:27,Yogur natural:1:1.56|Arroz:6:1.31|Pan de molde:1:1.83|Queso curado:1:5.83|Gazpacho:2:2.92
+C5922,Alameda,Sevilla,02/04/2025 13:04,Leche:2:0.92|Huevos:1:2.42|Macarrones:3:1.09|Yogur natural:2:1.44
+C4237,Levante,Almería,03/04/2025 10:04,Galletas:1:2.10|Pan de molde:2:1.92
+C7102,Olivar,Granada,03/04/2025 19:13,Tomate frito:1:0.87|Café molido:2:3.89|Huevos:2:2.60
+C2755,Girasol,Jaén,03/04/2025 20:25,Pizza congelada:2:2.63|Garbanzos:1:1.09|Aceite de oliva:1:6.73|Yogur natural:2:1.31
+C4620,Girasol,Almería,04/04/2025 15:10,Agua mineral:4:0.55|Plátanos:2:1.68|Leche:6:0.92|Atún en lata:1:2.71
+C9250,Marisma,Cádiz,04/04/2025 15:38,Yogur natural:1:1.48|Pizza congelada:1:2.82|Café molido:3:3.42|Pan de molde:1:1.54
+C2301,Girasol,Sevilla,04/04/2025 18:18,Macarrones:1:0.96|Pan de molde:1:1.54
+C7265,Girasol,Jaén,04/04/2025 18:57,Leche:3:0.92|Huevos:1:2.30|Garbanzos:1:1.09
+C8786,Girasol,Jaén,05/04/2025 12:08,Plátanos:1:1.68|Yogur natural:1:1.31|Agua mineral:2:0.55
+C2523,Alameda,Málaga,05/04/2025 15:08,Leche:4:0.92|Café molido:2:3.53|Zumo de naranja:3:2.30|Tomate frito:4:0.92
+C2818,Marisma,Sevilla,05/04/2025 18:15,Huevos:1:2.29|Gazpacho:2:2.48|Atún en lata:1:3.19|Yogur natural:1:1.48|Plátanos:1:1.78
+C2700,Girasol,Córdoba,06/04/2025 13:44,Galletas:1:1.65|Pan de molde:1:1.54|Chocolate:3:1.56
+C1608,Olivar,Jaén,06/04/2025 16:01,Manzanas:2:2.17|Leche:1:0.96|Café molido:1:3.89|Yogur natural:1:1.56|Agua mineral:2:0.60
+C7397,Alameda,Huelva,06/04/2025 16:14,Leche:4:0.92|Manzanas:4:2.16|Papel higiénico:1:4.41
+C1896,Olivar,Jaén,06/04/2025 17:39,Tomate frito:1:0.87|Leche:2:0.96|Yogur natural:1:1.56|Pan de molde:1:1.83|Pizza congelada:6:3.40
+C4428,Trébol,Málaga,07/04/2025 11:19,Papel higiénico:4:5.03|Jamón cocido:1:3.68|Manzanas:1:2.71
+C9056,Alameda,Málaga,07/04/2025 14:04,Pechuga de pollo:1:5.98|Leche:4:0.92|Huevos:1:2.42
+C1590,Alameda,Sevilla,07/04/2025 14:09,Yogur natural:1:1.44|Manzanas:1:2.16
+C3228,Alameda,Sevilla,07/04/2025 18:41,Pan de molde:2:1.62|Yogur natural:2:1.44|Detergente:2:8.31|Leche:2:0.92|Papel higiénico:3:4.41|Tomate frito:1:0.92
+C7785,Marisma,Huelva,07/04/2025 19:48,Garbanzos:2:1.25|Yogur natural:3:1.48|Agua mineral:1:0.63|Zumo de naranja:3:2.11
+C7701,Alameda,Málaga,08/04/2025 10:25,Pan de molde:3:1.62|Leche:4:0.92
+C1149,Olivar,Córdoba,08/04/2025 18:19,Yogur natural:1:1.56|Garbanzos:4:1.34
+C2103,Marisma,Sevilla,08/04/2025 19:32,Plátanos:1:1.78|Garbanzos:2:1.25|Leche:3:0.87
+C9386,Alameda,Málaga,08/04/2025 20:12,Queso curado:1:5.55|Macarrones:3:1.09|Tomate frito:2:0.92|Manzanas:2:2.16|Plátanos:2:2.08|Arroz:1:1.28
+C5233,Alameda,Sevilla,09/04/2025 17:53,Aceite de oliva:3:8.24|Atún en lata:2:3.40|Zumo de naranja:1:2.30|Macarrones:4:1.09
+C3926,Marisma,Sevilla,09/04/2025 19:38,Pan de molde:2:1.54
+C5233,Girasol,Jaén,09/04/2025 20:17,Yogur natural:2:1.31|Huevos:2:2.30|Pan de molde:1:1.54|Pizza congelada:3:2.63
+C3278,Marisma,Sevilla,10/04/2025 20:23,Huevos:4:2.29|Yogur natural:1:1.48|Leche:1:0.87|Aceite de oliva:2:7.43|Gazpacho:2:2.48
+C5607,Olivar,Granada,11/04/2025 10:09,Agua mineral:1:0.60|Leche:1:0.96|Pan de molde:1:1.83|Tomate frito:4:0.87|Yogur natural:2:1.56|Gazpacho:1:2.92
+C6199,Girasol,Sevilla,11/04/2025 14:39,Leche:1:0.92|Pan de molde:1:1.54|Plátanos:3:1.68
+C2365,Marisma,Huelva,11/04/2025 16:43,Leche:6:0.87|Atún en lata:1:3.19|Yogur natural:2:1.48|Agua mineral:6:0.63
+C4702,Alameda,Sevilla,12/04/2025 13:47,Macarrones:1:1.09|Huevos:1:2.42|Plátanos:4:2.08|Yogur natural:1:1.44
+C2875,Marisma,Huelva,12/04/2025 14:42,Plátanos:1:1.78
+C5599,Olivar,Córdoba,12/04/2025 15:24,Pizza congelada:1:3.40|Yogur natural:1:1.56|Pechuga de pollo:3:6.00|Leche:2:0.96|Tomate frito:2:0.87|Huevos:1:2.60
+C2365,Olivar,Córdoba,12/04/2025 18:16,Pechuga de pollo:1:6.00|Tomate frito:1:0.87|Pan de molde:1:1.83
+C3128,Alameda,Granada,13/04/2025 09:20,Pechuga de pollo:1:5.98|Jamón cocido:1:2.71
+C2958,Olivar,Granada,13/04/2025 10:20,Pechuga de pollo:1:6.00|Agua mineral:1:0.60|Tomate frito:1:0.87
+C4258,Girasol,Sevilla,13/04/2025 11:05,Arroz:2:1.17|Plátanos:1:1.68|Chocolate:1:1.56|Aceite de oliva:1:6.73
+C2634,Olivar,Jaén,13/04/2025 13:20,Gazpacho:2:2.92|Agua mineral:1:0.60|Pan de molde:1:1.83|Chocolate:2:1.84
+C2963,Levante,Almería,13/04/2025 14:22,Tomate frito:2:1.00|Plátanos:1:2.15|Jamón cocido:2:3.15|Detergente:1:10.53|Leche:1:1.12
+C4497,Girasol,Sevilla,13/04/2025 15:39,Chocolate:1:1.56|Leche:2:0.92|Pan de molde:2:1.54
+C5685,Marisma,Cádiz,13/04/2025 20:06,Aceite de oliva:1:7.43|Yogur natural:2:1.48|Leche:2:0.87|Café molido:1:3.42
+C4428,Trébol,Sevilla,14/04/2025 13:15,Plátanos:2:2.46|Queso curado:1:7.33|Salmón:1:12.05
+C7556,Girasol,Jaén,15/04/2025 10:42,Papel higiénico:3:3.77|Pechuga de pollo:1:5.45|Huevos:1:2.30|Pan de molde:1:1.54|Yogur natural:3:1.31|Leche:1:0.92
+C9056,Levante,Almería,15/04/2025 11:52,Plátanos:2:2.15|Manzanas:3:2.50|Agua mineral:2:0.66|Aceite de oliva:2:8.85
+C9712,Marisma,Huelva,15/04/2025 11:56,Yogur natural:2:1.48
+C4258,Girasol,Jaén,15/04/2025 14:35,Arroz:2:1.17|Galletas:3:1.65|Yogur natural:1:1.31|Plátanos:1:1.68|Papel higiénico:1:3.77
+C2850,Marisma,Sevilla,15/04/2025 19:14,Plátanos:1:1.78|Arroz:2:1.30|Leche:2:0.87|Yogur natural:1:1.48
+C6460,Girasol,Almería,16/04/2025 15:28,Aceite de oliva:3:6.73|Huevos:1:2.30|Plátanos:2:1.68
+C6441,Marisma,Sevilla,16/04/2025 17:54,Arroz:2:1.30|Huevos:1:2.29|Yogur natural:4:1.48|Leche:2:0.87
+C4698,Alameda,Sevilla,17/04/2025 13:52,Yogur natural:1:1.44|Salmón:1:9.66|Papel higiénico:1:4.41|Pechuga de pollo:2:5.98
+C3745,Girasol,Jaén,17/04/2025 15:23,Pan de molde:1:1.54|Leche:1:0.92
+C4748,Girasol,Almería,17/04/2025 18:08,Pechuga de pollo:2:5.45|Chocolate:3:1.56|Agua mineral:1:0.55|Pan de molde:3:1.54
+C1411,Trébol,Sevilla,17/04/2025 18:35,Pizza congelada:1:3.93|Leche:4:1.24|Jamón cocido:2:3.68|Huevos:3:3.11|Plátanos:1:2.46
+C2059,Girasol,Sevilla,17/04/2025 19:08,Papel higiénico:2:3.77|Leche:3:0.92|Yogur natural:1:1.31|Atún en lata:2:2.71|Plátanos:2:1.68
+C1608,Alameda,Sevilla,17/04/2025 20:02,Papel higiénico:2:4.41|Leche:2:0.92|Queso curado:1:5.55
+C4122,Marisma,Cádiz,18/04/2025 12:31,Arroz:1:1.30|Pizza congelada:3:2.82
+C2700,Olivar,Granada,18/04/2025 17:02,Pan de molde:1:1.83
+C3584,Alameda,Málaga,18/04/2025 19:10,Jamón cocido:1:2.71|Pechuga de pollo:1:5.98|Manzanas:1:2.16|Macarrones:2:1.09
+C6441,Levante,Almería,18/04/2025 20:54,Pan de molde:2:1.92|Manzanas:2:2.50|Atún en lata:3:3.56|Zumo de naranja:2:2.63|Agua mineral:2:0.66|Tomate frito:1:1.00
+C1590,Trébol,Sevilla,19/04/2025 14:11,Jamón cocido:2:3.68|Leche:6:1.24|Manzanas:1:2.71|Huevos:2:3.11
+C7785,Trébol,Málaga,19/04/2025 14:47,Plátanos:2:2.46|Pizza congelada:1:3.93|Papel higiénico:2:5.03|Detergente:2:11.23
+C4748,Olivar,Jaén,19/04/2025 18:11,Arroz:1:1.31|Macarrones:3:1.21|Huevos:1:2.60|Pan de molde:1:1.83
+C8487,Trébol,Sevilla,19/04/2025 19:59,Pan de molde:1:2.23|Salmón:1:12.05|Plátanos:2:2.46
+C6492,Girasol,Almería,19/04/2025 20:27,Leche:6:0.92|Pan de molde:2:1.54|Huevos:1:2.30
+C2282,Girasol,Almería,20/04/2025 10:36,Plátanos:2:1.68|Atún en lata:3:2.71|Papel higiénico:1:3.77
+C4074,Olivar,Córdoba,20/04/2025 11:47,Queso curado:1:5.83|Pechuga de pollo:3:6.00|Huevos:1:2.60|Pan de molde:1:1.83
+C1900,Girasol,Córdoba,20/04/2025 11:56,Atún en lata:4:2.71|Leche:1:0.92
+C2365,Trébol,Sevilla,20/04/2025 17:50,Leche:3:1.24|Manzanas:3:2.71
+C5933,Levante,Almería,20/04/2025 18:20,Leche:2:1.12|Gazpacho:3:2.88|Pan de molde:2:1.92
+C9913,Alameda,Granada,20/04/2025 20:59,Leche:3:0.92|Huevos:1:2.42|Atún en lata:1:3.40|Tomate frito:1:0.92
+C4768,Alameda,Cádiz,21/04/2025 09:47,Salmón:2:9.66|Pan de molde:1:1.62|Manzanas:2:2.16|Arroz:1:1.28
+C7126,Levante,Granada,21/04/2025 11:37,Galletas:1:2.10
+C3749,Alameda,Cádiz,21/04/2025 14:42,Leche:1:0.92
+C3682,Levante,Almería,21/04/2025 17:32,Atún en lata:4:3.56|Galletas:1:2.10|Manzanas:2:2.50
+C3290,Girasol,Jaén,21/04/2025 17:43,Huevos:2:2.30|Agua mineral:1:0.55|Plátanos:1:1.68|Papel higiénico:2:3.77
+C5329,Marisma,Cádiz,21/04/2025 19:17,Leche:6:0.87|Yogur natural:3:1.48|Agua mineral:1:0.63|Huevos:4:2.29|Pan de molde:1:1.54
+C6328,Alameda,Cádiz,22/04/2025 12:51,Huevos:1:2.42|Plátanos:1:2.08|Jamón cocido:1:2.71
+C9988,Levante,Almería,22/04/2025 12:52,Plátanos:2:2.15|Leche:3:1.12|Detergente:2:10.53
+C1336,Marisma,Huelva,22/04/2025 14:32,Plátanos:1:1.78|Yogur natural:1:1.48|Jamón cocido:1:2.58
+C3800,Levante,Málaga,22/04/2025 18:28,Macarrones:1:1.26|Atún en lata:3:3.56|Gazpacho:1:2.88|Agua mineral:2:0.66|Jamón cocido:1:3.15
+C1608,Girasol,Sevilla,22/04/2025 18:58,Tomate frito:2:0.73|Aceite de oliva:2:6.73
+C9459,Levante,Almería,22/04/2025 21:50,Papel higiénico:4:4.99|Agua mineral:1:0.66|Macarrones:1:1.26|Salmón:2:11.05|Jamón cocido:3:3.15|Pan de molde:1:1.92
+C3425,Marisma,Huelva,23/04/2025 11:01,Arroz:1:1.30|Café molido:2:3.42|Pan de molde:3:1.54|Leche:6:0.87
+C9459,Girasol,Jaén,23/04/2025 11:09,Chocolate:1:1.56|Huevos:1:2.30|Agua mineral:1:0.55|Galletas:1:1.65|Zumo de naranja:1:1.91|Pan de molde:2:1.54
+C8786,Marisma,Cádiz,23/04/2025 12:22,Agua mineral:1:0.63|Yogur natural:1:1.48
+C8207,Alameda,Sevilla,23/04/2025 19:35,Atún en lata:2:3.40|Chocolate:1:1.63|Agua mineral:1:0.59
+C4683,Marisma,Cádiz,24/04/2025 11:38,Atún en lata:4:3.19|Pan de molde:1:1.54|Leche:1:0.87
+C5619,Marisma,Cádiz,24/04/2025 17:51,Jamón cocido:1:2.58|Pan de molde:1:1.54|Aceite de oliva:2:7.43|Leche:1:0.87|Yogur natural:1:1.48
+C7014,Alameda,Granada,24/04/2025 19:07,Pechuga de pollo:2:5.98|Papel higiénico:1:4.41|Chocolate:2:1.63|Agua mineral:1:0.59|Yogur natural:2:1.44
+C4783,Olivar,Jaén,24/04/2025 19:08,Agua mineral:2:0.60|Pizza congelada:1:3.40|Pan de molde:1:1.83|Leche:4:0.96
+C1411,Girasol,Sevilla,24/04/2025 20:24,Arroz:1:1.17|Huevos:2:2.30
+C4683,Alameda,Granada,25/04/2025 15:57,Pan de molde:1:1.62|Huevos:2:2.42
+C5427,Olivar,Granada,25/04/2025 20:10,Pan de molde:1:1.83|Agua mineral:6:0.60|Tomate frito:1:0.87|Chocolate:1:1.84|Café molido:2:3.89|Queso curado:1:5.83
+C5245,Marisma,Huelva,25/04/2025 21:47,Pizza congelada:2:2.82|Huevos:2:2.29|Yogur natural:1:1.48
+C2850,Alameda,Sevilla,26/04/2025 13:10,Aceite de oliva:1:8.24|Atún en lata:1:3.40
+C8260,Alameda,Sevilla,26/04/2025 13:38,Huevos:2:2.42|Agua mineral:1:0.59|Macarrones:2:1.09|Arroz:2:1.28|Atún en lata:1:3.40
+C3755,Girasol,Córdoba,27/04/2025 10:52,Leche:2:0.92|Pan de molde:4:1.54|Atún en lata:1:2.71|Plátanos:2:1.68
+C2875,Girasol,Almería,27/04/2025 14:39,Leche:2:0.92|Atún en lata:3:2.71|Chocolate:4:1.56|Papel higiénico:1:3.77
+C4544,Levante,Almería,27/04/2025 19:03,Salmón:1:11.05|Leche:1:1.12
+C5933,Trébol,Málaga,28/04/2025 12:51,Leche:2:1.24|Pechuga de pollo:2:7.88|Aceite de oliva:1:10.34|Huevos:2:3.11|Plátanos:1:2.46|Manzanas:1:2.71
+C4237,Trébol,Málaga,28/04/2025 15:06,Huevos:2:3.11|Pechuga de pollo:1:7.88|Chocolate:3:2.28|Leche:3:1.24
+C2347,Olivar,Córdoba,28/04/2025 18:11,Aceite de oliva:1:8.43|Yogur natural:2:1.56|Chocolate:4:1.84
+C1994,Alameda,Sevilla,28/04/2025 18:52,Yogur natural:2:1.44|Huevos:1:2.42|Tomate frito:1:0.92|Arroz:1:1.28|Queso curado:1:5.55|Aceite de oliva:2:8.24
+C8050,Olivar,Granada,28/04/2025 20:02,Pechuga de pollo:1:6.00|Detergente:2:8.79
+C2508,Marisma,Huelva,29/04/2025 11:34,Agua mineral:6:0.63|Yogur natural:1:1.48|Jamón cocido:1:2.58|Garbanzos:1:1.25|Leche:3:0.87
+C4748,Levante,Málaga,30/04/2025 10:54,Jamón cocido:1:3.15|Pan de molde:3:1.92|Detergente:3:10.53|Agua mineral:1:0.66
+C8207,Alameda,Sevilla,30/04/2025 13:48,Agua mineral:1:0.59|Jamón cocido:1:2.71|Huevos:1:2.42|Manzanas:2:2.16
+C5619,Alameda,Granada,30/04/2025 19:01,Yogur natural:2:1.44
+C8207,Levante,Almería,30/04/2025 19:17,Atún en lata:1:3.56|Pan de molde:1:1.92|Galletas:1:2.10|Plátanos:4:2.15|Jamón cocido:1:3.15|Agua mineral:1:0.66
+C9202,Marisma,Cádiz,30/04/2025 20:17,Pan de molde:1:1.54|Atún en lata:4:3.19|Leche:1:0.87|Zumo de naranja:1:2.11
+C6441,Marisma,Huelva,01/05/2025 19:16,Pizza congelada:2:2.82|Atún en lata:3:3.19|Agua mineral:1:0.63|Leche:2:0.87
+C3228,Olivar,Granada,01/05/2025 19:18,Leche:1:0.96|Pan de molde:3:1.83|Manzanas:1:2.17|Huevos:2:2.60|Macarrones:2:1.21
+C8050,Marisma,Huelva,02/05/2025 09:42,Huevos:3:2.29|Plátanos:3:1.78|Gazpacho:1:2.48|Leche:2:0.87
+C2508,Marisma,Sevilla,02/05/2025 11:06,Pan de molde:4:1.54|Huevos:2:2.29|Yogur natural:1:1.48|Gazpacho:1:2.48
+C1739,Levante,Málaga,02/05/2025 11:20,Agua mineral:2:0.66|Gazpacho:3:2.88|Zumo de naranja:2:2.63
+C2817,Girasol,Sevilla,02/05/2025 12:57,Leche:1:0.92
+C5233,Olivar,Córdoba,02/05/2025 13:15,Pan de molde:3:1.83
+C1929,Olivar,Jaén,02/05/2025 17:29,Pan de molde:3:1.83|Leche:1:0.96
+C8944,Alameda,Cádiz,04/05/2025 11:06,Pan de molde:1:1.62|Aceite de oliva:3:8.24|Leche:1:0.92|Yogur natural:1:1.44
+C1349,Levante,Málaga,04/05/2025 11:33,Zumo de naranja:2:2.63|Leche:1:1.12|Aceite de oliva:1:8.85
+C2835,Olivar,Granada,04/05/2025 11:35,Arroz:3:1.31|Garbanzos:2:1.34
+C5922,Olivar,Granada,04/05/2025 20:47,Arroz:1:1.31|Queso curado:1:5.83|Tomate frito:1:0.87|Agua mineral:2:0.60
+C2634,Alameda,Cádiz,05/05/2025 11:37,Huevos:2:2.42|Leche:1:0.92|Tomate frito:1:0.92|Atún en lata:3:3.40|Arroz:1:1.28
+C9933,Trébol,Sevilla,05/05/2025 12:15,Pan de molde:1:2.23|Aceite de oliva:1:10.34|Leche:1:1.24|Huevos:3:3.11
+C7397,Marisma,Sevilla,05/05/2025 12:16,Zumo de naranja:2:2.11|Agua mineral:1:0.63
+C3520,Alameda,Cádiz,05/05/2025 12:37,Huevos:3:2.42|Macarrones:1:1.09|Agua mineral:1:0.59|Pechuga de pollo:2:5.98
+C5728,Trébol,Sevilla,05/05/2025 12:52,Pizza congelada:1:3.93|Pan de molde:1:2.23|Leche:1:1.24|Chocolate:1:2.28|Huevos:1:3.11|Papel higiénico:2:5.03
+C5576,Marisma,Huelva,05/05/2025 18:01,Arroz:1:1.30
+C8493,Levante,Almería,05/05/2025 20:04,Manzanas:1:2.50|Tomate frito:1:1.00|Pan de molde:1:1.92|Galletas:2:2.10
+C2634,Alameda,Málaga,06/05/2025 09:29,Arroz:3:1.28|Macarrones:2:1.09
+C5576,Levante,Málaga,06/05/2025 16:36,Pan de molde:1:1.92|Queso curado:1:6.03|Leche:2:1.12|Galletas:1:2.10|Plátanos:1:2.15|Zumo de naranja:2:2.63
+C3128,Alameda,Granada,06/05/2025 19:48,Arroz:1:1.28|Leche:2:0.92|Pechuga de pollo:1:5.98
+C2634,Alameda,Huelva,07/05/2025 18:04,Chocolate:2:1.63|Papel higiénico:2:4.41|Aceite de oliva:1:8.24|Pechuga de pollo:1:5.98|Arroz:1:1.28|Leche:1:0.92
+C3181,Olivar,Córdoba,08/05/2025 09:17,Queso curado:2:5.83|Yogur natural:2:1.56|Huevos:2:2.60|Manzanas:1:2.17
+C1790,Alameda,Sevilla,08/05/2025 10:35,Agua mineral:2:0.59|Café molido:1:3.53|Arroz:2:1.28
+C3286,Olivar,Granada,08/05/2025 11:48,Queso curado:1:5.83|Manzanas:2:2.17|Café molido:3:3.89|Aceite de oliva:2:8.43|Garbanzos:2:1.34
+C3029,Girasol,Jaén,08/05/2025 14:41,Pechuga de pollo:1:5.45|Arroz:2:1.17|Galletas:1:1.65|Macarrones:1:0.96
+C9056,Alameda,Málaga,09/05/2025 11:07,Leche:2:0.92|Macarrones:1:1.09|Papel higiénico:3:4.41|Pan de molde:2:1.62
+C4171,Marisma,Sevilla,09/05/2025 20:21,Pizza congelada:2:2.82|Agua mineral:1:0.63|Leche:1:0.87|Huevos:3:2.29
+C4783,Olivar,Jaén,09/05/2025 20:45,Pizza congelada:1:3.40|Huevos:2:2.60|Café molido:1:3.89|Tomate frito:2:0.87
+C9866,Marisma,Huelva,10/05/2025 11:10,Arroz:1:1.30|Jamón cocido:2:2.58|Agua mineral:1:0.63|Atún en lata:3:3.19|Huevos:1:2.29
+C3908,Alameda,Huelva,10/05/2025 13:19,Tomate frito:1:0.92|Pan de molde:2:1.62|Pechuga de pollo:1:5.98|Huevos:1:2.42
+C6168,Olivar,Córdoba,10/05/2025 13:51,Queso curado:2:5.83|Pechuga de pollo:1:6.00|Pan de molde:1:1.83|Agua mineral:6:0.60
+C4428,Olivar,Granada,11/05/2025 20:44,Yogur natural:1:1.56|Macarrones:3:1.21|Aceite de oliva:3:8.43|Manzanas:1:2.17
+C9988,Olivar,Jaén,12/05/2025 13:30,Agua mineral:6:0.60|Gazpacho:2:2.92|Tomate frito:4:0.87
+C5619,Levante,Almería,12/05/2025 14:08,Galletas:4:2.10|Leche:2:1.12
+C1929,Levante,Granada,12/05/2025 14:18,Pan de molde:1:1.92|Plátanos:3:2.15|Macarrones:2:1.26
+C4171,Girasol,Córdoba,12/05/2025 18:04,Zumo de naranja:2:1.91|Leche:1:0.92|Tomate frito:1:0.73|Arroz:1:1.17
+C2213,Girasol,Sevilla,13/05/2025 10:01,Agua mineral:1:0.55|Pizza congelada:2:2.63|Chocolate:3:1.56|Macarrones:2:0.96
+C8487,Marisma,Huelva,13/05/2025 12:02,Agua mineral:2:0.63|Pan de molde:2:1.54|Yogur natural:6:1.48|Leche:2:0.87
+C7000,Trébol,Sevilla,13/05/2025 17:31,Huevos:1:3.11|Café molido:2:4.39|Manzanas:1:2.71|Pan de molde:2:2.23
+C5164,Alameda,Cádiz,13/05/2025 19:41,Chocolate:1:1.63|Jamón cocido:1:2.71|Zumo de naranja:1:2.30|Queso curado:1:5.55
+C2045,Olivar,Jaén,14/05/2025 11:22,Huevos:1:2.60|Macarrones:2:1.21|Tomate frito:1:0.87|Leche:1:0.96
+C4516,Girasol,Jaén,14/05/2025 14:04,Atún en lata:4:2.71|Agua mineral:6:0.55|Yogur natural:1:1.31|Plátanos:1:1.68|Pizza congelada:1:2.63|Pan de molde:1:1.54
+C7397,Levante,Almería,14/05/2025 14:49,Pan de molde:2:1.92|Galletas:3:2.10|Queso curado:1:6.03|Atún en lata:3:3.56
+C9442,Olivar,Córdoba,14/05/2025 14:58,Yogur natural:1:1.56|Arroz:2:1.31|Pan de molde:3:1.83|Garbanzos:1:1.34|Café molido:1:3.89
+C9981,Marisma,Sevilla,15/05/2025 15:40,Agua mineral:1:0.63|Yogur natural:1:1.48|Atún en lata:2:3.19
+C7556,Marisma,Cádiz,15/05/2025 17:53,Yogur natural:3:1.48|Arroz:1:1.30|Leche:1:0.87|Agua mineral:1:0.63
+C8976,Levante,Granada,15/05/2025 21:10,Aceite de oliva:1:8.85|Jamón cocido:1:3.15
+C6476,Alameda,Granada,16/05/2025 11:25,Papel higiénico:1:4.41|Pechuga de pollo:2:5.98|Agua mineral:2:0.59|Yogur natural:1:1.44|Tomate frito:2:0.92|Queso curado:2:5.55
+C6199,Girasol,Almería,16/05/2025 12:55,Arroz:1:1.17|Pan de molde:3:1.54|Huevos:2:2.30
+C2384,Girasol,Sevilla,16/05/2025 13:08,Tomate frito:1:0.73|Plátanos:2:1.68|Pechuga de pollo:1:5.45|Yogur natural:2:1.31
+C1349,Girasol,Almería,16/05/2025 19:37,Macarrones:1:0.96|Galletas:2:1.65|Tomate frito:4:0.73|Pan de molde:2:1.54
+C5487,Alameda,Cádiz,17/05/2025 11:53,Aceite de oliva:1:8.24|Jamón cocido:3:2.71|Leche:6:0.92
+C3290,Trébol,Málaga,17/05/2025 16:34,Aceite de oliva:3:10.34|Pan de molde:2:2.23|Queso curado:1:7.33
+C4122,Girasol,Almería,19/05/2025 10:57,Tomate frito:3:0.73|Leche:1:0.92
+C2958,Girasol,Sevilla,19/05/2025 13:28,Pizza congelada:2:2.63|Galletas:4:1.65|Leche:2:0.92
+C1030,Olivar,Granada,19/05/2025 15:18,Leche:2:0.96|Pan de molde:1:1.83|Agua mineral:2:0.60|Pechuga de pollo:1:6.00|Detergente:1:8.79
+C1329,Girasol,Jaén,19/05/2025 17:37,Leche:3:0.92
+C1729,Girasol,Sevilla,20/05/2025 21:51,Plátanos:1:1.68|Pan de molde:2:1.54
+C9250,Marisma,Huelva,21/05/2025 18:24,Atún en lata:2:3.19|Agua mineral:1:0.63
+C9386,Olivar,Granada,21/05/2025 20:59,Pizza congelada:1:3.40|Yogur natural:3:1.56|Huevos:2:2.60
+C1505,Levante,Málaga,22/05/2025 21:17,Manzanas:2:2.50|Queso curado:1:6.03
+C6890,Girasol,Almería,23/05/2025 13:02,Aceite de oliva:2:6.73|Tomate frito:1:0.73|Pizza congelada:2:2.63|Arroz:2:1.17|Leche:2:0.92
+C4363,Trébol,Málaga,23/05/2025 19:31,Pizza congelada:1:3.93|Plátanos:4:2.46|Manzanas:1:2.71|Salmón:2:12.05
+C3200,Alameda,Granada,23/05/2025 20:50,Tomate frito:3:0.92|Huevos:3:2.42|Pan de molde:4:1.62
+C7785,Levante,Almería,24/05/2025 10:05,Queso curado:2:6.03|Papel higiénico:1:4.99|Zumo de naranja:1:2.63|Leche:2:1.12
+C2594,Girasol,Sevilla,24/05/2025 19:30,Leche:1:0.92|Pechuga de pollo:1:5.45|Huevos:3:2.30
+C1160,Olivar,Jaén,25/05/2025 18:43,Leche:1:0.96
+C5360,Alameda,Málaga,25/05/2025 21:24,Atún en lata:1:3.40|Queso curado:1:5.55|Tomate frito:1:0.92|Macarrones:4:1.09
+C2725,Girasol,Jaén,26/05/2025 12:33,Pechuga de pollo:2:5.45|Arroz:1:1.17|Agua mineral:2:0.55
+C9202,Levante,Málaga,26/05/2025 12:47,Aceite de oliva:3:8.85
+C6035,Marisma,Huelva,26/05/2025 14:50,Pan de molde:2:1.54|Huevos:1:2.29|Leche:1:0.87|Plátanos:1:1.78
+C6996,Levante,Granada,26/05/2025 19:26,Atún en lata:2:3.56|Detergente:2:10.53|Pan de molde:1:1.92|Zumo de naranja:1:2.63|Plátanos:2:2.15|Leche:2:1.12
+C5234,Levante,Granada,26/05/2025 19:49,Agua mineral:1:0.66|Galletas:2:2.10
+C4683,Olivar,Jaén,26/05/2025 20:15,Manzanas:1:2.17|Tomate frito:3:0.87|Gazpacho:2:2.92|Pizza congelada:2:3.40
+C1900,Alameda,Málaga,26/05/2025 20:52,Pan de molde:2:1.62|Tomate frito:1:0.92|Leche:2:0.92|Papel higiénico:1:4.41|Agua mineral:1:0.59|Aceite de oliva:1:8.24
+C4620,Alameda,Málaga,27/05/2025 12:41,Atún en lata:2:3.40|Pechuga de pollo:3:5.98
+C5234,Trébol,Sevilla,27/05/2025 18:29,Leche:1:1.24|Huevos:1:3.11|Manzanas:2:2.71
+C5540,Girasol,Almería,27/05/2025 19:11,Leche:1:0.92|Pechuga de pollo:3:5.45|Galletas:1:1.65|Yogur natural:2:1.31|Huevos:1:2.30|Tomate frito:2:0.73
+C6220,Levante,Málaga,27/05/2025 21:08,Tomate frito:1:1.00|Agua mineral:1:0.66|Macarrones:1:1.26|Aceite de oliva:2:8.85
+C1896,Alameda,Málaga,27/05/2025 21:22,Zumo de naranja:1:2.30
+C9434,Alameda,Granada,27/05/2025 21:49,Café molido:2:3.53|Manzanas:1:2.16|Agua mineral:6:0.59
+C2903,Trébol,Málaga,28/05/2025 11:39,Leche:1:1.24|Pan de molde:2:2.23|Manzanas:2:2.71|Huevos:3:3.11|Chocolate:1:2.28|Aceite de oliva:1:10.34
+C3948,Levante,Almería,28/05/2025 12:09,Zumo de naranja:1:2.63|Manzanas:1:2.50
+C9913,Girasol,Sevilla,28/05/2025 13:18,Papel higiénico:1:3.77|Leche:2:0.92|Plátanos:2:1.68|Macarrones:1:0.96
+C2835,Alameda,Huelva,28/05/2025 15:25,Pan de molde:2:1.62|Leche:2:0.92|Huevos:1:2.42
+C7882,Marisma,Huelva,28/05/2025 18:28,Arroz:1:1.30|Agua mineral:2:0.63|Huevos:2:2.29|Atún en lata:3:3.19|Pan de molde:1:1.54|Leche:3:0.87
+C8050,Alameda,Málaga,29/05/2025 09:17,Aceite de oliva:2:8.24|Yogur natural:1:1.44|Manzanas:2:2.16|Leche:3:0.92
+C2347,Girasol,Córdoba,29/05/2025 11:37,Leche:4:0.92|Galletas:2:1.65
+C2926,Alameda,Málaga,29/05/2025 12:22,Café molido:1:3.53|Detergente:1:8.31|Tomate frito:2:0.92|Leche:2:0.92|Yogur natural:1:1.44
+C1610,Olivar,Jaén,29/05/2025 14:21,Tomate frito:1:0.87|Agua mineral:6:0.60|Huevos:1:2.60|Manzanas:4:2.17
+C2301,Girasol,Almería,29/05/2025 18:15,Chocolate:2:1.56|Arroz:2:1.17|Yogur natural:2:1.31|Pan de molde:1:1.54
+C1900,Girasol,Sevilla,29/05/2025 19:11,Pan de molde:1:1.54
+C8014,Levante,Almería,30/05/2025 12:20,Manzanas:1:2.50
+C1269,Alameda,Granada,30/05/2025 13:46,Leche:1:0.92|Pechuga de pollo:2:5.98|Chocolate:2:1.63|Huevos:1:2.42
+C8148,Levante,Granada,30/05/2025 14:09,Pan de molde:4:1.92
+C3520,Girasol,Sevilla,30/05/2025 19:38,Pechuga de pollo:1:5.45|Zumo de naranja:1:1.91|Yogur natural:1:1.31|Garbanzos:1:1.09|Huevos:1:2.30|Chocolate:1:1.56
+C5922,Girasol,Jaén,30/05/2025 20:49,Yogur natural:1:1.31|Agua mineral:1:0.55|Plátanos:1:1.68|Macarrones:3:0.96|Pan de molde:3:1.54|Galletas:4:1.65
+C9056,Girasol,Jaén,31/05/2025 10:39,Tomate frito:2:0.73
+C7556,Marisma,Sevilla,31/05/2025 11:46,Plátanos:1:1.78|Atún en lata:1:3.19|Aceite de oliva:1:7.43|Agua mineral:1:0.63
+C1712,Girasol,Córdoba,31/05/2025 12:44,Huevos:3:2.30|Leche:1:0.92|Yogur natural:1:1.31|Chocolate:1:1.56|Atún en lata:1:2.71
+C1595,Alameda,Málaga,31/05/2025 13:35,Café molido:1:3.53|Leche:3:0.92|Agua mineral:2:0.59|Queso curado:2:5.55
+C5685,Alameda,Sevilla,31/05/2025 15:49,Zumo de naranja:3:2.30|Huevos:1:2.42|Arroz:2:1.28
+C6199,Trébol,Málaga,31/05/2025 18:03,Plátanos:3:2.46|Jamón cocido:2:3.68|Leche:1:1.24|Salmón:1:12.05|Manzanas:2:2.71
+C6476,Levante,Almería,31/05/2025 19:33,Manzanas:1:2.50|Tomate frito:1:1.00|Macarrones:1:1.26|Galletas:2:2.10
+C2365,Levante,Granada,31/05/2025 19:34,Galletas:1:2.10|Leche:6:1.12
+C2880,Girasol,Sevilla,01/06/2025 11:01,Macarrones:1:0.96|Plátanos:1:1.68|Pan de molde:2:1.54|Yogur natural:2:1.31|Agua mineral:1:0.55|Leche:1:0.92
+C1772,Girasol,Córdoba,01/06/2025 11:40,Huevos:3:2.30|Pan de molde:1:1.54|Pechuga de pollo:1:5.45|Leche:1:0.92|Garbanzos:3:1.09|Pizza congelada:1:2.63
+C4516,Marisma,Huelva,01/06/2025 12:36,Pan de molde:2:1.54|Atún en lata:1:3.19
+C9913,Alameda,Cádiz,01/06/2025 18:30,Jamón cocido:2:2.71|Macarrones:2:1.09|Yogur natural:1:1.44|Queso curado:2:5.55
+C3181,Levante,Granada,02/06/2025 11:18,Detergente:1:10.53|Leche:1:1.12|Tomate frito:1:1.00|Papel higiénico:2:4.99|Gazpacho:3:2.88|Macarrones:1:1.26
+C4702,Girasol,Córdoba,02/06/2025 11:22,Tomate frito:2:0.73|Pan de molde:4:1.54
+C7823,Girasol,Córdoba,02/06/2025 13:30,Chocolate:2:1.56|Plátanos:3:1.68|Galletas:1:1.65|Garbanzos:3:1.09|Agua mineral:2:0.55
+C4428,Trébol,Málaga,02/06/2025 18:09,Pechuga de pollo:1:7.88|Jamón cocido:2:3.68|Plátanos:2:2.46|Aceite de oliva:1:10.34|Leche:1:1.24
+C2817,Alameda,Málaga,02/06/2025 18:20,Chocolate:1:1.63|Aceite de oliva:1:8.24
+C5086,Alameda,Granada,02/06/2025 21:00,Manzanas:3:2.16|Jamón cocido:3:2.71
+C4698,Alameda,Granada,03/06/2025 11:52,Zumo de naranja:1:2.30|Pan de molde:3:1.62|Manzanas:2:2.16
+C6654,Alameda,Sevilla,03/06/2025 12:00,Pechuga de pollo:1:5.98|Atún en lata:1:3.40
+C1160,Levante,Granada,03/06/2025 12:04,Zumo de naranja:1:2.63|Leche:1:1.12|Papel higiénico:1:4.99|Agua mineral:1:0.66|Pan de molde:3:1.92|Jamón cocido:3:3.15
+C1336,Marisma,Huelva,03/06/2025 12:06,Plátanos:1:1.78|Zumo de naranja:1:2.11|Gazpacho:2:2.48
+C1721,Girasol,Córdoba,03/06/2025 14:21,Agua mineral:2:0.55|Arroz:4:1.17|Galletas:1:1.65
+C1610,Levante,Granada,03/06/2025 16:03,Aceite de oliva:2:8.85|Tomate frito:1:1.00|Leche:2:1.12
+C9541,Olivar,Jaén,03/06/2025 19:24,Chocolate:1:1.84|Agua mineral:2:0.60|Aceite de oliva:1:8.43|Leche:6:0.96
+C4115,Girasol,Sevilla,03/06/2025 20:49,Agua mineral:3:0.55|Chocolate:2:1.56|Tomate frito:1:0.73|Atún en lata:4:2.71
+C7900,Alameda,Cádiz,04/06/2025 12:40,Chocolate:1:1.63|Pan de molde:4:1.62|Queso curado:3:5.55|Aceite de oliva:4:8.24
+C3584,Alameda,Granada,04/06/2025 15:20,Agua mineral:6:0.59|Chocolate:1:1.63
+C1518,Levante,Almería,04/06/2025 18:13,Agua mineral:4:0.66|Aceite de oliva:1:8.85|Galletas:1:2.10
+C8665,Levante,Granada,04/06/2025 19:33,Pan de molde:1:1.92|Atún en lata:2:3.56|Manzanas:1:2.50|Tomate frito:3:1.00|Leche:1:1.12
+C9459,Girasol,Jaén,05/06/2025 13:46,Huevos:1:2.30|Tomate frito:1:0.73|Macarrones:1:0.96|Agua mineral:1:0.55|Pizza congelada:3:2.63
+C7387,Alameda,Huelva,05/06/2025 19:21,Salmón:1:9.66|Leche:2:0.92|Huevos:1:2.42
+C5265,Girasol,Almería,06/06/2025 16:40,Pan de molde:1:1.54|Pechuga de pollo:2:5.45
+C8084,Marisma,Cádiz,06/06/2025 20:02,Agua mineral:1:0.63|Pizza congelada:1:2.82|Leche:3:0.87
+C3749,Alameda,Sevilla,07/06/2025 09:52,Macarrones:4:1.09|Plátanos:1:2.08|Queso curado:2:5.55|Tomate frito:2:0.92
+C2963,Levante,Málaga,07/06/2025 11:55,Tomate frito:2:1.00
+C4237,Alameda,Málaga,07/06/2025 13:28,Yogur natural:2:1.44|Tomate frito:1:0.92|Papel higiénico:1:4.41|Chocolate:2:1.63|Café molido:1:3.53
+C2755,Alameda,Sevilla,07/06/2025 13:30,Yogur natural:1:1.44|Aceite de oliva:1:8.24|Agua mineral:1:0.59|Macarrones:2:1.09
+C9988,Olivar,Jaén,08/06/2025 15:28,Aceite de oliva:1:8.43|Macarrones:1:1.21
+C2398,Alameda,Huelva,08/06/2025 17:59,Plátanos:1:2.08|Manzanas:1:2.16|Huevos:1:2.42|Agua mineral:1:0.59|Queso curado:3:5.55|Leche:2:0.92
+C9252,Alameda,Málaga,08/06/2025 19:08,Yogur natural:2:1.44|Café molido:1:3.53|Pan de molde:1:1.62|Arroz:2:1.28|Huevos:4:2.42|Plátanos:1:2.08
+C3682,Girasol,Sevilla,08/06/2025 20:51,Aceite de oliva:1:6.73|Tomate frito:2:0.73
+C1729,Trébol,Málaga,09/06/2025 12:35,Jamón cocido:1:3.68|Pizza congelada:1:3.93|Leche:1:1.24|Papel higiénico:1:5.03|Manzanas:2:2.71|Salmón:2:12.05
+C7795,Girasol,Córdoba,09/06/2025 19:32,Aceite de oliva:2:6.73|Huevos:2:2.30
+C1244,Levante,Almería,09/06/2025 19:48,Pan de molde:2:1.92|Manzanas:2:2.50|Zumo de naranja:2:2.63|Agua mineral:3:0.66|Plátanos:1:2.15|Galletas:3:2.10
+C9202,Girasol,Jaén,10/06/2025 13:14,Pan de molde:2:1.54|Yogur natural:1:1.31|Huevos:2:2.30
+C7102,Marisma,Cádiz,10/06/2025 13:38,Plátanos:2:1.78|Pan de molde:1:1.54|Atún en lata:2:3.19|Jamón cocido:1:2.58|Leche:3:0.87
+C8483,Levante,Granada,10/06/2025 17:02,Tomate frito:4:1.00|Salmón:1:11.05|Leche:6:1.12|Manzanas:2:2.50|Papel higiénico:1:4.99
+C3682,Marisma,Huelva,10/06/2025 18:24,Agua mineral:1:0.63|Atún en lata:2:3.19
+C5301,Marisma,Huelva,10/06/2025 19:24,Huevos:2:2.29|Pan de molde:2:1.54|Plátanos:4:1.78|Yogur natural:1:1.48|Jamón cocido:1:2.58
+C5599,Marisma,Sevilla,11/06/2025 10:12,Huevos:3:2.29|Agua mineral:1:0.63|Leche:2:0.87
+C4683,Alameda,Cádiz,11/06/2025 10:43,Plátanos:1:2.08|Aceite de oliva:2:8.24|Pechuga de pollo:1:5.98
+C9252,Alameda,Cádiz,11/06/2025 13:57,Chocolate:4:1.63|Leche:1:0.92|Manzanas:1:2.16|Pan de molde:3:1.62
+C7387,Alameda,Málaga,11/06/2025 16:32,Atún en lata:2:3.40|Huevos:1:2.42|Leche:1:0.92|Salmón:1:9.66
+C1772,Alameda,Cádiz,11/06/2025 17:48,Arroz:1:1.28|Leche:2:0.92|Macarrones:1:1.09
+C1741,Girasol,Jaén,11/06/2025 21:41,Huevos:1:2.30|Pechuga de pollo:2:5.45|Papel higiénico:1:3.77|Leche:6:0.92|Galletas:1:1.65
+C2594,Olivar,Jaén,12/06/2025 11:40,Arroz:1:1.31|Leche:1:0.96|Huevos:2:2.60
+C9459,Trébol,Sevilla,12/06/2025 13:22,Salmón:2:12.05|Jamón cocido:6:3.68|Manzanas:6:2.71|Leche:1:1.24|Huevos:2:3.11|Plátanos:1:2.46
+C5490,Levante,Málaga,12/06/2025 13:33,Plátanos:2:2.15|Leche:1:1.12|Galletas:1:2.10|Tomate frito:2:1.00
+C1729,Alameda,Sevilla,12/06/2025 13:58,Macarrones:1:1.09|Zumo de naranja:2:2.30
+C9056,Alameda,Málaga,12/06/2025 17:26,Plátanos:1:2.08|Salmón:1:9.66|Tomate frito:1:0.92|Huevos:2:2.42
+C2963,Olivar,Jaén,12/06/2025 19:44,Huevos:1:2.60|Agua mineral:1:0.60|Manzanas:2:2.17|Pizza congelada:2:3.40|Macarrones:2:1.21
+C7728,Marisma,Cádiz,13/06/2025 15:40,Leche:2:0.87|Yogur natural:1:1.48
+C4497,Marisma,Sevilla,13/06/2025 18:26,Pizza congelada:2:2.82|Plátanos:2:1.78|Pan de molde:2:1.54
+C3228,Marisma,Huelva,14/06/2025 19:06,Leche:6:0.87|Zumo de naranja:1:2.11|Gazpacho:1:2.48|Agua mineral:2:0.63
+C1244,Girasol,Jaén,15/06/2025 18:14,Leche:1:0.92|Agua mineral:3:0.55|Huevos:1:2.30|Garbanzos:3:1.09
+C2875,Marisma,Cádiz,15/06/2025 19:48,Huevos:2:2.29|Agua mineral:4:0.63|Café molido:1:3.42
+C4408,Alameda,Málaga,16/06/2025 14:08,Queso curado:1:5.55|Agua mineral:1:0.59|Jamón cocido:1:2.71
+C9459,Alameda,Málaga,16/06/2025 16:37,Chocolate:1:1.63|Papel higiénico:1:4.41|Salmón:1:9.66|Leche:2:0.92
+C3755,Alameda,Málaga,16/06/2025 19:56,Macarrones:3:1.09|Yogur natural:1:1.44|Zumo de naranja:4:2.30|Manzanas:4:2.16|Arroz:1:1.28
+C7102,Levante,Granada,16/06/2025 21:19,Manzanas:3:2.50|Galletas:1:2.10|Agua mineral:1:0.66|Atún en lata:2:3.56|Plátanos:1:2.15|Tomate frito:1:1.00
+C5427,Girasol,Almería,17/06/2025 10:06,Tomate frito:4:0.73
+C2958,Olivar,Jaén,17/06/2025 12:00,Yogur natural:3:1.56|Arroz:2:1.31|Tomate frito:1:0.87|Agua mineral:2:0.60
+C8207,Olivar,Córdoba,17/06/2025 12:56,Tomate frito:2:0.87|Garbanzos:1:1.34|Pechuga de pollo:3:6.00
+C5686,Alameda,Málaga,17/06/2025 13:19,Pan de molde:1:1.62|Yogur natural:1:1.44
+C2725,Alameda,Huelva,17/06/2025 19:22,Arroz:3:1.28|Tomate frito:1:0.92|Manzanas:1:2.16
+C3520,Marisma,Cádiz,18/06/2025 13:08,Aceite de oliva:1:7.43|Jamón cocido:2:2.58|Gazpacho:2:2.48|Leche:2:0.87
+C6199,Marisma,Cádiz,18/06/2025 14:23,Jamón cocido:2:2.58|Garbanzos:1:1.25
+C5922,Levante,Málaga,18/06/2025 17:56,Plátanos:3:2.15|Pan de molde:1:1.92|Aceite de oliva:1:8.85
+C6492,Trébol,Sevilla,18/06/2025 21:55,Jamón cocido:1:3.68|Pan de molde:1:2.23|Aceite de oliva:1:10.34|Papel higiénico:1:5.03|Huevos:2:3.11
+C6962,Levante,Granada,19/06/2025 10:21,Pan de molde:3:1.92|Leche:1:1.12|Galletas:4:2.10
+C6027,Girasol,Sevilla,19/06/2025 10:48,Macarrones:3:0.96|Tomate frito:2:0.73|Leche:1:0.92|Chocolate:2:1.56|Agua mineral:3:0.55
+C1023,Alameda,Málaga,19/06/2025 10:57,Atún en lata:1:3.40|Plátanos:3:2.08|Zumo de naranja:3:2.30
+C2850,Alameda,Granada,19/06/2025 12:16,Zumo de naranja:1:2.30|Agua mineral:1:0.59|Macarrones:1:1.09|Leche:1:0.92
+C1160,Girasol,Córdoba,19/06/2025 16:43,Plátanos:2:1.68|Arroz:2:1.17|Leche:6:0.92|Atún en lata:1:2.71|Zumo de naranja:2:1.91|Agua mineral:1:0.55
+C5496,Levante,Granada,19/06/2025 19:32,Pan de molde:2:1.92|Queso curado:4:6.03
+C3783,Levante,Almería,19/06/2025 20:34,Plátanos:2:2.15|Galletas:2:2.10
+C5685,Girasol,Almería,20/06/2025 13:07,Pan de molde:2:1.54|Atún en lata:1:2.71|Aceite de oliva:1:6.73|Macarrones:1:0.96|Leche:6:0.92|Yogur natural:1:1.31
+C8976,Levante,Almería,20/06/2025 19:21,Plátanos:1:2.15|Queso curado:1:6.03|Gazpacho:1:2.88|Zumo de naranja:1:2.63
+C7086,Olivar,Córdoba,21/06/2025 11:28,Huevos:1:2.60|Agua mineral:2:0.60|Chocolate:1:1.84|Pechuga de pollo:6:6.00
+C2594,Trébol,Sevilla,21/06/2025 13:08,Chocolate:2:2.28|Café molido:3:4.39
+C1030,Girasol,Jaén,21/06/2025 17:46,Yogur natural:1:1.31|Plátanos:3:1.68
+C4497,Girasol,Córdoba,21/06/2025 19:18,Tomate frito:6:0.73|Yogur natural:2:1.31|Macarrones:1:0.96
+C4074,Alameda,Sevilla,21/06/2025 20:22,Agua mineral:2:0.59|Pechuga de pollo:2:5.98|Arroz:3:1.28
+C4237,Girasol,Sevilla,22/06/2025 09:20,Yogur natural:2:1.31|Pechuga de pollo:3:5.45|Atún en lata:1:2.71
+C2301,Trébol,Málaga,22/06/2025 09:29,Pizza congelada:2:3.93
+C1608,Girasol,Córdoba,22/06/2025 12:08,Garbanzos:3:1.09|Zumo de naranja:3:1.91|Yogur natural:4:1.31|Tomate frito:1:0.73|Aceite de oliva:2:6.73
+C1349,Levante,Granada,22/06/2025 13:25,Pan de molde:2:1.92|Plátanos:2:2.15|Agua mineral:2:0.66
+C4702,Alameda,Cádiz,22/06/2025 15:27,Zumo de naranja:1:2.30
+C7701,Marisma,Sevilla,22/06/2025 17:44,Pizza congelada:1:2.82|Agua mineral:1:0.63|Pan de molde:2:1.54
+C9511,Alameda,Cádiz,22/06/2025 20:38,Arroz:1:1.28|Salmón:1:9.66|Agua mineral:1:0.59|Yogur natural:1:1.44|Pan de molde:1:1.62|Aceite de oliva:1:8.24
+C7701,Levante,Almería,23/06/2025 09:24,Plátanos:2:2.15|Macarrones:1:1.26|Aceite de oliva:2:8.85|Agua mineral:1:0.66|Tomate frito:2:1.00|Manzanas:1:2.50
+C1712,Marisma,Sevilla,23/06/2025 10:31,Leche:2:0.87|Pan de molde:1:1.54|Huevos:1:2.29|Zumo de naranja:2:2.11
+C4428,Alameda,Granada,23/06/2025 11:54,Agua mineral:1:0.59|Yogur natural:1:1.44|Manzanas:2:2.16|Leche:4:0.92|Pan de molde:2:1.62
+C6120,Levante,Almería,23/06/2025 18:51,Jamón cocido:3:3.15|Macarrones:1:1.26|Salmón:2:11.05
+C4965,Girasol,Sevilla,23/06/2025 21:35,Leche:1:0.92|Tomate frito:2:0.73|Atún en lata:3:2.71
+C3908,Girasol,Córdoba,24/06/2025 11:07,Leche:3:0.92|Huevos:1:2.30|Tomate frito:1:0.73|Yogur natural:1:1.31|Pizza congelada:3:2.63
+C2213,Girasol,Jaén,24/06/2025 13:01,Agua mineral:2:0.55|Yogur natural:2:1.31|Huevos:2:2.30|Plátanos:3:1.68|Zumo de naranja:1:1.91|Tomate frito:2:0.73
+C1030,Olivar,Córdoba,24/06/2025 17:25,Macarrones:1:1.21|Yogur natural:2:1.56|Pan de molde:1:1.83
+C4253,Trébol,Sevilla,25/06/2025 11:11,Detergente:2:11.23|Café molido:1:4.39|Leche:1:1.24|Aceite de oliva:1:10.34|Jamón cocido:3:3.68|Plátanos:3:2.46
+C7823,Alameda,Huelva,25/06/2025 14:34,Tomate frito:1:0.92|Macarrones:2:1.09|Manzanas:2:2.16|Yogur natural:2:1.44
+C2850,Alameda,Málaga,25/06/2025 16:23,Chocolate:1:1.63|Agua mineral:2:0.59|Papel higiénico:2:4.41
+C3749,Marisma,Huelva,25/06/2025 18:29,Agua mineral:2:0.63|Leche:3:0.87|Aceite de oliva:3:7.43
+C2755,Alameda,Málaga,25/06/2025 20:58,Pan de molde:3:1.62|Aceite de oliva:1:8.24|Leche:2:0.92|Agua mineral:1:0.59|Chocolate:1:1.63|Manzanas:2:2.16
+C5852,Alameda,Cádiz,26/06/2025 09:14,Detergente:2:8.31|Pan de molde:1:1.62
+C2347,Girasol,Almería,26/06/2025 10:59,Agua mineral:1:0.55|Tomate frito:1:0.73|Aceite de oliva:1:6.73|Pan de molde:1:1.54|Galletas:1:1.65
+C9613,Girasol,Almería,26/06/2025 11:18,Leche:1:0.92|Tomate frito:3:0.73|Aceite de oliva:2:6.73|Huevos:2:2.30
+C7882,Marisma,Sevilla,26/06/2025 17:58,Huevos:1:2.29|Gazpacho:2:2.48|Leche:1:0.87|Arroz:1:1.30|Atún en lata:1:3.19
+C9842,Girasol,Córdoba,26/06/2025 18:41,Zumo de naranja:4:1.91|Pizza congelada:2:2.63|Pechuga de pollo:1:5.45|Pan de molde:1:1.54
+C9988,Girasol,Almería,27/06/2025 11:50,Plátanos:1:1.68|Huevos:1:2.30|Zumo de naranja:1:1.91|Galletas:4:1.65
+C5686,Alameda,Sevilla,27/06/2025 14:52,Yogur natural:2:1.44|Leche:2:0.92|Café molido:2:3.53
+C8390,Girasol,Jaén,27/06/2025 18:29,Aceite de oliva:1:6.73|Galletas:4:1.65|Papel higiénico:2:3.77
+C8889,Girasol,Sevilla,28/06/2025 09:39,Leche:1:0.92|Pechuga de pollo:1:5.45|Huevos:4:2.30|Garbanzos:1:1.09
+C5233,Alameda,Cádiz,28/06/2025 19:06,Leche:1:0.92|Macarrones:2:1.09|Yogur natural:1:1.44|Papel higiénico:6:4.41
+C1329,Alameda,Sevilla,28/06/2025 21:08,Arroz:2:1.28|Yogur natural:1:1.44|Café molido:4:3.53
+C5619,Girasol,Córdoba,29/06/2025 11:56,Yogur natural:1:1.31|Tomate frito:2:0.73|Arroz:1:1.17|Galletas:1:1.65
+C3386,Olivar,Córdoba,29/06/2025 11:59,Arroz:1:1.31|Pan de molde:2:1.83|Tomate frito:2:0.87|Chocolate:1:1.84|Leche:2:0.96
+C1030,Olivar,Granada,29/06/2025 17:48,Aceite de oliva:1:8.43|Pan de molde:1:1.83|Agua mineral:4:0.60|Chocolate:1:1.84|Huevos:1:2.60
+C4363,Olivar,Granada,29/06/2025 17:55,Huevos:1:2.60|Pan de molde:1:1.83
+C5922,Girasol,Almería,29/06/2025 19:28,Leche:2:0.92|Pan de molde:2:1.54
+C9250,Olivar,Jaén,30/06/2025 12:22,Leche:1:0.96|Pan de molde:2:1.83|Chocolate:2:1.84|Pizza congelada:4:3.40
+C2131,Marisma,Huelva,30/06/2025 13:43,Pan de molde:2:1.54|Huevos:2:2.29|Leche:6:0.87|Jamón cocido:3:2.58
+C6756,Levante,Málaga,30/06/2025 20:46,Manzanas:1:2.50|Detergente:1:10.53|Galletas:1:2.10|Agua mineral:6:0.66
+C9386,Marisma,Sevilla,01/07/2025 12:10,Yogur natural:3:1.44|Jamón cocido:1:2.64|Zumo de naranja:1:2.04|Plátanos:4:1.91|Aceite de oliva:2:7.17
+C2926,Girasol,Sevilla,01/07/2025 18:57,Tomate frito:1:0.73|Leche:1:0.91
+C5427,Girasol,Jaén,01/07/2025 21:01,Macarrones:3:1.02|Leche:1:0.91|Zumo de naranja:4:1.89
+C3778,Girasol,Jaén,02/07/2025 17:02,Tomate frito:1:0.73|Chocolate:2:1.58|Huevos:1:2.27|Arroz:2:1.14
+C9678,Alameda,Granada,02/07/2025 19:07,Yogur natural:2:1.49|Pechuga de pollo:1:6.22|Arroz:1:1.36|Zumo de naranja:1:2.30|Leche:2:0.94|Pan de molde:2:1.72
+C6328,Marisma,Sevilla,02/07/2025 19:48,Gazpacho:1:2.69
+C3515,Girasol,Sevilla,03/07/2025 12:11,Agua mineral:3:0.56
+C9712,Marisma,Huelva,03/07/2025 12:33,Huevos:1:2.34
+C8487,Girasol,Almería,03/07/2025 12:48,Huevos:1:2.27|Tomate frito:2:0.73|Agua mineral:1:0.56
+C5265,Alameda,Sevilla,03/07/2025 13:50,Arroz:1:1.36|Agua mineral:1:0.59|Zumo de naranja:1:2.30
+C8483,Trébol,Sevilla,04/07/2025 14:56,Jamón cocido:1:3.60|Pizza congelada:2:3.93|Aceite de oliva:1:10.45|Leche:2:1.23|Manzanas:2:2.81
+C2799,Olivar,Córdoba,04/07/2025 18:16,Gazpacho:3:3.03|Pan de molde:2:1.83|Huevos:1:2.70
+C3243,Girasol,Sevilla,05/07/2025 13:33,Yogur natural:3:1.37|Galletas:1:1.69|Papel higiénico:2:3.82|Macarrones:4:1.02|Huevos:2:2.27
+C5922,Alameda,Huelva,05/07/2025 14:12,Zumo de naranja:1:2.30|Plátanos:2:2.09|Manzanas:3:2.21
+C6575,Olivar,Granada,05/07/2025 17:33,Pizza congelada:4:3.33|Leche:1:1.00|Yogur natural:2:1.51|Arroz:1:1.38
+C3908,Olivar,Jaén,05/07/2025 19:15,Queso curado:2:5.88|Macarrones:1:1.17
+C2045,Girasol,Córdoba,05/07/2025 19:44,Huevos:1:2.27|Aceite de oliva:2:7.15|Arroz:2:1.14|Pechuga de pollo:2:5.36|Galletas:4:1.69|Plátanos:2:1.64
+C6441,Alameda,Sevilla,05/07/2025 20:19,Manzanas:2:2.21|Leche:1:0.94|Chocolate:1:1.65
+C3118,Marisma,Cádiz,06/07/2025 12:07,Pan de molde:1:1.62|Yogur natural:1:1.44|Pizza congelada:1:2.95
+C5490,Trébol,Málaga,06/07/2025 17:45,Detergente:3:11.10|Pechuga de pollo:3:7.85|Huevos:4:3.02
+C2398,Trébol,Sevilla,06/07/2025 19:30,Leche:1:1.23
+C3749,Alameda,Málaga,06/07/2025 19:46,Macarrones:2:1.15|Yogur natural:1:1.49|Chocolate:4:1.65|Agua mineral:1:0.59
+C2903,Olivar,Jaén,06/07/2025 19:55,Agua mineral:6:0.63|Café molido:1:3.83|Chocolate:1:1.84
+C5557,Levante,Granada,06/07/2025 20:31,Jamón cocido:1:3.16|Tomate frito:4:0.96|Zumo de naranja:1:2.60|Gazpacho:4:2.88
+C6199,Girasol,Sevilla,06/07/2025 20:56,Pan de molde:4:1.57|Macarrones:1:1.02|Yogur natural:1:1.37|Tomate frito:4:0.73
+C2301,Girasol,Sevilla,07/07/2025 13:48,Zumo de naranja:2:1.89
+C9202,Alameda,Huelva,07/07/2025 21:06,Agua mineral:2:0.59|Pechuga de pollo:1:6.22|Plátanos:2:2.09|Huevos:2:2.42|Leche:2:0.94|Yogur natural:3:1.49
+C2398,Alameda,Granada,08/07/2025 13:10,Detergente:1:8.58|Queso curado:4:5.84|Yogur natural:3:1.49
+C4122,Alameda,Sevilla,08/07/2025 13:16,Huevos:2:2.42|Plátanos:1:2.09|Macarrones:2:1.15|Agua mineral:1:0.59|Atún en lata:2:3.36
+C8765,Girasol,Sevilla,08/07/2025 13:54,Huevos:1:2.27|Pan de molde:2:1.57|Arroz:2:1.14
+C6441,Alameda,Sevilla,08/07/2025 18:01,Manzanas:3:2.21|Macarrones:3:1.15|Leche:1:0.94|Arroz:2:1.36
+C2594,Girasol,Jaén,09/07/2025 11:43,Yogur natural:1:1.37|Arroz:2:1.14|Garbanzos:2:1.11
+C8665,Alameda,Cádiz,09/07/2025 19:07,Macarrones:1:1.15|Huevos:4:2.42|Aceite de oliva:1:8.28|Agua mineral:4:0.59
+C1030,Levante,Granada,09/07/2025 19:46,Leche:2:1.13|Pan de molde:1:1.92|Plátanos:2:2.27
+C8288,Trébol,Sevilla,10/07/2025 15:42,Jamón cocido:3:3.60|Leche:1:1.23
+C7882,Alameda,Granada,10/07/2025 18:16,Agua mineral:1:0.59|Leche:1:0.94|Huevos:2:2.42|Café molido:2:3.64|Plátanos:2:2.09
+C2391,Marisma,Cádiz,10/07/2025 18:59,Pizza congelada:4:2.95|Plátanos:1:1.91|Yogur natural:3:1.44|Leche:1:0.91|Agua mineral:1:0.62
+C1712,Alameda,Cádiz,10/07/2025 19:20,Yogur natural:1:1.49|Tomate frito:1:0.92|Macarrones:4:1.15
+C8469,Alameda,Sevilla,11/07/2025 09:00,Tomate frito:1:0.92|Yogur natural:2:1.49
+C8390,Alameda,Huelva,11/07/2025 14:51,Detergente:2:8.58|Aceite de oliva:3:8.28|Pechuga de pollo:1:6.22
+C9386,Trébol,Sevilla,11/07/2025 15:38,Pan de molde:1:2.24|Plátanos:1:2.56
+C4516,Alameda,Huelva,11/07/2025 18:35,Manzanas:4:2.21|Chocolate:2:1.65|Jamón cocido:2:2.69|Plátanos:2:2.09
+C2755,Marisma,Cádiz,11/07/2025 20:03,Arroz:1:1.29|Aceite de oliva:4:7.17|Plátanos:2:1.91|Leche:2:0.91
+C7701,Marisma,Huelva,12/07/2025 11:01,Huevos:3:2.34|Yogur natural:3:1.44|Agua mineral:1:0.62|Arroz:1:1.29
+C2926,Girasol,Sevilla,12/07/2025 11:08,Pechuga de pollo:1:5.36|Atún en lata:1:2.82|Leche:1:0.91|Yogur natural:2:1.37|Plátanos:1:1.64|Garbanzos:2:1.11
+C9056,Girasol,Córdoba,12/07/2025 12:02,Macarrones:2:1.02|Pechuga de pollo:2:5.36|Pan de molde:1:1.57|Tomate frito:1:0.73
+C9654,Girasol,Sevilla,12/07/2025 12:12,Yogur natural:1:1.37|Garbanzos:1:1.11|Galletas:1:1.69|Leche:2:0.91|Macarrones:1:1.02
+C7126,Olivar,Granada,12/07/2025 13:15,Chocolate:2:1.84|Café molido:1:3.83|Aceite de oliva:1:8.26|Leche:1:1.00
+C3228,Girasol,Córdoba,12/07/2025 15:20,Pan de molde:2:1.57|Papel higiénico:1:3.82|Pechuga de pollo:1:5.36|Arroz:2:1.14|Agua mineral:1:0.56
+C2365,Levante,Málaga,12/07/2025 17:01,Pan de molde:1:1.92
+C6441,Levante,Granada,13/07/2025 11:58,Leche:2:1.13|Galletas:3:2.08
+C5360,Alameda,Cádiz,13/07/2025 13:47,Yogur natural:1:1.49|Huevos:1:2.42|Agua mineral:2:0.59
+C1900,Olivar,Córdoba,13/07/2025 13:58,Chocolate:2:1.84|Aceite de oliva:1:8.26|Agua mineral:1:0.63
+C2391,Marisma,Huelva,13/07/2025 17:14,Pizza congelada:2:2.95|Plátanos:2:1.91
+C4683,Marisma,Huelva,13/07/2025 17:30,Agua mineral:4:0.62|Leche:1:0.91|Gazpacho:4:2.69|Aceite de oliva:1:7.17|Atún en lata:3:3.26|Pan de molde:2:1.62
+C5923,Marisma,Cádiz,13/07/2025 20:05,Pan de molde:1:1.62|Atún en lata:1:3.26|Arroz:1:1.29
+C2384,Trébol,Málaga,13/07/2025 20:47,Salmón:2:12.26|Leche:6:1.23|Pechuga de pollo:1:7.85|Aceite de oliva:2:10.45|Plátanos:1:2.56|Pan de molde:2:2.24
+C5265,Girasol,Sevilla,14/07/2025 11:48,Leche:3:0.91|Aceite de oliva:1:7.15|Huevos:1:2.27|Yogur natural:1:1.37
+C9084,Trébol,Málaga,14/07/2025 12:22,Jamón cocido:1:3.60|Chocolate:1:2.32|Pechuga de pollo:2:7.85|Pan de molde:2:2.24
+C4620,Alameda,Málaga,14/07/2025 17:30,Tomate frito:2:0.92|Zumo de naranja:1:2.30
+C1564,Marisma,Cádiz,15/07/2025 11:14,Gazpacho:1:2.69|Plátanos:3:1.91|Pizza congelada:4:2.95|Huevos:2:2.34|Jamón cocido:1:2.64
+C3926,Trébol,Sevilla,15/07/2025 11:52,Leche:1:1.23|Aceite de oliva:1:10.45|Manzanas:1:2.81|Chocolate:1:2.32|Papel higiénico:2:5.03|Detergente:1:11.10
+C7882,Alameda,Málaga,15/07/2025 12:59,Huevos:1:2.42|Jamón cocido:1:2.69|Pan de molde:1:1.72|Atún en lata:3:3.36
+C1329,Alameda,Granada,15/07/2025 13:41,Pan de molde:3:1.72|Pechuga de pollo:2:6.22|Agua mineral:1:0.59|Tomate frito:1:0.92|Papel higiénico:1:4.29|Arroz:1:1.36
+C6996,Girasol,Jaén,15/07/2025 14:03,Pan de molde:1:1.57|Arroz:1:1.14
+C3418,Marisma,Huelva,16/07/2025 09:57,Yogur natural:1:1.44|Jamón cocido:3:2.64|Garbanzos:2:1.25|Aceite de oliva:1:7.17|Agua mineral:1:0.62
+C6328,Alameda,Granada,16/07/2025 14:15,Leche:3:0.94|Salmón:1:9.41|Pan de molde:1:1.72|Queso curado:1:5.84|Arroz:2:1.36
+C4115,Girasol,Almería,16/07/2025 14:50,Leche:1:0.91|Pechuga de pollo:1:5.36|Chocolate:1:1.58|Pan de molde:2:1.57
+C5576,Levante,Granada,16/07/2025 19:27,Macarrones:2:1.34|Queso curado:1:6.29|Tomate frito:1:0.96
+C2391,Alameda,Sevilla,17/07/2025 10:31,Yogur natural:2:1.49|Plátanos:1:2.09|Arroz:1:1.36
+C9842,Marisma,Cádiz,17/07/2025 12:13,Leche:2:0.91|Arroz:1:1.29
+C2609,Girasol,Sevilla,17/07/2025 13:30,Aceite de oliva:2:7.15
+C3181,Olivar,Granada,18/07/2025 12:33,Aceite de oliva:3:8.26|Huevos:2:2.70|Leche:2:1.00
+C5933,Levante,Granada,18/07/2025 13:42,Jamón cocido:1:3.16|Agua mineral:1:0.70|Leche:2:1.13|Atún en lata:1:3.59|Salmón:3:11.20|Galletas:2:2.08
+C1729,Girasol,Jaén,18/07/2025 18:38,Tomate frito:2:0.73|Aceite de oliva:1:7.15|Galletas:1:1.69|Pechuga de pollo:1:5.36
+C1518,Alameda,Huelva,18/07/2025 19:46,Manzanas:1:2.21|Jamón cocido:2:2.69|Queso curado:3:5.84|Pechuga de pollo:1:6.22
+C9434,Marisma,Cádiz,19/07/2025 11:05,Arroz:3:1.29|Pan de molde:1:1.62|Huevos:1:2.34|Agua mineral:1:0.62|Zumo de naranja:1:2.04|Jamón cocido:3:2.64
+C7823,Alameda,Sevilla,19/07/2025 12:07,Macarrones:1:1.15
+C1712,Girasol,Almería,19/07/2025 13:39,Galletas:2:1.69
+C4428,Girasol,Córdoba,19/07/2025 14:22,Aceite de oliva:1:7.15|Huevos:1:2.27|Agua mineral:1:0.56|Pechuga de pollo:1:5.36|Macarrones:2:1.02
+C1712,Trébol,Málaga,19/07/2025 17:44,Queso curado:1:7.35|Aceite de oliva:1:10.45|Leche:4:1.23
+C1564,Levante,Málaga,19/07/2025 19:59,Leche:2:1.13|Zumo de naranja:1:2.60
+C1160,Girasol,Almería,20/07/2025 12:26,Pan de molde:1:1.57|Tomate frito:2:0.73|Chocolate:1:1.58|Atún en lata:2:2.82
+C5923,Levante,Almería,20/07/2025 16:18,Manzanas:1:2.53
+C1327,Trébol,Málaga,20/07/2025 18:02,Pan de molde:3:2.24|Huevos:1:3.02|Leche:1:1.23
+C1505,Girasol,Sevilla,21/07/2025 10:11,Papel higiénico:3:3.82|Agua mineral:3:0.56|Leche:4:0.91|Galletas:2:1.69|Zumo de naranja:2:1.89|Atún en lata:1:2.82
+C5557,Girasol,Jaén,21/07/2025 13:03,Pechuga de pollo:1:5.36|Yogur natural:3:1.37|Leche:1:0.91|Papel higiénico:2:3.82|Pizza congelada:4:2.63
+C9250,Alameda,Granada,21/07/2025 17:04,Arroz:2:1.36|Pan de molde:2:1.72|Jamón cocido:1:2.69|Leche:1:0.94|Huevos:2:2.42
+C4237,Alameda,Cádiz,21/07/2025 18:06,Huevos:1:2.42|Café molido:2:3.64|Queso curado:1:5.84|Macarrones:2:1.15|Agua mineral:1:0.59|Yogur natural:2:1.49
+C4428,Alameda,Sevilla,21/07/2025 20:53,Zumo de naranja:1:2.30|Macarrones:1:1.15|Plátanos:1:2.09|Leche:2:0.94|Huevos:1:2.42
+C5728,Alameda,Huelva,22/07/2025 10:11,Aceite de oliva:1:8.28
+C3682,Marisma,Sevilla,22/07/2025 12:31,Leche:3:0.91|Pan de molde:2:1.62|Huevos:1:2.34|Pizza congelada:3:2.95|Agua mineral:1:0.62
+C3515,Alameda,Málaga,22/07/2025 18:13,Huevos:1:2.42|Yogur natural:4:1.49|Plátanos:1:2.09
+C1023,Olivar,Jaén,22/07/2025 19:39,Leche:2:1.00|Tomate frito:1:0.85|Yogur natural:6:1.51|Café molido:1:3.83
+C8487,Olivar,Jaén,23/07/2025 11:08,Agua mineral:2:0.63|Manzanas:1:2.31|Tomate frito:2:0.85|Arroz:1:1.38
+C5256,Olivar,Córdoba,23/07/2025 12:09,Tomate frito:1:0.85
+C6168,Trébol,Sevilla,23/07/2025 13:41,Plátanos:2:2.56
+C1729,Levante,Almería,23/07/2025 14:09,Agua mineral:2:0.70|Leche:6:1.13|Galletas:1:2.08|Jamón cocido:2:3.16|Pan de molde:1:1.92|Plátanos:4:2.27
+C4253,Trébol,Málaga,23/07/2025 14:10,Leche:4:1.23|Plátanos:2:2.56|Pan de molde:3:2.24|Jamón cocido:3:3.60
+C2460,Girasol,Jaén,23/07/2025 14:27,Arroz:1:1.14|Pechuga de pollo:3:5.36|Aceite de oliva:2:7.15
+C1505,Levante,Granada,23/07/2025 19:48,Leche:1:1.13|Macarrones:2:1.34|Queso curado:1:6.29|Plátanos:1:2.27|Manzanas:2:2.53
+C7397,Trébol,Sevilla,24/07/2025 12:49,Café molido:3:4.41|Papel higiénico:1:5.03|Huevos:1:3.02
+C3975,Marisma,Huelva,24/07/2025 13:07,Leche:1:0.91|Pan de molde:1:1.62|Jamón cocido:1:2.64|Plátanos:2:1.91|Arroz:2:1.29|Huevos:2:2.34
+C3800,Trébol,Sevilla,25/07/2025 11:37,Jamón cocido:1:3.60|Huevos:3:3.02
+C1327,Marisma,Sevilla,25/07/2025 13:18,Pizza congelada:6:2.95|Atún en lata:3:3.26
+C8665,Olivar,Córdoba,25/07/2025 20:13,Leche:3:1.00|Huevos:1:2.70|Macarrones:2:1.17|Garbanzos:1:1.36
+C7086,Alameda,Huelva,26/07/2025 11:44,Leche:1:0.94|Manzanas:1:2.21
+C2059,Marisma,Huelva,26/07/2025 14:47,Leche:1:0.91|Huevos:1:2.34
+C2634,Marisma,Sevilla,26/07/2025 17:58,Zumo de naranja:3:2.04|Pan de molde:1:1.62|Arroz:1:1.29
+C1590,Alameda,Cádiz,27/07/2025 17:29,Papel higiénico:3:4.29|Pechuga de pollo:3:6.22|Huevos:3:2.42
+C3926,Alameda,Granada,27/07/2025 18:45,Plátanos:3:2.09|Agua mineral:3:0.59|Huevos:1:2.42
+C8182,Marisma,Huelva,27/07/2025 18:48,Agua mineral:1:0.62|Café molido:2:3.49|Leche:2:0.91
+C5540,Girasol,Córdoba,27/07/2025 19:22,Huevos:2:2.27|Leche:4:0.91|Plátanos:2:1.64
+C2523,Marisma,Sevilla,27/07/2025 20:12,Huevos:1:2.34|Leche:6:0.91|Pizza congelada:2:2.95
+C7000,Girasol,Córdoba,27/07/2025 20:19,Plátanos:1:1.64|Yogur natural:2:1.37|Papel higiénico:2:3.82|Arroz:3:1.14
+C8483,Levante,Almería,28/07/2025 13:02,Leche:1:1.13|Galletas:4:2.08
+C5496,Girasol,Sevilla,29/07/2025 12:03,Pechuga de pollo:1:5.36|Macarrones:4:1.02|Atún en lata:1:2.82|Agua mineral:2:0.56|Aceite de oliva:4:7.15|Galletas:3:1.69
+C1878,Trébol,Málaga,29/07/2025 13:11,Leche:1:1.23|Pan de molde:1:2.24|Pechuga de pollo:2:7.85|Aceite de oliva:1:10.45
+C3584,Girasol,Córdoba,29/07/2025 17:20,Chocolate:3:1.58
+C7126,Girasol,Córdoba,29/07/2025 18:21,Plátanos:1:1.64|Yogur natural:3:1.37|Pechuga de pollo:1:5.36|Leche:1:0.91
+C5923,Trébol,Sevilla,29/07/2025 18:51,Manzanas:2:2.81|Pan de molde:2:2.24|Plátanos:2:2.56|Huevos:1:3.02|Papel higiénico:2:5.03|Aceite de oliva:1:10.45
+C3278,Girasol,Sevilla,29/07/2025 19:05,Arroz:1:1.14|Huevos:1:2.27
+C1149,Levante,Almería,29/07/2025 20:33,Leche:1:1.13|Agua mineral:2:0.70|Zumo de naranja:1:2.60|Tomate frito:2:0.96
+C8148,Olivar,Granada,29/07/2025 20:47,Pechuga de pollo:1:6.53
+C5557,Trébol,Málaga,29/07/2025 21:51,Huevos:1:3.02|Chocolate:1:2.32|Jamón cocido:1:3.60
+C5164,Girasol,Jaén,30/07/2025 13:09,Huevos:2:2.27|Plátanos:1:1.64
+C6996,Girasol,Córdoba,30/07/2025 17:16,Agua mineral:2:0.56|Galletas:1:1.69
+C4748,Levante,Granada,30/07/2025 18:06,Leche:3:1.13
+C4237,Girasol,Sevilla,30/07/2025 18:06,Macarrones:2:1.02|Garbanzos:1:1.11|Pan de molde:1:1.57|Papel higiénico:1:3.82
+C3497,Levante,Granada,31/07/2025 09:07,Jamón cocido:2:3.16|Pan de molde:1:1.92|Zumo de naranja:2:2.60|Agua mineral:2:0.70
+C5697,Girasol,Almería,31/07/2025 12:41,Zumo de naranja:1:1.89
+C9056,Trébol,Sevilla,31/07/2025 14:02,Pizza congelada:1:3.93|Leche:6:1.23|Plátanos:1:2.56|Chocolate:2:2.32
+C5933,Alameda,Granada,31/07/2025 17:06,Yogur natural:1:1.49|Pan de molde:1:1.72
+C7014,Trébol,Málaga,31/07/2025 18:26,Café molido:1:4.41|Huevos:3:3.02|Papel higiénico:1:5.03|Salmón:1:12.26|Pan de molde:1:2.24
+C5256,Alameda,Cádiz,31/07/2025 19:39,Agua mineral:6:0.59|Manzanas:1:2.21
+C2700,Levante,Granada,01/08/2025 12:51,Jamón cocido:2:3.16|Gazpacho:2:2.88|Leche:1:1.13
+C5233,Olivar,Granada,01/08/2025 13:19,Yogur natural:2:1.51|Garbanzos:2:1.36|Pan de molde:2:1.83|Manzanas:2:2.31|Gazpacho:1:3.03
+C3425,Alameda,Granada,01/08/2025 13:45,Pechuga de pollo:2:6.22|Leche:4:0.94|Macarrones:1:1.15
+C1772,Alameda,Cádiz,02/08/2025 13:16,Leche:4:0.94|Chocolate:1:1.65
+C8182,Olivar,Jaén,02/08/2025 17:47,Arroz:2:1.38|Agua mineral:1:0.63|Detergente:1:8.65|Pechuga de pollo:2:6.53
+C6756,Alameda,Huelva,02/08/2025 19:07,Aceite de oliva:3:8.28|Tomate frito:1:0.92|Agua mineral:1:0.59
+C7086,Girasol,Córdoba,03/08/2025 11:10,Huevos:1:2.27|Leche:2:0.91|Chocolate:2:1.58|Atún en lata:2:2.82
+C1721,Girasol,Sevilla,03/08/2025 12:27,Agua mineral:3:0.56|Chocolate:1:1.58|Galletas:1:1.69
+C2213,Alameda,Málaga,03/08/2025 13:48,Manzanas:1:2.21|Yogur natural:2:1.49
+C3778,Girasol,Sevilla,03/08/2025 13:51,Tomate frito:1:0.73|Zumo de naranja:2:1.89|Garbanzos:1:1.11|Pechuga de pollo:2:5.36|Leche:3:0.91
+C4428,Olivar,Granada,04/08/2025 12:08,Café molido:1:3.83|Agua mineral:2:0.63
+C1610,Alameda,Sevilla,04/08/2025 12:12,Macarrones:2:1.15|Huevos:1:2.42
+C3778,Levante,Málaga,04/08/2025 12:20,Detergente:1:10.47|Queso curado:1:6.29|Macarrones:3:1.34|Tomate frito:1:0.96|Pan de molde:1:1.92|Galletas:1:2.08
+C2564,Alameda,Granada,04/08/2025 14:43,Pan de molde:1:1.72|Arroz:1:1.36
+C3286,Alameda,Granada,04/08/2025 14:57,Tomate frito:2:0.92|Atún en lata:2:3.36|Pan de molde:2:1.72
+C9056,Girasol,Almería,04/08/2025 17:36,Chocolate:1:1.58|Pizza congelada:1:2.63
+C3948,Trébol,Málaga,04/08/2025 19:27,Jamón cocido:2:3.60|Papel higiénico:1:5.03|Plátanos:1:2.56|Pan de molde:1:2.24|Manzanas:1:2.81
+C4258,Girasol,Jaén,05/08/2025 11:33,Leche:4:0.91|Tomate frito:3:0.73|Papel higiénico:2:3.82
+C1918,Marisma,Sevilla,06/08/2025 09:41,Café molido:3:3.49|Plátanos:2:1.91|Arroz:3:1.29
+C6027,Girasol,Almería,06/08/2025 11:20,Agua mineral:1:0.56|Tomate frito:1:0.73|Leche:1:0.91
+C1411,Trébol,Sevilla,06/08/2025 12:14,Aceite de oliva:1:10.45|Leche:2:1.23|Pan de molde:2:2.24|Manzanas:2:2.81|Pizza congelada:2:3.93
+C1729,Girasol,Sevilla,06/08/2025 14:10,Atún en lata:1:2.82|Leche:1:0.91|Agua mineral:1:0.56|Huevos:1:2.27|Pizza congelada:1:2.63|Plátanos:1:1.64
+C7795,Marisma,Cádiz,06/08/2025 16:46,Plátanos:2:1.91|Huevos:1:2.34|Agua mineral:1:0.62|Jamón cocido:3:2.64|Pan de molde:1:1.62
+C6476,Girasol,Jaén,06/08/2025 19:18,Atún en lata:1:2.82|Leche:1:0.91|Plátanos:2:1.64|Galletas:4:1.69
+C4702,Girasol,Sevilla,07/08/2025 09:51,Papel higiénico:3:3.82|Pechuga de pollo:2:5.36|Leche:1:0.91
+C8765,Girasol,Jaén,07/08/2025 11:21,Atún en lata:1:2.82|Macarrones:4:1.02|Chocolate:1:1.58|Huevos:4:2.27|Pan de molde:1:1.57
+C4965,Trébol,Sevilla,07/08/2025 14:24,Leche:1:1.23|Manzanas:4:2.81|Chocolate:1:2.32
+C8050,Levante,Granada,07/08/2025 14:32,Pan de molde:1:1.92|Galletas:2:2.08
+C5576,Girasol,Jaén,07/08/2025 21:33,Agua mineral:2:0.56|Pechuga de pollo:1:5.36|Yogur natural:2:1.37|Pan de molde:1:1.57|Galletas:2:1.69
+C5852,Olivar,Jaén,07/08/2025 21:38,Yogur natural:1:1.51
+C3286,Olivar,Granada,08/08/2025 12:38,Yogur natural:1:1.51|Aceite de oliva:4:8.26
+C7900,Girasol,Sevilla,08/08/2025 15:21,Zumo de naranja:1:1.89|Plátanos:2:1.64|Chocolate:1:1.58|Agua mineral:6:0.56
+C5607,Girasol,Sevilla,09/08/2025 13:38,Macarrones:1:1.02|Pan de molde:1:1.57|Atún en lata:1:2.82
+C9678,Olivar,Jaén,09/08/2025 15:10,Macarrones:4:1.17|Yogur natural:1:1.51
+C1327,Marisma,Cádiz,09/08/2025 16:51,Plátanos:1:1.91|Huevos:2:2.34|Aceite de oliva:1:7.17|Yogur natural:1:1.44
+C3682,Marisma,Huelva,09/08/2025 18:05,Huevos:2:2.34|Pan de molde:2:1.62|Gazpacho:1:2.69|Aceite de oliva:1:7.17|Plátanos:3:1.91
+C1411,Marisma,Cádiz,09/08/2025 18:15,Leche:2:0.91|Arroz:3:1.29|Café molido:1:3.49|Pan de molde:3:1.62
+C1329,Girasol,Sevilla,09/08/2025 18:43,Plátanos:1:1.64|Pizza congelada:1:2.63
+C2818,Olivar,Granada,09/08/2025 19:30,Leche:2:1.00|Pechuga de pollo:1:6.53|Huevos:2:2.70|Yogur natural:4:1.51
+C1505,Marisma,Huelva,10/08/2025 11:56,Huevos:1:2.34|Arroz:1:1.29|Jamón cocido:3:2.64|Yogur natural:2:1.44|Agua mineral:1:0.62
+C2903,Olivar,Jaén,10/08/2025 12:03,Leche:3:1.00|Agua mineral:2:0.63|Café molido:1:3.83|Yogur natural:4:1.51
+C9890,Girasol,Sevilla,10/08/2025 20:42,Atún en lata:1:2.82|Pan de molde:1:1.57
+C3118,Girasol,Córdoba,11/08/2025 10:49,Tomate frito:1:0.73|Plátanos:2:1.64
+C5557,Alameda,Huelva,11/08/2025 16:59,Manzanas:2:2.21
+C3118,Girasol,Córdoba,11/08/2025 17:43,Huevos:1:2.27|Agua mineral:1:0.56|Plátanos:1:1.64|Garbanzos:1:1.11|Arroz:2:1.14
+C9842,Trébol,Sevilla,11/08/2025 18:23,Leche:1:1.23|Aceite de oliva:3:10.45|Pizza congelada:2:3.93
+C1608,Girasol,Córdoba,11/08/2025 19:03,Huevos:2:2.27|Pechuga de pollo:3:5.36|Leche:1:0.91
+C6962,Olivar,Jaén,11/08/2025 20:01,Huevos:2:2.70|Tomate frito:1:0.85
+C8182,Girasol,Jaén,11/08/2025 20:07,Papel higiénico:4:3.82|Plátanos:1:1.64
+C9386,Alameda,Cádiz,11/08/2025 21:23,Zumo de naranja:1:2.30|Manzanas:1:2.21
+C1493,Alameda,Granada,12/08/2025 12:27,Manzanas:3:2.21|Pan de molde:3:1.72|Atún en lata:1:3.36|Jamón cocido:3:2.69|Macarrones:2:1.15
+C2103,Marisma,Sevilla,12/08/2025 15:26,Plátanos:3:1.91
+C3749,Alameda,Sevilla,12/08/2025 16:28,Manzanas:1:2.21|Papel higiénico:2:4.29|Pan de molde:1:1.72|Aceite de oliva:2:8.28|Pechuga de pollo:1:6.22
+C9701,Trébol,Málaga,12/08/2025 20:43,Queso curado:2:7.35|Plátanos:2:2.56
+C3200,Alameda,Sevilla,13/08/2025 09:21,Agua mineral:1:0.59|Pan de molde:2:1.72
+C5557,Marisma,Huelva,13/08/2025 11:22,Plátanos:3:1.91|Zumo de naranja:1:2.04|Atún en lata:4:3.26|Huevos:2:2.34
+C5360,Alameda,Málaga,13/08/2025 14:31,Yogur natural:3:1.49|Plátanos:2:2.09|Huevos:1:2.42
+C2609,Levante,Málaga,13/08/2025 17:54,Manzanas:1:2.53|Leche:1:1.13|Pan de molde:1:1.92|Agua mineral:1:0.70|Detergente:2:10.47
+C6410,Girasol,Jaén,14/08/2025 12:13,Huevos:3:2.27|Macarrones:1:1.02
+C4544,Marisma,Sevilla,14/08/2025 12:39,Pan de molde:1:1.62|Aceite de oliva:1:7.17|Yogur natural:1:1.44|Jamón cocido:2:2.64
+C1493,Olivar,Jaén,15/08/2025 11:43,Tomate frito:1:0.85
+C1721,Alameda,Cádiz,15/08/2025 11:45,Agua mineral:6:0.59|Huevos:3:2.42|Atún en lata:1:3.36|Leche:2:0.94
+C1741,Marisma,Huelva,15/08/2025 18:19,Leche:1:0.91|Agua mineral:2:0.62|Yogur natural:3:1.44
+C3386,Marisma,Cádiz,15/08/2025 20:11,Plátanos:1:1.91|Pan de molde:1:1.62|Atún en lata:1:3.26
+C4497,Olivar,Granada,16/08/2025 13:06,Pechuga de pollo:3:6.53|Yogur natural:1:1.51|Huevos:3:2.70|Manzanas:1:2.31
+C2725,Olivar,Córdoba,16/08/2025 13:45,Manzanas:3:2.31|Chocolate:1:1.84|Tomate frito:3:0.85
+C6756,Alameda,Granada,16/08/2025 15:15,Plátanos:1:2.09|Agua mineral:1:0.59
+C9981,Marisma,Cádiz,16/08/2025 16:03,Leche:1:0.91|Arroz:4:1.29|Agua mineral:1:0.62|Pan de molde:1:1.62
+C1518,Levante,Almería,16/08/2025 18:47,Salmón:1:11.20|Leche:1:1.13|Tomate frito:2:0.96
+C1772,Marisma,Huelva,17/08/2025 11:13,Arroz:1:1.29|Huevos:1:2.34
+C1349,Alameda,Cádiz,17/08/2025 11:28,Manzanas:1:2.21|Detergente:2:8.58
+C6575,Trébol,Málaga,17/08/2025 16:34,Queso curado:2:7.35|Manzanas:2:2.81|Pizza congelada:2:3.93
+C1790,Alameda,Granada,17/08/2025 17:22,Detergente:1:8.58|Agua mineral:4:0.59
+C5360,Alameda,Huelva,18/08/2025 12:51,Agua mineral:2:0.59|Leche:3:0.94|Jamón cocido:1:2.69|Manzanas:1:2.21|Tomate frito:1:0.92
+C6168,Alameda,Huelva,18/08/2025 15:38,Yogur natural:1:1.49|Queso curado:2:5.84|Leche:1:0.94|Salmón:1:9.41|Plátanos:2:2.09
+C1505,Marisma,Huelva,18/08/2025 19:00,Agua mineral:1:0.62|Yogur natural:2:1.44|Huevos:1:2.34
+C2755,Girasol,Jaén,18/08/2025 20:54,Pan de molde:1:1.57|Pechuga de pollo:1:5.36|Galletas:3:1.69|Atún en lata:2:2.82
+C4544,Girasol,Almería,19/08/2025 13:39,Plátanos:1:1.64|Garbanzos:2:1.11
+C1244,Trébol,Málaga,19/08/2025 17:14,Plátanos:1:2.56|Aceite de oliva:2:10.45
+C7265,Trébol,Sevilla,19/08/2025 17:36,Huevos:1:3.02
+C2903,Olivar,Granada,19/08/2025 17:56,Huevos:2:2.70|Pan de molde:3:1.83|Aceite de oliva:3:8.26|Tomate frito:1:0.85|Pizza congelada:1:3.33|Agua mineral:6:0.63
+C8944,Levante,Málaga,20/08/2025 12:03,Plátanos:1:2.27|Leche:3:1.13|Pan de molde:2:1.92|Agua mineral:1:0.70|Jamón cocido:1:3.16
+C1590,Girasol,Sevilla,20/08/2025 12:10,Huevos:1:2.27|Papel higiénico:1:3.82|Macarrones:1:1.02|Plátanos:3:1.64|Yogur natural:4:1.37
+C4258,Alameda,Huelva,20/08/2025 14:05,Leche:3:0.94|Plátanos:3:2.09
+C9981,Trébol,Sevilla,20/08/2025 14:43,Papel higiénico:3:5.03
+C5557,Olivar,Córdoba,21/08/2025 09:39,Pizza congelada:1:3.33|Arroz:1:1.38|Leche:6:1.00|Huevos:1:2.70|Pan de molde:2:1.83|Gazpacho:1:3.03
+C8889,Trébol,Málaga,21/08/2025 12:58,Huevos:4:3.02|Aceite de oliva:1:10.45|Plátanos:4:2.56
+C9202,Marisma,Huelva,21/08/2025 14:02,Leche:2:0.91|Huevos:1:2.34|Aceite de oliva:1:7.17|Plátanos:3:1.91
+C8493,Alameda,Sevilla,21/08/2025 19:15,Pechuga de pollo:1:6.22|Leche:1:0.94|Café molido:4:3.64|Yogur natural:1:1.49
+C5685,Alameda,Málaga,21/08/2025 19:20,Arroz:1:1.36|Zumo de naranja:2:2.30|Plátanos:1:2.09|Tomate frito:2:0.92|Atún en lata:1:3.36|Pechuga de pollo:1:6.22
+C1154,Marisma,Huelva,22/08/2025 10:24,Leche:1:0.91|Agua mineral:4:0.62|Huevos:1:2.34|Arroz:2:1.29|Yogur natural:1:1.44
+C1739,Levante,Granada,22/08/2025 10:59,Queso curado:1:6.29|Jamón cocido:1:3.16|Leche:1:1.13
+C2045,Marisma,Cádiz,22/08/2025 15:08,Leche:1:0.91
+C8976,Alameda,Sevilla,22/08/2025 18:16,Salmón:3:9.41|Pechuga de pollo:1:6.22|Huevos:2:2.42|Pan de molde:1:1.72|Manzanas:2:2.21|Tomate frito:1:0.92
+C9541,Alameda,Cádiz,22/08/2025 20:08,Huevos:2:2.42
+C4240,Levante,Almería,22/08/2025 21:18,Salmón:3:11.20|Gazpacho:2:2.88|Pan de molde:1:1.92|Atún en lata:3:3.59
+C2817,Levante,Málaga,23/08/2025 10:47,Macarrones:3:1.34|Agua mineral:1:0.70|Leche:2:1.13|Tomate frito:2:0.96
+C4544,Alameda,Huelva,23/08/2025 11:27,Zumo de naranja:1:2.30|Pan de molde:2:1.72|Yogur natural:1:1.49|Macarrones:3:1.15
+C1721,Trébol,Málaga,23/08/2025 14:19,Manzanas:1:2.81|Chocolate:1:2.32|Huevos:2:3.02
+C5923,Olivar,Granada,23/08/2025 16:01,Aceite de oliva:1:8.26
+C2365,Levante,Granada,23/08/2025 17:09,Tomate frito:2:0.96|Manzanas:4:2.53
+C8487,Marisma,Cádiz,24/08/2025 09:06,Pan de molde:1:1.62|Arroz:1:1.29|Leche:2:0.91|Aceite de oliva:1:7.17|Atún en lata:2:3.26|Yogur natural:1:1.44
+C5427,Girasol,Almería,24/08/2025 13:48,Leche:1:0.91|Huevos:1:2.27|Plátanos:2:1.64|Pechuga de pollo:2:5.36
+C5852,Girasol,Sevilla,24/08/2025 17:08,Aceite de oliva:1:7.15|Leche:2:0.91|Huevos:2:2.27
+C8889,Marisma,Cádiz,24/08/2025 19:08,Leche:4:0.91|Agua mineral:1:0.62|Plátanos:1:1.91
+C5852,Marisma,Huelva,25/08/2025 10:06,Café molido:1:3.49|Yogur natural:2:1.44|Huevos:2:2.34|Pan de molde:1:1.62|Plátanos:2:1.91|Leche:1:0.91
+C8483,Trébol,Málaga,25/08/2025 10:07,Queso curado:2:7.35|Aceite de oliva:1:10.45|Leche:4:1.23|Huevos:3:3.02|Chocolate:1:2.32
+C3908,Levante,Almería,25/08/2025 12:44,Leche:3:1.13
+C2384,Marisma,Cádiz,25/08/2025 16:07,Pizza congelada:2:2.95|Leche:1:0.91|Pan de molde:4:1.62|Agua mineral:2:0.62|Café molido:1:3.49
+C5245,Olivar,Córdoba,25/08/2025 16:08,Arroz:2:1.38|Leche:2:1.00|Chocolate:1:1.84
+C9981,Girasol,Sevilla,25/08/2025 18:18,Agua mineral:2:0.56|Leche:1:0.91|Chocolate:2:1.58|Plátanos:1:1.64|Galletas:1:1.69
+C8000,Levante,Málaga,26/08/2025 09:07,Leche:2:1.13|Tomate frito:2:0.96
+C1441,Marisma,Huelva,26/08/2025 10:13,Yogur natural:3:1.44|Plátanos:2:1.91|Jamón cocido:1:2.64
+C3749,Girasol,Sevilla,26/08/2025 12:14,Yogur natural:1:1.37
+C1154,Alameda,Huelva,26/08/2025 14:07,Atún en lata:1:3.36|Tomate frito:4:0.92|Pan de molde:1:1.72|Leche:2:0.94
+C3515,Alameda,Sevilla,26/08/2025 18:58,Tomate frito:3:0.92|Leche:1:0.94|Pan de molde:1:1.72|Arroz:2:1.36
+C3118,Alameda,Sevilla,26/08/2025 19:28,Leche:1:0.94|Arroz:1:1.36|Pan de molde:3:1.72
+C8469,Alameda,Huelva,26/08/2025 20:51,Zumo de naranja:3:2.30|Plátanos:1:2.09|Queso curado:1:5.84
+C2523,Marisma,Huelva,27/08/2025 11:46,Huevos:1:2.34
+C7795,Trébol,Sevilla,27/08/2025 11:54,Queso curado:1:7.35|Plátanos:2:2.56|Jamón cocido:1:3.60|Manzanas:1:2.81
+C1918,Marisma,Huelva,27/08/2025 12:39,Leche:6:0.91|Aceite de oliva:2:7.17|Jamón cocido:3:2.64|Huevos:1:2.34|Plátanos:2:1.91
+C1244,Trébol,Sevilla,27/08/2025 17:00,Queso curado:2:7.35
+C2384,Levante,Granada,27/08/2025 21:36,Pan de molde:2:1.92
+C8483,Marisma,Huelva,28/08/2025 09:11,Yogur natural:1:1.44|Gazpacho:1:2.69|Zumo de naranja:1:2.04|Atún en lata:3:3.26|Café molido:4:3.49
+C2817,Girasol,Córdoba,28/08/2025 17:37,Pan de molde:4:1.57|Huevos:2:2.27|Yogur natural:3:1.37|Leche:3:0.91|Tomate frito:1:0.73|Agua mineral:2:0.56
+C2347,Alameda,Sevilla,28/08/2025 18:02,Tomate frito:2:0.92|Yogur natural:1:1.49|Jamón cocido:2:2.69|Plátanos:1:2.09
+C2903,Marisma,Huelva,29/08/2025 11:14,Agua mineral:3:0.62|Garbanzos:2:1.25|Zumo de naranja:1:2.04|Pan de molde:1:1.62
+C4258,Alameda,Huelva,29/08/2025 12:18,Tomate frito:2:0.92|Leche:2:0.94|Queso curado:2:5.84
+C8927,Alameda,Málaga,30/08/2025 11:49,Queso curado:3:5.84|Agua mineral:6:0.59
+C2131,Girasol,Sevilla,30/08/2025 13:31,Macarrones:1:1.02|Zumo de naranja:1:1.89|Galletas:2:1.69|Plátanos:1:1.64
+C3948,Girasol,Córdoba,31/08/2025 11:11,Plátanos:2:1.64
+C6786,Girasol,Córdoba,31/08/2025 14:02,Macarrones:4:1.02
+C2365,Alameda,Sevilla,31/08/2025 15:38,Pechuga de pollo:2:6.22|Queso curado:2:5.84|Papel higiénico:1:4.29
+C2700,Alameda,Granada,31/08/2025 20:16,Aceite de oliva:1:8.28|Plátanos:2:2.09|Leche:6:0.94|Yogur natural:1:1.49|Tomate frito:4:0.92|Atún en lata:1:3.36
+C1493,Trébol,Sevilla,01/09/2025 13:20,Aceite de oliva:2:10.45|Plátanos:3:2.56
+C2634,Levante,Málaga,01/09/2025 13:35,Tomate frito:1:0.96|Detergente:1:10.47
+C1244,Trébol,Málaga,01/09/2025 13:46,Huevos:2:3.02|Papel higiénico:3:5.03|Pechuga de pollo:2:7.85
+C7265,Marisma,Cádiz,01/09/2025 19:24,Pizza congelada:2:2.95|Pan de molde:2:1.62
+C5164,Marisma,Huelva,02/09/2025 09:57,Jamón cocido:2:2.64|Arroz:2:1.29|Pizza congelada:3:2.95|Plátanos:1:1.91|Leche:1:0.91|Zumo de naranja:1:2.04
+C3118,Girasol,Córdoba,02/09/2025 12:24,Pan de molde:3:1.57|Yogur natural:1:1.37|Tomate frito:1:0.73
+C3181,Trébol,Málaga,02/09/2025 16:45,Café molido:2:4.41|Manzanas:2:2.81|Huevos:3:3.02|Papel higiénico:1:5.03
+C7491,Marisma,Sevilla,03/09/2025 11:05,Pan de molde:2:1.62|Leche:1:0.91|Garbanzos:1:1.25
+C9442,Girasol,Jaén,03/09/2025 11:20,Galletas:2:1.69|Zumo de naranja:1:1.89|Yogur natural:3:1.37|Macarrones:2:1.02|Agua mineral:1:0.56|Tomate frito:1:0.73
+C4516,Levante,Almería,03/09/2025 11:21,Salmón:1:11.20|Agua mineral:1:0.70|Leche:2:1.13|Pan de molde:1:1.92|Manzanas:2:2.53|Queso curado:1:6.29
+C4122,Alameda,Sevilla,03/09/2025 19:00,Arroz:3:1.36|Agua mineral:3:0.59|Aceite de oliva:2:8.28|Pan de molde:2:1.72|Detergente:2:8.58
+C2523,Trébol,Málaga,03/09/2025 19:48,Plátanos:4:2.56|Chocolate:1:2.32|Manzanas:1:2.81|Pechuga de pollo:1:7.85|Huevos:4:3.02|Pan de molde:2:2.24
+C9842,Olivar,Jaén,04/09/2025 12:14,Agua mineral:2:0.63
+C3243,Alameda,Huelva,04/09/2025 17:07,Agua mineral:2:0.59|Macarrones:1:1.15|Huevos:2:2.42|Zumo de naranja:1:2.30|Leche:3:0.94
+C3507,Alameda,Granada,05/09/2025 11:12,Plátanos:1:2.09|Huevos:2:2.42|Agua mineral:1:0.59|Pan de molde:3:1.72
+C1269,Alameda,Cádiz,05/09/2025 11:13,Arroz:1:1.36|Pan de molde:2:1.72|Jamón cocido:1:2.69|Plátanos:2:2.09
+C9613,Alameda,Sevilla,05/09/2025 15:37,Pechuga de pollo:1:6.22|Papel higiénico:1:4.29|Plátanos:2:2.09|Pan de molde:3:1.72|Chocolate:3:1.65|Macarrones:2:1.15
+C5090,Girasol,Almería,05/09/2025 15:56,Papel higiénico:1:3.82|Pechuga de pollo:1:5.36|Leche:2:0.91
+C5233,Girasol,Jaén,05/09/2025 18:54,Macarrones:1:1.02|Atún en lata:2:2.82
+C6943,Marisma,Sevilla,05/09/2025 19:21,Atún en lata:1:3.26|Pizza congelada:2:2.95
+C8967,Levante,Málaga,06/09/2025 11:20,Leche:1:1.13|Agua mineral:2:0.70|Detergente:1:10.47|Manzanas:1:2.53
+C5234,Marisma,Huelva,06/09/2025 12:31,Huevos:3:2.34|Agua mineral:1:0.62|Zumo de naranja:1:2.04
+C5233,Girasol,Almería,06/09/2025 16:57,Pan de molde:2:1.57|Aceite de oliva:2:7.15|Agua mineral:1:0.56
+C4783,Marisma,Huelva,06/09/2025 17:40,Agua mineral:1:0.62|Yogur natural:1:1.44|Pan de molde:2:1.62|Aceite de oliva:3:7.17
+C5329,Marisma,Sevilla,06/09/2025 17:47,Leche:4:0.91|Agua mineral:1:0.62|Pan de molde:1:1.62|Pizza congelada:3:2.95|Arroz:3:1.29|Plátanos:1:1.91
+C2594,Trébol,Sevilla,06/09/2025 20:57,Leche:1:1.23|Manzanas:1:2.81|Huevos:3:3.02|Papel higiénico:1:5.03
+C7786,Trébol,Málaga,06/09/2025 21:27,Plátanos:1:2.56|Jamón cocido:2:3.60|Pizza congelada:2:3.93
+C8976,Trébol,Sevilla,07/09/2025 14:11,Pan de molde:1:2.24|Café molido:2:4.41|Huevos:2:3.02|Chocolate:2:2.32
+C1505,Marisma,Cádiz,07/09/2025 21:59,Leche:4:0.91|Pizza congelada:1:2.95
+C8452,Olivar,Córdoba,08/09/2025 13:17,Leche:2:1.00|Garbanzos:1:1.36|Aceite de oliva:2:8.26|Manzanas:4:2.31|Arroz:1:1.38|Yogur natural:2:1.51
+C1772,Girasol,Sevilla,08/09/2025 18:54,Yogur natural:1:1.37|Atún en lata:2:2.82|Papel higiénico:4:3.82|Leche:3:0.91|Aceite de oliva:2:7.15
+C4240,Marisma,Cádiz,09/09/2025 12:47,Garbanzos:1:1.25|Plátanos:1:1.91|Leche:2:0.91
+C1595,Alameda,Sevilla,09/09/2025 15:30,Zumo de naranja:1:2.30|Yogur natural:3:1.49
+C1918,Olivar,Jaén,09/09/2025 18:07,Leche:1:1.00|Arroz:3:1.38|Macarrones:4:1.17|Agua mineral:1:0.63
+C6410,Girasol,Córdoba,09/09/2025 18:41,Huevos:1:2.27|Arroz:1:1.14|Pizza congelada:1:2.63|Galletas:1:1.69
+C9541,Alameda,Sevilla,09/09/2025 20:22,Leche:1:0.94|Pan de molde:2:1.72|Arroz:2:1.36
+C9890,Alameda,Málaga,09/09/2025 21:46,Agua mineral:2:0.59|Tomate frito:1:0.92|Leche:1:0.94
+C6492,Levante,Málaga,09/09/2025 21:53,Agua mineral:2:0.70|Tomate frito:1:0.96|Atún en lata:1:3.59|Pan de molde:2:1.92|Gazpacho:1:2.88|Plátanos:1:2.27
+C5728,Trébol,Málaga,10/09/2025 13:15,Plátanos:1:2.56|Pechuga de pollo:1:7.85
+C7900,Olivar,Córdoba,10/09/2025 13:46,Aceite de oliva:1:8.26|Yogur natural:2:1.51|Arroz:1:1.38|Huevos:1:2.70|Tomate frito:3:0.85
+C4683,Olivar,Córdoba,10/09/2025 16:00,Queso curado:2:5.88
+C5164,Olivar,Granada,11/09/2025 10:05,Aceite de oliva:2:8.26|Agua mineral:1:0.63|Pan de molde:3:1.83|Tomate frito:4:0.85|Manzanas:3:2.31|Arroz:1:1.38
+C9678,Marisma,Cádiz,11/09/2025 12:15,Agua mineral:4:0.62|Leche:2:0.91|Huevos:2:2.34|Jamón cocido:3:2.64
+C2365,Marisma,Sevilla,11/09/2025 13:45,Atún en lata:3:3.26|Leche:2:0.91|Aceite de oliva:3:7.17
+C1154,Girasol,Córdoba,11/09/2025 18:48,Arroz:1:1.14|Yogur natural:1:1.37
+C4258,Levante,Almería,12/09/2025 10:21,Papel higiénico:2:5.24|Plátanos:2:2.27|Agua mineral:2:0.70
+C8148,Girasol,Sevilla,12/09/2025 10:33,Pan de molde:1:1.57|Galletas:3:1.69|Pizza congelada:1:2.63
+C5576,Girasol,Córdoba,12/09/2025 12:09,Agua mineral:1:0.56|Plátanos:2:1.64
+C1610,Olivar,Jaén,12/09/2025 19:30,Pechuga de pollo:1:6.53|Arroz:1:1.38|Aceite de oliva:1:8.26|Leche:1:1.00|Agua mineral:2:0.63
+C5607,Alameda,Huelva,12/09/2025 19:53,Zumo de naranja:2:2.30|Manzanas:3:2.21|Agua mineral:3:0.59
+C5540,Alameda,Málaga,13/09/2025 10:16,Macarrones:2:1.15|Aceite de oliva:4:8.28|Pan de molde:2:1.72|Plátanos:4:2.09
+C5697,Girasol,Jaén,13/09/2025 11:49,Huevos:1:2.27|Pizza congelada:3:2.63
+C5685,Girasol,Sevilla,13/09/2025 19:16,Pan de molde:1:1.57|Pechuga de pollo:2:5.36
+C6441,Alameda,Cádiz,13/09/2025 19:28,Papel higiénico:1:4.29
+C1721,Alameda,Cádiz,13/09/2025 19:36,Macarrones:1:1.15|Pechuga de pollo:2:6.22
+C1721,Alameda,Sevilla,14/09/2025 12:21,Café molido:1:3.64|Jamón cocido:1:2.69|Manzanas:2:2.21
+C7728,Olivar,Córdoba,14/09/2025 12:33,Queso curado:3:5.88|Arroz:3:1.38|Huevos:1:2.70|Leche:3:1.00
+C9084,Levante,Almería,14/09/2025 15:38,Agua mineral:1:0.70|Atún en lata:2:3.59|Galletas:1:2.08|Macarrones:1:1.34
+C5301,Alameda,Huelva,14/09/2025 17:51,Leche:2:0.94|Agua mineral:1:0.59
+C9056,Olivar,Granada,15/09/2025 10:25,Agua mineral:1:0.63
+C2460,Alameda,Huelva,15/09/2025 11:35,Café molido:1:3.64|Arroz:2:1.36|Chocolate:3:1.65|Aceite de oliva:1:8.28|Pechuga de pollo:1:6.22|Pan de molde:2:1.72
+C2131,Olivar,Granada,15/09/2025 12:11,Yogur natural:2:1.51|Leche:2:1.00|Agua mineral:2:0.63
+C5360,Alameda,Granada,15/09/2025 14:17,Atún en lata:2:3.36|Aceite de oliva:2:8.28
+C2594,Levante,Almería,15/09/2025 14:18,Gazpacho:1:2.88|Zumo de naranja:1:2.60|Leche:6:1.13|Plátanos:3:2.27
+C9434,Alameda,Málaga,15/09/2025 16:53,Agua mineral:2:0.59
+C9890,Girasol,Jaén,15/09/2025 18:04,Arroz:1:1.14|Huevos:3:2.27|Zumo de naranja:1:1.89
+C6035,Trébol,Sevilla,15/09/2025 19:53,Jamón cocido:2:3.60|Huevos:1:3.02
+C2817,Marisma,Huelva,16/09/2025 15:17,Arroz:1:1.29|Huevos:1:2.34|Yogur natural:1:1.44|Pan de molde:2:1.62|Gazpacho:2:2.69|Plátanos:4:1.91
+C7823,Marisma,Huelva,16/09/2025 17:34,Yogur natural:1:1.44|Huevos:6:2.34|Arroz:2:1.29
+C1712,Marisma,Sevilla,16/09/2025 18:33,Pizza congelada:4:2.95|Agua mineral:1:0.62|Huevos:3:2.34
+C5728,Alameda,Granada,16/09/2025 18:34,Yogur natural:1:1.49|Leche:1:0.94|Macarrones:2:1.15|Detergente:1:8.58|Agua mineral:2:0.59
+C9586,Levante,Málaga,16/09/2025 19:05,Aceite de oliva:1:8.87|Leche:1:1.13
+C8207,Girasol,Almería,17/09/2025 11:08,Yogur natural:1:1.37|Pizza congelada:4:2.63|Pan de molde:1:1.57
+C9459,Alameda,Huelva,17/09/2025 11:38,Chocolate:4:1.65|Café molido:1:3.64|Atún en lata:2:3.36|Plátanos:1:2.09
+C2634,Girasol,Jaén,18/09/2025 12:43,Agua mineral:2:0.56|Zumo de naranja:1:1.89|Leche:1:0.91
+C4768,Girasol,Sevilla,18/09/2025 16:18,Atún en lata:2:2.82|Pechuga de pollo:1:5.36
+C1608,Marisma,Huelva,18/09/2025 18:31,Aceite de oliva:2:7.17|Jamón cocido:2:2.64|Pizza congelada:1:2.95
+C5727,Levante,Almería,19/09/2025 11:23,Agua mineral:6:0.70|Aceite de oliva:1:8.87|Atún en lata:4:3.59|Tomate frito:1:0.96
+C8014,Levante,Almería,19/09/2025 12:00,Papel higiénico:2:5.24|Agua mineral:1:0.70|Jamón cocido:2:3.16|Aceite de oliva:1:8.87
+C5619,Girasol,Jaén,19/09/2025 12:51,Aceite de oliva:2:7.15
+C4698,Olivar,Granada,19/09/2025 19:36,Leche:1:1.00|Huevos:1:2.70
+C3948,Alameda,Cádiz,20/09/2025 10:14,Aceite de oliva:2:8.28|Manzanas:3:2.21|Pan de molde:1:1.72|Yogur natural:1:1.49|Arroz:1:1.36|Atún en lata:2:3.36
+C7882,Levante,Málaga,20/09/2025 13:03,Detergente:4:10.47|Galletas:1:2.08|Tomate frito:2:0.96
+C3286,Marisma,Huelva,20/09/2025 13:30,Leche:1:0.91|Huevos:1:2.34|Café molido:3:3.49|Jamón cocido:1:2.64
+C5576,Levante,Granada,20/09/2025 13:55,Zumo de naranja:3:2.60|Tomate frito:1:0.96|Gazpacho:1:2.88|Plátanos:2:2.27
+C2398,Alameda,Sevilla,20/09/2025 14:08,Huevos:3:2.42|Pechuga de pollo:1:6.22|Chocolate:2:1.65|Manzanas:1:2.21|Pan de molde:1:1.72
+C2103,Levante,Almería,20/09/2025 14:59,Plátanos:2:2.27|Galletas:1:2.08|Pan de molde:1:1.92|Agua mineral:4:0.70|Detergente:1:10.47
+C2817,Alameda,Cádiz,20/09/2025 20:50,Plátanos:1:2.09|Jamón cocido:1:2.69|Leche:1:0.94
+C1712,Alameda,Sevilla,21/09/2025 09:14,Manzanas:2:2.21|Yogur natural:2:1.49|Arroz:1:1.36
+C4702,Alameda,Granada,21/09/2025 18:41,Jamón cocido:4:2.69|Yogur natural:1:1.49|Aceite de oliva:1:8.28
+C3908,Alameda,Sevilla,22/09/2025 10:19,Manzanas:1:2.21
+C1918,Alameda,Sevilla,22/09/2025 10:27,Atún en lata:1:3.36|Café molido:2:3.64|Pan de molde:2:1.72|Huevos:1:2.42|Leche:6:0.94
+C1918,Olivar,Granada,22/09/2025 12:37,Aceite de oliva:1:8.26
+C4074,Girasol,Almería,22/09/2025 17:30,Aceite de oliva:1:7.15|Arroz:2:1.14|Agua mineral:2:0.56
+C5599,Alameda,Sevilla,22/09/2025 20:27,Arroz:1:1.36
+C4620,Girasol,Sevilla,22/09/2025 20:31,Plátanos:1:1.64|Agua mineral:1:0.56|Leche:3:0.91|Pechuga de pollo:1:5.36|Papel higiénico:1:3.82
+C6890,Olivar,Jaén,23/09/2025 10:52,Agua mineral:2:0.63|Pizza congelada:2:3.33
+C6575,Girasol,Sevilla,23/09/2025 14:23,Huevos:3:2.27|Leche:2:0.91|Yogur natural:1:1.37|Pechuga de pollo:3:5.36|Tomate frito:3:0.73
+C4122,Marisma,Huelva,23/09/2025 15:58,Huevos:1:2.34|Plátanos:1:1.91|Yogur natural:1:1.44|Pizza congelada:1:2.95|Arroz:2:1.29|Pan de molde:2:1.62
+C2347,Marisma,Huelva,23/09/2025 17:05,Huevos:4:2.34|Jamón cocido:1:2.64|Agua mineral:1:0.62|Café molido:1:3.49
+C7786,Trébol,Sevilla,23/09/2025 19:32,Pan de molde:1:2.24
+C8452,Alameda,Málaga,24/09/2025 11:29,Zumo de naranja:1:2.30|Jamón cocido:2:2.69|Yogur natural:2:1.49
+C3200,Olivar,Jaén,24/09/2025 17:36,Pan de molde:2:1.83|Pizza congelada:1:3.33|Agua mineral:1:0.63
+C5496,Alameda,Málaga,25/09/2025 10:06,Leche:1:0.94|Zumo de naranja:1:2.30|Tomate frito:1:0.92|Chocolate:2:1.65
+C4516,Trébol,Sevilla,25/09/2025 13:59,Leche:1:1.23|Pan de molde:3:2.24|Pechuga de pollo:2:7.85|Huevos:1:3.02
+C5619,Girasol,Almería,25/09/2025 17:23,Papel higiénico:2:3.82|Zumo de naranja:1:1.89|Arroz:2:1.14|Agua mineral:1:0.56
+C6575,Girasol,Córdoba,25/09/2025 18:04,Plátanos:3:1.64|Huevos:1:2.27
+C4122,Marisma,Sevilla,26/09/2025 12:06,Aceite de oliva:3:7.17|Zumo de naranja:1:2.04|Arroz:1:1.29
+C1994,Levante,Granada,26/09/2025 13:02,Aceite de oliva:1:8.87|Macarrones:2:1.34|Salmón:3:11.20|Leche:2:1.13
+C5427,Alameda,Cádiz,27/09/2025 10:01,Chocolate:1:1.65|Arroz:1:1.36
+C8765,Alameda,Huelva,27/09/2025 16:49,Agua mineral:1:0.59|Macarrones:3:1.15|Jamón cocido:4:2.69
+C6786,Girasol,Sevilla,27/09/2025 17:09,Papel higiénico:1:3.82|Pechuga de pollo:2:5.36|Galletas:1:1.69|Arroz:2:1.14
+C5540,Alameda,Cádiz,27/09/2025 18:52,Jamón cocido:1:2.69|Plátanos:4:2.09|Agua mineral:1:0.59|Pechuga de pollo:4:6.22|Manzanas:2:2.21
+C3286,Alameda,Huelva,27/09/2025 19:22,Arroz:1:1.36|Zumo de naranja:1:2.30
+C7126,Girasol,Jaén,27/09/2025 20:26,Leche:3:0.91|Macarrones:1:1.02|Huevos:1:2.27|Galletas:2:1.69|Plátanos:1:1.64
+C1900,Levante,Almería,28/09/2025 13:19,Aceite de oliva:1:8.87|Queso curado:1:6.29
+C1505,Alameda,Cádiz,28/09/2025 15:32,Huevos:1:2.42|Tomate frito:1:0.92
+C5265,Trébol,Málaga,28/09/2025 15:43,Huevos:1:3.02|Leche:1:1.23|Café molido:3:4.41|Jamón cocido:2:3.60|Aceite de oliva:3:10.45
+C8288,Trébol,Málaga,28/09/2025 19:00,Huevos:2:3.02|Leche:2:1.23
+C7491,Girasol,Sevilla,28/09/2025 21:10,Galletas:2:1.69|Pizza congelada:2:2.63|Agua mineral:3:0.56
+C3118,Girasol,Jaén,29/09/2025 13:39,Aceite de oliva:3:7.15|Plátanos:4:1.64
+C7397,Alameda,Cádiz,29/09/2025 15:33,Agua mineral:2:0.59|Arroz:1:1.36|Plátanos:2:2.09
+C1712,Girasol,Córdoba,29/09/2025 19:24,Macarrones:2:1.02|Agua mineral:3:0.56|Huevos:1:2.27
+C6943,Marisma,Cádiz,30/09/2025 11:00,Aceite de oliva:3:7.17|Garbanzos:1:1.25|Yogur natural:1:1.44
+C3418,Alameda,Cádiz,30/09/2025 12:39,Queso curado:2:5.84|Yogur natural:1:1.49
+C7387,Marisma,Sevilla,30/09/2025 16:36,Plátanos:1:1.91|Zumo de naranja:1:2.04|Agua mineral:3:0.62|Gazpacho:1:2.69|Yogur natural:2:1.44|Leche:2:0.91
+C1441,Trébol,Málaga,30/09/2025 18:26,Pan de molde:1:2.24|Leche:1:1.23|Jamón cocido:2:3.60
+C8487,Marisma,Cádiz,30/09/2025 18:28,Plátanos:1:1.91|Pan de molde:2:1.62|Gazpacho:2:2.69
+C6120,Girasol,Córdoba,01/10/2025 11:46,Yogur natural:2:1.34|Huevos:2:2.25
+C3290,Alameda,Cádiz,01/10/2025 19:54,Leche:1:0.90|Manzanas:1:2.17|Pan de molde:1:1.62|Huevos:3:2.58
+C1183,Alameda,Málaga,02/10/2025 11:39,Café molido:2:3.68|Yogur natural:1:1.52|Tomate frito:1:0.95|Manzanas:1:2.17|Pechuga de pollo:1:6.15|Atún en lata:1:3.35
+C8967,Levante,Almería,02/10/2025 12:03,Galletas:1:2.16|Manzanas:3:2.60
+C7491,Marisma,Huelva,02/10/2025 18:06,Yogur natural:1:1.53|Leche:1:0.93|Agua mineral:3:0.62|Atún en lata:1:3.12
+C9442,Girasol,Córdoba,02/10/2025 19:14,Yogur natural:1:1.34|Plátanos:2:1.75
+C4074,Olivar,Jaén,02/10/2025 19:42,Yogur natural:1:1.61|Café molido:1:3.89|Leche:2:1.01|Arroz:1:1.30|Agua mineral:3:0.65
+C6476,Marisma,Cádiz,02/10/2025 20:59,Huevos:2:2.32|Jamón cocido:2:2.66|Pan de molde:4:1.68|Yogur natural:1:1.53
+C8493,Girasol,Sevilla,03/10/2025 09:33,Zumo de naranja:2:1.94|Leche:1:0.90|Huevos:6:2.25
+C6890,Olivar,Granada,03/10/2025 12:41,Leche:2:1.01|Pan de molde:1:1.94|Manzanas:1:2.32|Agua mineral:1:0.65|Huevos:1:2.83
+C6786,Olivar,Jaén,03/10/2025 15:11,Huevos:1:2.83|Garbanzos:1:1.44
+C3200,Marisma,Sevilla,03/10/2025 19:19,Yogur natural:1:1.53|Huevos:1:2.32|Agua mineral:6:0.62|Arroz:1:1.27|Leche:1:0.93
+C1518,Girasol,Sevilla,03/10/2025 20:08,Zumo de naranja:1:1.94|Huevos:1:2.25|Atún en lata:3:2.89|Tomate frito:1:0.73|Galletas:3:1.73
+C3520,Trébol,Sevilla,04/10/2025 10:07,Leche:2:1.29
+C5743,Alameda,Huelva,04/10/2025 11:25,Café molido:1:3.68|Chocolate:2:1.75
+C7086,Girasol,Almería,04/10/2025 12:37,Arroz:1:1.20|Plátanos:1:1.75
+C2725,Alameda,Málaga,04/10/2025 14:49,Atún en lata:2:3.35|Plátanos:1:2.20|Chocolate:1:1.75
+C1608,Marisma,Sevilla,04/10/2025 19:49,Plátanos:4:1.87|Aceite de oliva:1:7.21|Pan de molde:2:1.68
+C8665,Levante,Granada,05/10/2025 15:56,Atún en lata:2:3.64|Pan de molde:1:1.97|Agua mineral:2:0.69
+C6410,Alameda,Málaga,05/10/2025 18:51,Pan de molde:3:1.62|Leche:3:0.90|Pechuga de pollo:4:6.15|Jamón cocido:3:2.67
+C4408,Alameda,Cádiz,05/10/2025 19:35,Pechuga de pollo:3:6.15|Manzanas:2:2.17|Yogur natural:1:1.52|Leche:2:0.90
+C1349,Olivar,Granada,06/10/2025 09:33,Leche:1:1.01|Detergente:1:8.85|Tomate frito:2:0.89
+C4363,Alameda,Granada,06/10/2025 10:35,Yogur natural:4:1.52|Atún en lata:1:3.35|Plátanos:1:2.20
+C4238,Levante,Almería,06/10/2025 11:18,Plátanos:3:2.27|Leche:3:1.11|Galletas:1:2.16
+C3286,Girasol,Córdoba,06/10/2025 11:22,Galletas:2:1.73|Leche:1:0.90|Agua mineral:6:0.59|Pizza congelada:3:2.71|Pan de molde:1:1.58
+C8483,Levante,Granada,06/10/2025 17:43,Tomate frito:1:1.04|Aceite de oliva:1:9.05|Pan de molde:1:1.97|Plátanos:1:2.27|Leche:3:1.11|Agua mineral:2:0.69
+C5427,Trébol,Sevilla,07/10/2025 10:30,Manzanas:2:2.75|Aceite de oliva:1:10.69|Huevos:1:3.17
+C2131,Levante,Málaga,07/10/2025 11:06,Manzanas:2:2.60|Detergente:3:10.53|Aceite de oliva:1:9.05|Jamón cocido:2:3.07|Papel higiénico:1:5.02
+C9701,Girasol,Almería,07/10/2025 19:14,Chocolate:2:1.55|Yogur natural:1:1.34|Leche:3:0.90|Macarrones:1:1.00|Pechuga de pollo:2:5.47
+C6035,Marisma,Cádiz,07/10/2025 19:25,Aceite de oliva:1:7.21|Pan de molde:2:1.68|Garbanzos:1:1.31|Arroz:1:1.27|Agua mineral:3:0.62
+C2282,Trébol,Málaga,07/10/2025 19:35,Aceite de oliva:4:10.69|Queso curado:3:7.62
+C2875,Levante,Almería,07/10/2025 20:06,Jamón cocido:2:3.07|Agua mineral:3:0.69|Pan de molde:2:1.97|Plátanos:4:2.27
+C6476,Alameda,Málaga,08/10/2025 10:08,Yogur natural:1:1.52|Manzanas:1:2.17|Zumo de naranja:2:2.38|Leche:1:0.90|Detergente:1:8.59|Huevos:2:2.58
+C4783,Trébol,Sevilla,08/10/2025 13:17,Detergente:2:10.96
+C4620,Alameda,Sevilla,08/10/2025 17:50,Plátanos:1:2.20|Arroz:1:1.31|Tomate frito:3:0.95|Manzanas:3:2.17
+C1610,Trébol,Málaga,08/10/2025 20:43,Pan de molde:1:2.19|Plátanos:4:2.43|Leche:1:1.29
+C2460,Marisma,Cádiz,09/10/2025 11:11,Pan de molde:2:1.68|Garbanzos:1:1.31
+C9252,Olivar,Córdoba,09/10/2025 13:01,Garbanzos:2:1.44|Tomate frito:3:0.89
+C5540,Levante,Granada,09/10/2025 19:15,Papel higiénico:1:5.02|Pan de molde:1:1.97|Jamón cocido:2:3.07|Aceite de oliva:2:9.05
+C8665,Marisma,Huelva,10/10/2025 10:45,Plátanos:2:1.87|Atún en lata:1:3.12|Huevos:3:2.32|Agua mineral:2:0.62|Pan de molde:1:1.68
+C2755,Girasol,Jaén,11/10/2025 20:07,Chocolate:1:1.55|Zumo de naranja:1:1.94|Agua mineral:1:0.59|Macarrones:1:1.00
+C7131,Girasol,Sevilla,11/10/2025 21:25,Agua mineral:2:0.59|Huevos:2:2.25|Macarrones:1:1.00|Atún en lata:1:2.89|Galletas:1:1.73|Leche:1:0.90
+C6120,Alameda,Málaga,12/10/2025 10:02,Leche:2:0.90|Plátanos:2:2.20|Agua mineral:2:0.62
+C8889,Marisma,Cádiz,12/10/2025 11:00,Zumo de naranja:2:2.06|Pan de molde:1:1.68|Leche:2:0.93|Agua mineral:3:0.62|Café molido:2:3.53|Jamón cocido:1:2.66
+C4783,Alameda,Huelva,12/10/2025 11:15,Huevos:1:2.58|Macarrones:3:1.15|Tomate frito:3:0.95|Salmón:1:9.96
+C5686,Girasol,Jaén,12/10/2025 12:00,Plátanos:1:1.75|Tomate frito:4:0.73|Macarrones:2:1.00
+C1329,Alameda,Cádiz,12/10/2025 14:35,Salmón:2:9.96|Zumo de naranja:1:2.38|Papel higiénico:3:4.39
+C4122,Girasol,Almería,12/10/2025 16:31,Agua mineral:1:0.59|Leche:1:0.90|Macarrones:2:1.00
+C5728,Levante,Almería,13/10/2025 11:26,Manzanas:1:2.60|Leche:2:1.11|Tomate frito:2:1.04
+C5576,Levante,Almería,13/10/2025 11:38,Galletas:2:2.16|Plátanos:1:2.27|Papel higiénico:3:5.02|Aceite de oliva:3:9.05|Macarrones:1:1.34
+C1900,Alameda,Huelva,13/10/2025 17:27,Macarrones:1:1.15|Leche:1:0.90|Pechuga de pollo:2:6.15|Aceite de oliva:1:8.86
+C4516,Levante,Granada,13/10/2025 19:51,Tomate frito:1:1.04|Queso curado:2:6.50|Manzanas:1:2.60|Macarrones:2:1.34|Aceite de oliva:2:9.05
+C1441,Levante,Almería,14/10/2025 13:58,Agua mineral:1:0.69|Macarrones:2:1.34|Jamón cocido:2:3.07|Atún en lata:2:3.64
+C6996,Alameda,Granada,14/10/2025 14:36,Tomate frito:2:0.95|Atún en lata:1:3.35|Pechuga de pollo:1:6.15
+C1411,Marisma,Huelva,14/10/2025 17:41,Atún en lata:2:3.12|Arroz:2:1.27
+C1994,Girasol,Córdoba,14/10/2025 21:53,Huevos:1:2.25
+C9386,Alameda,Huelva,15/10/2025 19:23,Pechuga de pollo:2:6.15|Jamón cocido:1:2.67|Plátanos:1:2.20|Zumo de naranja:1:2.38
+C8390,Levante,Almería,15/10/2025 19:25,Macarrones:1:1.34|Pan de molde:1:1.97|Manzanas:2:2.60
+C9202,Levante,Almería,16/10/2025 09:10,Queso curado:3:6.50|Zumo de naranja:3:2.55|Macarrones:2:1.34|Manzanas:2:2.60
+C2131,Marisma,Sevilla,16/10/2025 09:13,Arroz:3:1.27|Agua mineral:1:0.62|Gazpacho:2:2.60|Garbanzos:1:1.31|Jamón cocido:1:2.66|Yogur natural:1:1.53
+C2059,Alameda,Málaga,16/10/2025 10:32,Atún en lata:3:3.35|Arroz:2:1.31|Agua mineral:1:0.62
+C3278,Alameda,Huelva,16/10/2025 12:00,Leche:3:0.90|Papel higiénico:2:4.39
+C3953,Trébol,Sevilla,16/10/2025 13:11,Salmón:2:12.88|Jamón cocido:1:3.65|Huevos:2:3.17
+C7397,Alameda,Cádiz,16/10/2025 17:22,Leche:1:0.90|Huevos:2:2.58|Jamón cocido:2:2.67|Agua mineral:1:0.62|Arroz:3:1.31|Pechuga de pollo:1:6.15
+C6410,Girasol,Sevilla,16/10/2025 20:09,Huevos:3:2.25|Papel higiénico:1:3.95|Atún en lata:1:2.89|Galletas:4:1.73
+C3181,Alameda,Huelva,16/10/2025 20:46,Pan de molde:1:1.62|Zumo de naranja:1:2.38|Agua mineral:2:0.62
+C2564,Girasol,Almería,17/10/2025 21:43,Yogur natural:3:1.34|Agua mineral:3:0.59|Galletas:1:1.73|Macarrones:1:1.00
+C5599,Levante,Almería,18/10/2025 12:21,Leche:1:1.11|Plátanos:4:2.27|Salmón:1:11.60
+C6460,Girasol,Sevilla,18/10/2025 12:26,Pechuga de pollo:1:5.47|Agua mineral:1:0.59|Macarrones:1:1.00
+C8207,Levante,Málaga,18/10/2025 14:38,Leche:4:1.11|Jamón cocido:2:3.07|Macarrones:1:1.34|Atún en lata:1:3.64|Papel higiénico:3:5.02|Tomate frito:1:1.04
+C4497,Trébol,Málaga,18/10/2025 15:29,Jamón cocido:3:3.65|Leche:1:1.29|Salmón:1:12.88|Manzanas:2:2.75|Pan de molde:1:2.19|Pechuga de pollo:4:7.85
+C4408,Levante,Málaga,18/10/2025 20:12,Leche:3:1.11
+C1183,Girasol,Sevilla,20/10/2025 11:15,Pechuga de pollo:3:5.47|Leche:2:0.90|Galletas:1:1.73|Atún en lata:1:2.89|Zumo de naranja:1:1.94|Agua mineral:6:0.59
+C2700,Alameda,Granada,20/10/2025 11:37,Huevos:4:2.58|Jamón cocido:1:2.67|Leche:2:0.90|Café molido:2:3.68|Tomate frito:1:0.95
+C3200,Girasol,Córdoba,20/10/2025 12:10,Aceite de oliva:1:7.48|Atún en lata:1:2.89|Huevos:2:2.25|Plátanos:3:1.75
+C7301,Marisma,Huelva,20/10/2025 12:36,Arroz:2:1.27
+C1518,Marisma,Sevilla,20/10/2025 13:28,Yogur natural:3:1.53|Agua mineral:3:0.62|Café molido:1:3.53
+C3181,Trébol,Sevilla,20/10/2025 19:49,Manzanas:4:2.75|Pan de molde:3:2.19|Huevos:2:3.17|Chocolate:2:2.30
+C4258,Olivar,Córdoba,21/10/2025 10:19,Gazpacho:2:3.07|Pechuga de pollo:1:6.30
+C7387,Olivar,Jaén,21/10/2025 10:55,Pan de molde:1:1.94|Macarrones:1:1.17
+C9541,Olivar,Jaén,21/10/2025 12:00,Manzanas:2:2.32|Arroz:2:1.30|Leche:6:1.01|Huevos:2:2.83
+C4702,Girasol,Sevilla,21/10/2025 15:09,Aceite de oliva:1:7.48|Arroz:3:1.20
+C1994,Trébol,Sevilla,21/10/2025 17:58,Pizza congelada:1:3.98|Pechuga de pollo:2:7.85|Manzanas:1:2.75|Aceite de oliva:3:10.69|Café molido:1:4.44|Pan de molde:1:2.19
+C4497,Olivar,Jaén,24/10/2025 11:36,Chocolate:1:1.83|Manzanas:4:2.32|Macarrones:3:1.17|Aceite de oliva:1:8.59|Café molido:1:3.89
+C8976,Alameda,Málaga,24/10/2025 11:47,Chocolate:1:1.75|Jamón cocido:1:2.67|Yogur natural:2:1.52|Café molido:1:3.68|Leche:2:0.90
+C4683,Olivar,Granada,24/10/2025 15:17,Arroz:3:1.30|Garbanzos:2:1.44|Pizza congelada:2:3.52
+C9890,Marisma,Sevilla,24/10/2025 17:12,Leche:6:0.93|Agua mineral:1:0.62|Plátanos:3:1.87
+C7265,Alameda,Cádiz,24/10/2025 21:25,Huevos:6:2.58|Zumo de naranja:1:2.38|Manzanas:2:2.17|Plátanos:1:2.20
+C2186,Levante,Almería,25/10/2025 11:55,Aceite de oliva:1:9.05|Galletas:1:2.16|Leche:2:1.11|Agua mineral:1:0.69|Tomate frito:2:1.04|Jamón cocido:2:3.07
+C1772,Marisma,Cádiz,25/10/2025 15:22,Arroz:2:1.27|Atún en lata:1:3.12|Pan de molde:1:1.68
+C3200,Alameda,Málaga,25/10/2025 16:04,Pan de molde:4:1.62|Arroz:3:1.31|Leche:1:0.90
+C3128,Levante,Granada,25/10/2025 17:09,Plátanos:1:2.27|Pan de molde:1:1.97|Leche:2:1.11
+C9056,Girasol,Sevilla,25/10/2025 17:33,Atún en lata:2:2.89|Papel higiénico:1:3.95|Pizza congelada:1:2.71|Arroz:2:1.20
+C2365,Alameda,Cádiz,25/10/2025 18:28,Leche:1:0.90|Papel higiénico:2:4.39|Salmón:2:9.96
+C8665,Levante,Almería,25/10/2025 19:09,Leche:3:1.11|Jamón cocido:2:3.07|Macarrones:1:1.34|Plátanos:1:2.27
+C3953,Marisma,Huelva,25/10/2025 19:23,Pan de molde:1:1.68|Jamón cocido:2:2.66|Agua mineral:4:0.62|Yogur natural:4:1.53|Plátanos:3:1.87|Leche:1:0.93
+C3128,Marisma,Sevilla,25/10/2025 20:29,Huevos:1:2.32|Plátanos:2:1.87|Pizza congelada:1:2.90|Pan de molde:1:1.68|Jamón cocido:3:2.66|Atún en lata:3:3.12
+C3029,Alameda,Huelva,25/10/2025 20:56,Tomate frito:2:0.95|Aceite de oliva:3:8.86|Jamón cocido:1:2.67|Huevos:1:2.58
+C7086,Alameda,Sevilla,25/10/2025 20:59,Leche:2:0.90|Manzanas:2:2.17|Plátanos:2:2.20
+C2460,Olivar,Córdoba,26/10/2025 10:50,Agua mineral:3:0.65|Pizza congelada:1:3.52|Manzanas:1:2.32|Yogur natural:1:1.61|Chocolate:1:1.83|Pechuga de pollo:2:6.30
+C3286,Girasol,Almería,26/10/2025 13:51,Garbanzos:2:1.13|Arroz:2:1.20|Pan de molde:3:1.58|Agua mineral:1:0.59
+C4408,Alameda,Sevilla,26/10/2025 14:50,Manzanas:2:2.17|Macarrones:2:1.15
+C5256,Marisma,Huelva,26/10/2025 17:34,Zumo de naranja:2:2.06|Pan de molde:4:1.68|Agua mineral:3:0.62|Pizza congelada:1:2.90|Huevos:3:2.32|Plátanos:6:1.87
+C5496,Trébol,Málaga,26/10/2025 17:48,Aceite de oliva:1:10.69|Pechuga de pollo:1:7.85|Huevos:2:3.17|Leche:1:1.29|Café molido:1:4.44
+C5090,Alameda,Sevilla,26/10/2025 18:31,Atún en lata:2:3.35|Leche:6:0.90|Aceite de oliva:1:8.86|Manzanas:2:2.17|Yogur natural:3:1.52
+C1595,Levante,Almería,27/10/2025 11:15,Leche:2:1.11|Zumo de naranja:2:2.55|Salmón:1:11.60|Pan de molde:1:1.97|Plátanos:1:2.27
+C1721,Olivar,Córdoba,27/10/2025 13:40,Aceite de oliva:3:8.59|Yogur natural:1:1.61
+C4115,Levante,Granada,27/10/2025 16:44,Pan de molde:2:1.97|Tomate frito:1:1.04
+C1741,Marisma,Huelva,27/10/2025 18:45,Zumo de naranja:1:2.06
+C1729,Girasol,Córdoba,27/10/2025 19:12,Leche:1:0.90|Pan de molde:3:1.58|Yogur natural:2:1.34|Macarrones:4:1.00|Galletas:1:1.73
+C6035,Alameda,Málaga,28/10/2025 11:53,Pechuga de pollo:1:6.15|Salmón:3:9.96|Macarrones:2:1.15|Café molido:1:3.68|Yogur natural:2:1.52|Plátanos:2:2.20
+C1878,Alameda,Sevilla,28/10/2025 11:55,Macarrones:1:1.15|Pechuga de pollo:1:6.15|Papel higiénico:2:4.39
+C5743,Alameda,Cádiz,28/10/2025 12:00,Plátanos:1:2.20|Tomate frito:1:0.95|Huevos:1:2.58|Leche:1:0.90|Pechuga de pollo:3:6.15
+C9541,Levante,Almería,28/10/2025 13:12,Jamón cocido:1:3.07|Papel higiénico:4:5.02|Leche:3:1.11
+C3425,Olivar,Córdoba,28/10/2025 14:27,Agua mineral:1:0.65|Pizza congelada:1:3.52|Leche:3:1.01|Macarrones:2:1.17|Queso curado:2:6.18|Aceite de oliva:1:8.59
+C8148,Marisma,Cádiz,28/10/2025 16:30,Pan de molde:2:1.68|Arroz:4:1.27|Zumo de naranja:2:2.06
+C3029,Girasol,Sevilla,28/10/2025 17:02,Pechuga de pollo:2:5.47|Pizza congelada:1:2.71|Yogur natural:3:1.34|Atún en lata:2:2.89
+C3278,Marisma,Sevilla,28/10/2025 19:17,Leche:1:0.93|Huevos:2:2.32
+C4238,Alameda,Cádiz,28/10/2025 20:10,Macarrones:1:1.15|Jamón cocido:3:2.67|Huevos:1:2.58|Pan de molde:1:1.62
+C8000,Girasol,Jaén,28/10/2025 21:49,Agua mineral:1:0.59|Leche:1:0.90|Yogur natural:1:1.34
+C2384,Girasol,Córdoba,29/10/2025 12:26,Leche:1:0.90|Arroz:3:1.20|Atún en lata:2:2.89
+C3029,Trébol,Málaga,29/10/2025 20:32,Plátanos:1:2.43
+C1994,Alameda,Granada,30/10/2025 11:01,Pan de molde:1:1.62|Agua mineral:1:0.62|Leche:1:0.90
+C5697,Alameda,Sevilla,30/10/2025 17:09,Pan de molde:1:1.62|Atún en lata:2:3.35|Leche:2:0.90|Agua mineral:4:0.62|Macarrones:3:1.15
+C8452,Alameda,Málaga,30/10/2025 17:54,Pechuga de pollo:1:6.15
+C5360,Girasol,Córdoba,30/10/2025 18:22,Huevos:1:2.25|Galletas:1:1.73
+C7387,Alameda,Sevilla,30/10/2025 18:29,Zumo de naranja:2:2.38|Huevos:3:2.58
+C4748,Alameda,Sevilla,31/10/2025 16:28,Pechuga de pollo:2:6.15|Agua mineral:2:0.62|Atún en lata:2:3.35
+C1900,Alameda,Sevilla,31/10/2025 18:39,Salmón:2:9.96|Leche:1:0.90|Zumo de naranja:2:2.38
+C3783,Alameda,Cádiz,31/10/2025 21:42,Arroz:1:1.31|Leche:6:0.90|Agua mineral:1:0.62
+C8390,Trébol,Málaga,01/11/2025 18:23,Papel higiénico:2:5.25|Pizza congelada:2:3.98|Huevos:1:3.17|Café molido:1:4.44
+C1269,Alameda,Cádiz,02/11/2025 10:40,Yogur natural:4:1.52|Pan de molde:1:1.62|Manzanas:3:2.17|Jamón cocido:2:2.67
+C9459,Girasol,Jaén,02/11/2025 13:54,Leche:2:0.90|Pechuga de pollo:1:5.47|Pan de molde:4:1.58|Papel higiénico:2:3.95
+C3584,Alameda,Málaga,02/11/2025 13:56,Pechuga de pollo:1:6.15|Huevos:1:2.58|Papel higiénico:3:4.39
+C6575,Marisma,Sevilla,02/11/2025 14:08,Agua mineral:1:0.62|Jamón cocido:2:2.66|Atún en lata:3:3.12|Huevos:1:2.32
+C8744,Levante,Málaga,02/11/2025 18:55,Leche:2:1.11|Pan de molde:2:1.97|Manzanas:1:2.60|Agua mineral:2:0.69
+C1918,Alameda,Huelva,02/11/2025 19:06,Leche:1:0.90|Agua mineral:2:0.62|Macarrones:1:1.15|Café molido:1:3.68|Tomate frito:3:0.95
+C6962,Alameda,Huelva,03/11/2025 09:50,Manzanas:1:2.17|Chocolate:1:1.75|Plátanos:1:2.20|Pechuga de pollo:1:6.15|Atún en lata:1:3.35|Arroz:1:1.31
+C4497,Alameda,Málaga,03/11/2025 11:48,Leche:3:0.90|Agua mineral:3:0.62|Aceite de oliva:4:8.86|Tomate frito:1:0.95|Pechuga de pollo:2:6.15|Chocolate:2:1.75
+C7728,Alameda,Málaga,03/11/2025 15:57,Tomate frito:4:0.95|Chocolate:2:1.75|Yogur natural:1:1.52|Huevos:2:2.58
+C3755,Girasol,Jaén,03/11/2025 16:56,Huevos:1:2.25|Arroz:3:1.20
+C2396,Trébol,Sevilla,03/11/2025 19:27,Detergente:3:10.96|Pechuga de pollo:1:7.85
+C9252,Girasol,Córdoba,04/11/2025 13:36,Agua mineral:3:0.59
+C5329,Alameda,Granada,04/11/2025 17:39,Jamón cocido:3:2.67|Leche:3:0.90|Pan de molde:2:1.62
+C2347,Girasol,Sevilla,04/11/2025 19:05,Plátanos:1:1.75|Pizza congelada:1:2.71|Pechuga de pollo:2:5.47
+C3953,Marisma,Huelva,04/11/2025 19:50,Plátanos:2:1.87|Leche:2:0.93|Pan de molde:1:1.68
+C1493,Alameda,Sevilla,05/11/2025 09:57,Tomate frito:1:0.95|Leche:1:0.90|Queso curado:1:6.06|Arroz:1:1.31
+C5245,Levante,Almería,05/11/2025 13:25,Atún en lata:2:3.64|Pan de molde:2:1.97|Gazpacho:1:2.94|Tomate frito:1:1.04|Leche:3:1.11|Galletas:1:2.16
+C3783,Olivar,Jaén,05/11/2025 13:45,Gazpacho:1:3.07|Pan de molde:4:1.94|Tomate frito:2:0.89|Leche:2:1.01|Huevos:1:2.83
+C4237,Trébol,Sevilla,05/11/2025 14:14,Jamón cocido:1:3.65|Huevos:1:3.17
+C3778,Olivar,Córdoba,05/11/2025 14:57,Leche:2:1.01|Agua mineral:1:0.65|Huevos:4:2.83
+C5685,Marisma,Sevilla,05/11/2025 19:58,Pan de molde:2:1.68|Jamón cocido:3:2.66|Huevos:1:2.32|Leche:2:0.93|Yogur natural:2:1.53
+C3029,Alameda,Málaga,06/11/2025 12:22,Pan de molde:1:1.62|Leche:2:0.90|Jamón cocido:1:2.67|Agua mineral:1:0.62|Huevos:2:2.58
+C4783,Olivar,Córdoba,06/11/2025 17:03,Arroz:2:1.30|Café molido:2:3.89|Agua mineral:1:0.65|Manzanas:1:2.32|Leche:6:1.01|Tomate frito:2:0.89
+C9654,Levante,Almería,06/11/2025 18:28,Pan de molde:2:1.97|Jamón cocido:3:3.07|Leche:1:1.11
+C6890,Olivar,Granada,06/11/2025 19:49,Agua mineral:2:0.65|Tomate frito:2:0.89|Leche:2:1.01
+C5922,Trébol,Sevilla,06/11/2025 20:14,Leche:1:1.29|Huevos:1:3.17
+C2131,Marisma,Huelva,06/11/2025 20:23,Agua mineral:1:0.62|Arroz:2:1.27|Jamón cocido:1:2.66|Leche:1:0.93
+C3507,Trébol,Málaga,06/11/2025 20:25,Jamón cocido:1:3.65|Plátanos:4:2.43|Pan de molde:2:2.19|Huevos:3:3.17|Leche:2:1.29
+C2991,Olivar,Córdoba,07/11/2025 09:48,Pechuga de pollo:2:6.30|Agua mineral:2:0.65
+C5234,Olivar,Jaén,07/11/2025 21:44,Tomate frito:3:0.89|Leche:2:1.01|Huevos:1:2.83
+C1900,Alameda,Cádiz,08/11/2025 12:15,Yogur natural:2:1.52|Huevos:1:2.58
+C7014,Marisma,Sevilla,08/11/2025 18:03,Leche:1:0.93
+C6890,Marisma,Sevilla,08/11/2025 18:21,Atún en lata:3:3.12|Huevos:2:2.32
+C9252,Levante,Granada,08/11/2025 20:59,Agua mineral:1:0.69|Queso curado:1:6.50|Leche:2:1.11
+C3181,Girasol,Córdoba,09/11/2025 09:37,Plátanos:1:1.75|Zumo de naranja:2:1.94
+C8207,Olivar,Jaén,09/11/2025 11:44,Huevos:1:2.83|Yogur natural:1:1.61|Agua mineral:3:0.65|Tomate frito:1:0.89|Gazpacho:2:3.07|Pechuga de pollo:2:6.30
+C7491,Alameda,Granada,09/11/2025 11:56,Manzanas:3:2.17
+C1244,Girasol,Sevilla,09/11/2025 11:59,Zumo de naranja:2:1.94|Huevos:1:2.25|Galletas:1:1.73|Plátanos:1:1.75
+C5233,Alameda,Málaga,09/11/2025 17:20,Macarrones:1:1.15|Pechuga de pollo:1:6.15|Queso curado:1:6.06|Jamón cocido:1:2.67|Huevos:1:2.58
+C1023,Alameda,Sevilla,09/11/2025 19:48,Agua mineral:1:0.62|Tomate frito:1:0.95|Papel higiénico:1:4.39|Leche:6:0.90
+C2186,Alameda,Sevilla,09/11/2025 20:46,Leche:2:0.90|Yogur natural:1:1.52|Atún en lata:1:3.35
+C1329,Alameda,Sevilla,10/11/2025 17:23,Huevos:1:2.58
+C4716,Alameda,Huelva,11/11/2025 11:57,Papel higiénico:1:4.39|Aceite de oliva:3:8.86|Arroz:1:1.31|Plátanos:1:2.20
+C7882,Levante,Málaga,11/11/2025 13:44,Agua mineral:1:0.69|Leche:1:1.11|Salmón:1:11.60|Galletas:2:2.16
+C8483,Olivar,Jaén,11/11/2025 19:26,Leche:2:1.01|Pan de molde:1:1.94|Huevos:1:2.83|Macarrones:2:1.17|Arroz:1:1.30|Tomate frito:2:0.89
+C9056,Girasol,Córdoba,11/11/2025 19:42,Chocolate:1:1.55|Tomate frito:1:0.73|Pan de molde:1:1.58
+C6027,Alameda,Granada,11/11/2025 20:37,Yogur natural:1:1.52
+C3520,Trébol,Málaga,12/11/2025 17:41,Plátanos:2:2.43|Pizza congelada:2:3.98|Salmón:2:12.88|Leche:1:1.29|Manzanas:2:2.75
+C2186,Olivar,Jaén,12/11/2025 17:44,Leche:1:1.01|Manzanas:1:2.32|Arroz:1:1.30|Pan de molde:3:1.94|Huevos:1:2.83|Yogur natural:1:1.61
+C3386,Olivar,Córdoba,12/11/2025 18:03,Huevos:1:2.83|Agua mineral:1:0.65|Pan de molde:1:1.94|Manzanas:2:2.32|Macarrones:1:1.17
+C6539,Girasol,Córdoba,12/11/2025 19:55,Arroz:1:1.20|Pizza congelada:1:2.71|Pechuga de pollo:1:5.47|Huevos:2:2.25
+C5427,Alameda,Granada,12/11/2025 20:04,Pan de molde:1:1.62|Plátanos:1:2.20|Manzanas:4:2.17|Agua mineral:1:0.62
+C3682,Girasol,Córdoba,13/11/2025 09:12,Leche:1:0.90|Arroz:2:1.20
+C1329,Alameda,Sevilla,13/11/2025 10:21,Manzanas:1:2.17|Agua mineral:1:0.62|Tomate frito:1:0.95
+C5852,Girasol,Sevilla,13/11/2025 17:41,Macarrones:1:1.00|Leche:2:0.90|Zumo de naranja:3:1.94
+C9386,Olivar,Córdoba,13/11/2025 20:43,Arroz:2:1.30|Garbanzos:1:1.44|Huevos:3:2.83
+C8944,Levante,Granada,14/11/2025 11:34,Tomate frito:1:1.04|Leche:2:1.11|Galletas:2:2.16|Papel higiénico:2:5.02
+C8050,Alameda,Sevilla,14/11/2025 13:12,Leche:3:0.90|Plátanos:1:2.20|Chocolate:1:1.75|Agua mineral:2:0.62
+C5685,Alameda,Granada,14/11/2025 14:40,Huevos:1:2.58|Pan de molde:2:1.62|Detergente:2:8.59
+C2991,Olivar,Córdoba,14/11/2025 17:41,Pan de molde:2:1.94|Leche:2:1.01|Agua mineral:1:0.65|Gazpacho:1:3.07
+C9459,Marisma,Huelva,14/11/2025 18:41,Arroz:2:1.27
+C8889,Trébol,Málaga,15/11/2025 14:38,Leche:1:1.29|Salmón:1:12.88
+C7900,Alameda,Málaga,15/11/2025 18:29,Papel higiénico:1:4.39|Huevos:1:2.58|Jamón cocido:1:2.67|Manzanas:2:2.17|Leche:1:0.90|Arroz:3:1.31
+C2301,Girasol,Almería,15/11/2025 19:32,Papel higiénico:1:3.95|Leche:1:0.90
+C3029,Olivar,Jaén,15/11/2025 20:48,Yogur natural:3:1.61|Huevos:1:2.83
+C1772,Alameda,Málaga,16/11/2025 10:51,Plátanos:1:2.20|Huevos:1:2.58|Leche:2:0.90
+C1564,Girasol,Jaén,16/11/2025 18:25,Leche:3:0.90|Macarrones:1:1.00|Galletas:2:1.73
+C6120,Trébol,Sevilla,16/11/2025 19:50,Pechuga de pollo:3:7.85|Pan de molde:1:2.19|Huevos:1:3.17
+C4702,Alameda,Málaga,16/11/2025 20:05,Atún en lata:3:3.35|Leche:2:0.90|Pan de molde:1:1.62
+C9701,Levante,Granada,17/11/2025 13:55,Plátanos:2:2.27|Macarrones:1:1.34|Agua mineral:3:0.69|Leche:1:1.11|Galletas:2:2.16|Pan de molde:1:1.97
+C4716,Olivar,Córdoba,17/11/2025 19:37,Café molido:1:3.89|Pan de molde:4:1.94|Leche:1:1.01|Manzanas:4:2.32
+C3584,Alameda,Málaga,17/11/2025 19:38,Arroz:2:1.31|Pan de molde:1:1.62|Manzanas:1:2.17|Pechuga de pollo:1:6.15|Leche:1:0.90
+C7086,Olivar,Córdoba,18/11/2025 20:11,Huevos:2:2.83|Queso curado:1:6.18|Garbanzos:2:1.44|Manzanas:2:2.32
+C1030,Marisma,Cádiz,19/11/2025 12:25,Pan de molde:1:1.68|Leche:1:0.93|Arroz:6:1.27|Agua mineral:6:0.62
+C9541,Marisma,Cádiz,19/11/2025 19:34,Huevos:3:2.32|Yogur natural:3:1.53|Plátanos:1:1.87|Gazpacho:2:2.60|Pan de molde:2:1.68
+C5922,Alameda,Sevilla,19/11/2025 19:48,Leche:6:0.90|Zumo de naranja:1:2.38
+C2875,Marisma,Cádiz,20/11/2025 11:26,Garbanzos:2:1.31|Plátanos:4:1.87|Leche:1:0.93
+C1918,Alameda,Sevilla,20/11/2025 12:23,Papel higiénico:1:4.39|Manzanas:3:2.17|Macarrones:1:1.15|Huevos:1:2.58|Chocolate:3:1.75
+C5697,Levante,Granada,20/11/2025 12:35,Macarrones:1:1.34|Manzanas:4:2.60|Galletas:4:2.16|Tomate frito:1:1.04
+C1183,Alameda,Granada,20/11/2025 13:41,Yogur natural:2:1.52|Manzanas:2:2.17|Agua mineral:2:0.62|Jamón cocido:1:2.67|Salmón:3:9.96
+C6027,Trébol,Sevilla,20/11/2025 14:08,Detergente:2:10.96|Pan de molde:2:2.19|Huevos:4:3.17
+C9541,Girasol,Almería,20/11/2025 20:35,Plátanos:2:1.75|Pan de molde:1:1.58|Galletas:3:1.73|Aceite de oliva:1:7.48
+C2059,Olivar,Granada,21/11/2025 11:39,Leche:2:1.01|Queso curado:1:6.18
+C7387,Alameda,Málaga,21/11/2025 12:42,Macarrones:1:1.15|Atún en lata:4:3.35|Plátanos:3:2.20
+C4702,Girasol,Sevilla,21/11/2025 17:44,Huevos:1:2.25|Macarrones:1:1.00|Agua mineral:1:0.59|Garbanzos:2:1.13|Plátanos:1:1.75|Arroz:1:1.20
+C1918,Girasol,Almería,21/11/2025 19:44,Zumo de naranja:2:1.94|Leche:1:0.90|Tomate frito:1:0.73
+C5852,Girasol,Sevilla,21/11/2025 19:46,Tomate frito:2:0.73
+C6441,Alameda,Granada,21/11/2025 20:56,Arroz:1:1.31|Huevos:2:2.58|Yogur natural:1:1.52
+C1610,Alameda,Málaga,22/11/2025 10:12,Aceite de oliva:3:8.86|Atún en lata:1:3.35|Tomate frito:1:0.95
+C1183,Alameda,Huelva,22/11/2025 10:48,Leche:1:0.90
+C8084,Levante,Granada,22/11/2025 11:49,Gazpacho:2:2.94|Leche:1:1.11|Agua mineral:3:0.69|Aceite de oliva:2:9.05
+C5490,Alameda,Huelva,22/11/2025 13:32,Plátanos:6:2.20|Manzanas:1:2.17|Agua mineral:1:0.62
+C3118,Levante,Almería,22/11/2025 14:17,Plátanos:1:2.27|Agua mineral:6:0.69|Leche:1:1.11|Atún en lata:2:3.64
+C8976,Girasol,Sevilla,22/11/2025 18:40,Tomate frito:2:0.73
+C1918,Alameda,Granada,23/11/2025 11:20,Jamón cocido:1:2.67|Salmón:2:9.96|Tomate frito:1:0.95|Plátanos:1:2.20|Arroz:2:1.31
+C1149,Marisma,Huelva,23/11/2025 12:33,Aceite de oliva:2:7.21|Yogur natural:4:1.53|Jamón cocido:1:2.66|Gazpacho:3:2.60|Plátanos:1:1.87|Leche:1:0.93
+C5360,Marisma,Cádiz,23/11/2025 13:50,Plátanos:2:1.87|Huevos:2:2.32
+C4171,Trébol,Málaga,23/11/2025 14:42,Jamón cocido:2:3.65|Pan de molde:2:2.19
+C6168,Alameda,Huelva,23/11/2025 19:46,Manzanas:4:2.17|Macarrones:1:1.15|Tomate frito:1:0.95
+C8976,Marisma,Cádiz,24/11/2025 13:06,Jamón cocido:4:2.66
+C8944,Marisma,Cádiz,24/11/2025 13:46,Pan de molde:2:1.68|Garbanzos:1:1.31|Arroz:3:1.27|Gazpacho:1:2.60
+C8765,Girasol,Almería,24/11/2025 15:29,Tomate frito:6:0.73|Atún en lata:2:2.89|Pizza congelada:2:2.71|Pechuga de pollo:1:5.47
+C4768,Girasol,Jaén,25/11/2025 11:13,Papel higiénico:1:3.95|Chocolate:1:1.55|Tomate frito:2:0.73|Garbanzos:2:1.13|Huevos:2:2.25|Leche:1:0.90
+C1590,Trébol,Málaga,25/11/2025 12:07,Pan de molde:1:2.19
+C2347,Levante,Málaga,25/11/2025 12:53,Jamón cocido:4:3.07|Gazpacho:2:2.94|Zumo de naranja:2:2.55|Atún en lata:4:3.64
+C5923,Olivar,Granada,25/11/2025 14:39,Leche:6:1.01
+C3515,Alameda,Granada,25/11/2025 15:03,Yogur natural:3:1.52|Tomate frito:1:0.95|Detergente:2:8.59|Aceite de oliva:2:8.86|Queso curado:3:6.06
+C4716,Girasol,Sevilla,25/11/2025 20:03,Yogur natural:4:1.34|Tomate frito:1:0.73|Huevos:2:2.25|Leche:1:0.90
+C8665,Girasol,Sevilla,26/11/2025 17:25,Yogur natural:2:1.34|Pan de molde:1:1.58|Arroz:1:1.20|Huevos:1:2.25
+C5265,Alameda,Sevilla,26/11/2025 18:20,Yogur natural:1:1.52|Macarrones:1:1.15|Arroz:1:1.31|Plátanos:2:2.20
+C1994,Alameda,Málaga,26/11/2025 19:32,Huevos:2:2.58|Zumo de naranja:1:2.38|Pan de molde:1:1.62|Leche:2:0.90
+C2365,Marisma,Sevilla,27/11/2025 19:19,Plátanos:4:1.87|Huevos:6:2.32|Garbanzos:1:1.31
+C2347,Olivar,Jaén,27/11/2025 20:30,Tomate frito:3:0.89|Huevos:2:2.83|Leche:2:1.01|Pizza congelada:1:3.52
+C2384,Marisma,Cádiz,27/11/2025 20:43,Plátanos:1:1.87|Leche:3:0.93
+C2963,Marisma,Sevilla,28/11/2025 11:31,Atún en lata:3:3.12|Yogur natural:1:1.53|Leche:1:0.93|Agua mineral:6:0.62|Arroz:2:1.27
+C6476,Marisma,Huelva,28/11/2025 18:05,Aceite de oliva:3:7.21|Leche:1:0.93
+C3908,Alameda,Sevilla,28/11/2025 20:14,Zumo de naranja:1:2.38|Café molido:3:3.68|Leche:1:0.90
+C3749,Girasol,Jaén,28/11/2025 20:33,Leche:1:0.90|Huevos:1:2.25|Tomate frito:1:0.73
+C1878,Girasol,Almería,29/11/2025 10:07,Leche:2:0.90
+C5090,Alameda,Huelva,29/11/2025 10:37,Tomate frito:3:0.95|Plátanos:3:2.20|Leche:2:0.90|Aceite de oliva:1:8.86|Arroz:1:1.31|Huevos:3:2.58
+C5852,Alameda,Sevilla,29/11/2025 12:24,Pechuga de pollo:1:6.15|Leche:2:0.90|Manzanas:4:2.17|Pan de molde:1:1.62
+C5090,Marisma,Huelva,29/11/2025 13:22,Pan de molde:2:1.68|Plátanos:6:1.87
+C5360,Girasol,Córdoba,29/11/2025 19:08,Yogur natural:1:1.34|Leche:2:0.90
+C4497,Marisma,Cádiz,29/11/2025 19:39,Agua mineral:1:0.62|Gazpacho:2:2.60|Arroz:2:1.27|Huevos:1:2.32
+C2926,Alameda,Cádiz,29/11/2025 20:46,Leche:2:0.90
+C5490,Girasol,Almería,29/11/2025 20:57,Galletas:2:1.73|Yogur natural:1:1.34
+C6890,Marisma,Huelva,29/11/2025 21:05,Pan de molde:3:1.68|Agua mineral:2:0.62|Huevos:2:2.32|Zumo de naranja:1:2.06
+C8260,Alameda,Cádiz,30/11/2025 10:03,Queso curado:1:6.06|Manzanas:2:2.17
+C1772,Girasol,Sevilla,30/11/2025 20:31,Huevos:1:2.25|Agua mineral:2:0.59|Pechuga de pollo:1:5.47|Yogur natural:2:1.34|Zumo de naranja:1:1.94
+C1712,Alameda,Sevilla,01/12/2025 10:48,Arroz:6:1.31|Jamón cocido:1:2.67|Tomate frito:3:0.95|Agua mineral:1:0.62|Macarrones:1:1.15
+C1160,Levante,Málaga,01/12/2025 16:30,Galletas:1:2.16|Tomate frito:2:1.04|Plátanos:3:2.27|Aceite de oliva:1:9.05|Agua mineral:2:0.69|Pan de molde:1:1.97
+C3181,Marisma,Huelva,01/12/2025 19:18,Agua mineral:2:0.62
+C1023,Girasol,Almería,02/12/2025 09:37,Zumo de naranja:1:1.94|Agua mineral:1:0.59|Aceite de oliva:2:7.48
+C4965,Olivar,Jaén,02/12/2025 09:56,Huevos:2:2.83|Pechuga de pollo:2:6.30|Macarrones:3:1.17
+C2700,Alameda,Cádiz,02/12/2025 19:07,Huevos:1:2.58|Pan de molde:1:1.62|Agua mineral:3:0.62
+C5496,Alameda,Cádiz,03/12/2025 11:37,Jamón cocido:2:2.67|Huevos:2:2.58|Papel higiénico:2:4.39|Leche:1:0.90
+C9442,Alameda,Málaga,03/12/2025 16:19,Pan de molde:4:1.62|Macarrones:1:1.15|Leche:3:0.90|Café molido:1:3.68|Pechuga de pollo:3:6.15|Yogur natural:1:1.52
+C8483,Trébol,Málaga,03/12/2025 19:51,Huevos:1:3.17|Salmón:2:12.88
+C5233,Alameda,Sevilla,03/12/2025 20:58,Leche:2:0.90
+C5686,Girasol,Córdoba,03/12/2025 21:02,Agua mineral:1:0.59
+C2186,Girasol,Almería,04/12/2025 12:16,Zumo de naranja:2:1.94|Papel higiénico:3:3.95
+C6168,Alameda,Málaga,04/12/2025 18:58,Pan de molde:2:1.62|Leche:6:0.90|Plátanos:1:2.20|Yogur natural:3:1.52|Huevos:1:2.58
+C1729,Alameda,Cádiz,04/12/2025 20:36,Yogur natural:2:1.52|Zumo de naranja:1:2.38|Atún en lata:1:3.35|Huevos:1:2.58
+C5933,Alameda,Málaga,04/12/2025 21:00,Agua mineral:1:0.62|Yogur natural:2:1.52|Leche:1:0.90
+C7882,Girasol,Almería,05/12/2025 11:02,Agua mineral:1:0.59|Pizza congelada:1:2.71|Tomate frito:1:0.73|Huevos:1:2.25
+C7900,Alameda,Sevilla,05/12/2025 11:16,Chocolate:2:1.75|Atún en lata:2:3.35
+C1772,Marisma,Sevilla,05/12/2025 13:59,Atún en lata:1:3.12|Huevos:2:2.32|Yogur natural:2:1.53
+C2103,Alameda,Cádiz,05/12/2025 15:35,Jamón cocido:3:2.67|Papel higiénico:1:4.39|Leche:1:0.90
+C4238,Girasol,Jaén,06/12/2025 12:32,Arroz:2:1.20|Leche:4:0.90
+C2391,Alameda,Málaga,07/12/2025 12:46,Jamón cocido:1:2.67
+C3778,Girasol,Sevilla,07/12/2025 13:05,Huevos:1:2.25|Leche:1:0.90|Tomate frito:3:0.73|Macarrones:2:1.00|Yogur natural:1:1.34
+C9701,Girasol,Sevilla,07/12/2025 13:35,Pan de molde:2:1.58|Galletas:1:1.73|Yogur natural:1:1.34|Huevos:1:2.25|Macarrones:1:1.00|Papel higiénico:2:3.95
+C2045,Marisma,Cádiz,07/12/2025 17:58,Aceite de oliva:1:7.21|Pan de molde:2:1.68|Agua mineral:6:0.62|Jamón cocido:2:2.66|Atún en lata:2:3.12
+C2347,Marisma,Huelva,07/12/2025 18:27,Agua mineral:1:0.62|Pizza congelada:1:2.90
+C7086,Olivar,Granada,07/12/2025 19:54,Leche:1:1.01|Pan de molde:1:1.94|Pizza congelada:1:3.52|Arroz:4:1.30
+C5427,Girasol,Córdoba,08/12/2025 09:20,Galletas:2:1.73|Garbanzos:2:1.13|Aceite de oliva:1:7.48|Agua mineral:3:0.59
+C8483,Alameda,Huelva,08/12/2025 10:52,Café molido:1:3.68
+C6460,Girasol,Córdoba,08/12/2025 11:40,Tomate frito:3:0.73
+C2365,Marisma,Sevilla,08/12/2025 18:19,Leche:3:0.93|Yogur natural:1:1.53|Aceite de oliva:3:7.21
+C3515,Girasol,Jaén,08/12/2025 19:45,Tomate frito:3:0.73|Huevos:1:2.25|Leche:2:0.90
+C7728,Girasol,Jaén,09/12/2025 10:24,Macarrones:2:1.00
+C1595,Alameda,Málaga,09/12/2025 11:11,Huevos:2:2.58|Papel higiénico:3:4.39|Manzanas:1:2.17
+C5449,Levante,Granada,09/12/2025 12:04,Leche:2:1.11|Tomate frito:2:1.04
+C9678,Marisma,Sevilla,09/12/2025 20:03,Pan de molde:1:1.68|Leche:3:0.93|Arroz:2:1.27|Huevos:1:2.32
+C6786,Alameda,Huelva,09/12/2025 20:27,Papel higiénico:1:4.39|Leche:6:0.90|Huevos:3:2.58
+C3755,Trébol,Málaga,10/12/2025 11:15,Pan de molde:1:2.19|Plátanos:1:2.43|Huevos:3:3.17|Manzanas:2:2.75|Papel higiénico:2:5.25
+C6199,Girasol,Almería,10/12/2025 12:03,Huevos:3:2.25
+C7387,Marisma,Cádiz,10/12/2025 14:23,Jamón cocido:3:2.66|Aceite de oliva:1:7.21|Atún en lata:1:3.12|Yogur natural:1:1.53
+C2186,Alameda,Málaga,10/12/2025 16:49,Huevos:1:2.58|Leche:1:0.90|Tomate frito:2:0.95|Manzanas:1:2.17
+C4115,Olivar,Jaén,11/12/2025 11:35,Pan de molde:3:1.94|Café molido:1:3.89
+C1269,Levante,Málaga,11/12/2025 18:51,Gazpacho:2:2.94|Macarrones:2:1.34|Salmón:2:11.60|Galletas:3:2.16|Manzanas:1:2.60
+C5490,Girasol,Sevilla,11/12/2025 20:19,Leche:2:0.90|Chocolate:1:1.55|Macarrones:1:1.00|Huevos:1:2.25|Zumo de naranja:2:1.94|Yogur natural:4:1.34
+C5086,Girasol,Córdoba,12/12/2025 09:07,Yogur natural:1:1.34|Atún en lata:1:2.89|Tomate frito:2:0.73|Pechuga de pollo:1:5.47|Pan de molde:1:1.58
+C1994,Alameda,Granada,12/12/2025 10:38,Pan de molde:2:1.62|Huevos:2:2.58|Leche:1:0.90|Manzanas:2:2.17
+C4620,Trébol,Málaga,12/12/2025 11:13,Huevos:2:3.17|Pan de molde:1:2.19|Leche:1:1.29|Salmón:2:12.88|Plátanos:1:2.43
+C8889,Girasol,Almería,12/12/2025 11:47,Macarrones:1:1.00|Arroz:2:1.20|Aceite de oliva:1:7.48|Leche:6:0.90
+C1329,Marisma,Huelva,12/12/2025 17:35,Arroz:1:1.27|Jamón cocido:3:2.66
+C3243,Levante,Almería,12/12/2025 19:17,Papel higiénico:2:5.02|Plátanos:1:2.27
+C2835,Marisma,Sevilla,12/12/2025 21:57,Aceite de oliva:1:7.21|Plátanos:3:1.87|Zumo de naranja:4:2.06|Jamón cocido:4:2.66
+C7786,Alameda,Cádiz,13/12/2025 14:02,Huevos:2:2.58
+C4238,Alameda,Málaga,13/12/2025 18:25,Agua mineral:1:0.62|Plátanos:1:2.20
+C6476,Levante,Almería,13/12/2025 21:00,Pan de molde:3:1.97|Salmón:2:11.60|Papel higiénico:1:5.02|Agua mineral:1:0.69
+C5607,Alameda,Sevilla,14/12/2025 15:49,Tomate frito:1:0.95|Leche:6:0.90|Plátanos:3:2.20|Yogur natural:1:1.52
+C3497,Olivar,Córdoba,14/12/2025 17:35,Café molido:2:3.89|Yogur natural:2:1.61|Manzanas:1:2.32
+C7701,Levante,Almería,14/12/2025 18:59,Aceite de oliva:2:9.05|Manzanas:2:2.60|Tomate frito:1:1.04|Jamón cocido:2:3.07|Zumo de naranja:2:2.55|Plátanos:2:2.27
+C7728,Olivar,Jaén,14/12/2025 19:43,Gazpacho:3:3.07|Macarrones:1:1.17|Huevos:2:2.83|Arroz:3:1.30
+C8786,Levante,Granada,15/12/2025 13:21,Plátanos:1:2.27|Tomate frito:1:1.04|Agua mineral:2:0.69|Galletas:1:2.16|Leche:2:1.11
+C5496,Girasol,Córdoba,15/12/2025 17:51,Agua mineral:2:0.59|Tomate frito:2:0.73
+C6199,Alameda,Sevilla,15/12/2025 19:41,Detergente:1:8.59|Yogur natural:1:1.52|Huevos:2:2.58|Agua mineral:1:0.62
+C1739,Marisma,Cádiz,15/12/2025 19:49,Agua mineral:1:0.62|Pan de molde:3:1.68
+C3515,Levante,Almería,15/12/2025 20:36,Manzanas:3:2.60|Atún en lata:1:3.64|Macarrones:1:1.34|Tomate frito:2:1.04
+C8665,Levante,Granada,16/12/2025 14:50,Aceite de oliva:4:9.05|Agua mineral:1:0.69|Atún en lata:2:3.64|Plátanos:2:2.27|Leche:3:1.11
+C1739,Alameda,Huelva,16/12/2025 18:05,Plátanos:1:2.20|Chocolate:1:1.75|Papel higiénico:1:4.39
+C5090,Girasol,Córdoba,16/12/2025 18:24,Agua mineral:1:0.59|Pan de molde:1:1.58|Galletas:4:1.73|Huevos:2:2.25|Garbanzos:2:1.13
+C7556,Alameda,Huelva,16/12/2025 19:33,Manzanas:2:2.17|Leche:1:0.90|Plátanos:4:2.20
+C3975,Trébol,Sevilla,16/12/2025 21:07,Plátanos:1:2.43|Café molido:1:4.44|Pechuga de pollo:1:7.85
+C3128,Alameda,Granada,17/12/2025 12:54,Leche:1:0.90|Pan de molde:1:1.62|Tomate frito:1:0.95
+C3228,Alameda,Granada,17/12/2025 15:44,Manzanas:2:2.17|Tomate frito:1:0.95|Pan de molde:1:1.62
+C5697,Girasol,Jaén,17/12/2025 18:58,Pan de molde:1:1.58|Leche:3:0.90|Pechuga de pollo:2:5.47|Macarrones:3:1.00
+C3029,Girasol,Córdoba,17/12/2025 20:56,Huevos:1:2.25|Pan de molde:1:1.58
+C3953,Alameda,Granada,18/12/2025 10:36,Pan de molde:1:1.62|Agua mineral:2:0.62|Yogur natural:4:1.52|Leche:2:0.90|Zumo de naranja:2:2.38|Queso curado:2:6.06
+C1929,Trébol,Málaga,18/12/2025 12:42,Leche:2:1.29
+C9202,Trébol,Málaga,18/12/2025 12:49,Aceite de oliva:3:10.69|Chocolate:1:2.30|Huevos:1:3.17|Jamón cocido:2:3.65
+C6654,Alameda,Granada,18/12/2025 15:39,Papel higiénico:3:4.39|Huevos:3:2.58
+C6943,Alameda,Cádiz,18/12/2025 21:28,Plátanos:2:2.20|Yogur natural:1:1.52|Agua mineral:1:0.62
+C2958,Marisma,Sevilla,19/12/2025 09:01,Arroz:4:1.27|Pan de molde:1:1.68|Agua mineral:2:0.62|Plátanos:1:1.87|Aceite de oliva:1:7.21|Atún en lata:1:3.12
+C6575,Levante,Málaga,19/12/2025 09:35,Leche:1:1.11|Agua mineral:2:0.69
+C2880,Olivar,Granada,19/12/2025 15:47,Leche:1:1.01|Huevos:3:2.83|Tomate frito:4:0.89|Pechuga de pollo:2:6.30
+C8487,Girasol,Jaén,19/12/2025 17:30,Pechuga de pollo:1:5.47|Zumo de naranja:1:1.94|Huevos:2:2.25
+C1329,Alameda,Sevilla,19/12/2025 18:43,Café molido:2:3.68|Chocolate:1:1.75|Arroz:1:1.31|Pechuga de pollo:1:6.15
+C2508,Marisma,Cádiz,19/12/2025 20:37,Arroz:2:1.27|Yogur natural:1:1.53|Jamón cocido:2:2.66|Plátanos:1:1.87|Huevos:2:2.32
+C3128,Girasol,Jaén,20/12/2025 11:34,Huevos:4:2.25|Yogur natural:1:1.34|Leche:1:0.90
+C5540,Marisma,Sevilla,20/12/2025 13:51,Yogur natural:1:1.53|Agua mineral:2:0.62|Atún en lata:1:3.12
+C8786,Trébol,Sevilla,20/12/2025 14:38,Pan de molde:2:2.19|Detergente:2:10.96|Jamón cocido:2:3.65|Café molido:1:4.44|Leche:3:1.29|Chocolate:1:2.30
+C2958,Girasol,Jaén,20/12/2025 18:29,Macarrones:1:1.00|Pan de molde:1:1.58|Galletas:4:1.73|Atún en lata:2:2.89
+C5557,Olivar,Jaén,20/12/2025 20:00,Pechuga de pollo:2:6.30|Agua mineral:2:0.65|Arroz:1:1.30
+C3948,Marisma,Huelva,21/12/2025 14:21,Agua mineral:1:0.62|Leche:1:0.93|Café molido:1:3.53|Aceite de oliva:1:7.21
+C2880,Olivar,Córdoba,21/12/2025 19:27,Detergente:2:8.85|Pizza congelada:1:3.52|Pan de molde:1:1.94|Huevos:1:2.83
+C3228,Olivar,Córdoba,22/12/2025 15:09,Macarrones:2:1.17|Aceite de oliva:2:8.59|Manzanas:3:2.32|Pan de molde:2:1.94|Detergente:3:8.85|Leche:3:1.01
+C2818,Levante,Granada,22/12/2025 20:38,Galletas:1:2.16|Papel higiénico:1:5.02|Jamón cocido:6:3.07|Pan de molde:1:1.97
+C9678,Levante,Málaga,23/12/2025 12:55,Zumo de naranja:2:2.55|Tomate frito:1:1.04
+C4702,Alameda,Cádiz,23/12/2025 13:46,Agua mineral:1:0.62|Arroz:1:1.31
+C9678,Olivar,Córdoba,23/12/2025 13:47,Garbanzos:1:1.44|Queso curado:3:6.18|Yogur natural:3:1.61|Leche:1:1.01|Pizza congelada:4:3.52|Pechuga de pollo:1:6.30
+C2700,Girasol,Jaén,23/12/2025 14:24,Garbanzos:6:1.13|Plátanos:2:1.75|Zumo de naranja:1:1.94
+C6199,Alameda,Cádiz,23/12/2025 14:46,Leche:1:0.90|Yogur natural:1:1.52|Jamón cocido:1:2.67
+C9913,Levante,Almería,23/12/2025 18:04,Plátanos:2:2.27|Leche:1:1.11|Macarrones:1:1.34|Papel higiénico:1:5.02|Agua mineral:2:0.69|Aceite de oliva:2:9.05
+C3029,Girasol,Córdoba,23/12/2025 19:25,Leche:2:0.90|Papel higiénico:1:3.95|Tomate frito:2:0.73|Garbanzos:1:1.13
+C8967,Olivar,Jaén,23/12/2025 19:59,Pan de molde:2:1.94|Aceite de oliva:1:8.59|Pizza congelada:1:3.52|Chocolate:1:1.83|Manzanas:3:2.32|Yogur natural:3:1.61
+C7131,Trébol,Málaga,24/12/2025 09:26,Chocolate:2:2.30|Pan de molde:4:2.19|Plátanos:1:2.43|Leche:2:1.29
+C8889,Alameda,Sevilla,24/12/2025 11:17,Macarrones:2:1.15|Huevos:1:2.58|Pechuga de pollo:1:6.15|Arroz:1:1.31
+C2460,Girasol,Sevilla,24/12/2025 12:44,Leche:2:0.90|Agua mineral:1:0.59|Chocolate:3:1.55|Zumo de naranja:2:1.94|Yogur natural:2:1.34
+C9866,Marisma,Sevilla,24/12/2025 16:09,Pan de molde:4:1.68|Huevos:1:2.32|Yogur natural:1:1.53|Plátanos:2:1.87|Atún en lata:4:3.12
+C8182,Girasol,Almería,24/12/2025 17:46,Pizza congelada:1:2.71
+C5234,Girasol,Almería,24/12/2025 19:42,Aceite de oliva:1:7.48|Leche:1:0.90|Arroz:4:1.20
+C7786,Levante,Almería,25/12/2025 16:22,Plátanos:2:2.27|Manzanas:1:2.60|Pan de molde:4:1.97
+C3745,Trébol,Sevilla,26/12/2025 18:04,Detergente:4:10.96|Manzanas:2:2.75|Huevos:1:3.17|Jamón cocido:1:3.65
+C8050,Alameda,Huelva,26/12/2025 18:05,Café molido:1:3.68|Chocolate:1:1.75|Huevos:3:2.58
+C7785,Marisma,Cádiz,26/12/2025 20:17,Café molido:1:3.53|Garbanzos:1:1.31|Atún en lata:2:3.12
+C5576,Olivar,Córdoba,27/12/2025 09:37,Tomate frito:3:0.89|Arroz:2:1.30|Leche:2:1.01
+C6756,Trébol,Málaga,27/12/2025 15:33,Chocolate:1:2.30|Manzanas:4:2.75|Papel higiénico:2:5.25|Leche:1:1.29|Huevos:1:3.17|Plátanos:2:2.43
+C3682,Marisma,Huelva,27/12/2025 20:15,Yogur natural:2:1.53|Pan de molde:1:1.68
+C7795,Levante,Málaga,28/12/2025 11:39,Manzanas:3:2.60|Jamón cocido:1:3.07
+C9988,Levante,Almería,28/12/2025 14:51,Papel higiénico:3:5.02|Agua mineral:2:0.69|Aceite de oliva:1:9.05|Tomate frito:3:1.04|Macarrones:3:1.34|Leche:2:1.11
+C6996,Trébol,Málaga,28/12/2025 16:23,Huevos:3:3.17|Pan de molde:1:2.19
+C1149,Alameda,Granada,28/12/2025 17:18,Macarrones:1:1.15|Jamón cocido:1:2.67|Leche:1:0.90
+C1336,Alameda,Málaga,28/12/2025 17:21,Leche:3:0.90|Jamón cocido:1:2.67|Huevos:2:2.58
+C5686,Levante,Málaga,28/12/2025 20:27,Zumo de naranja:4:2.55|Plátanos:1:2.27|Tomate frito:2:1.04|Aceite de oliva:2:9.05|Gazpacho:1:2.94|Manzanas:2:2.60
+C1595,Girasol,Jaén,29/12/2025 12:32,Leche:2:0.90|Pizza congelada:1:2.71|Garbanzos:2:1.13|Pan de molde:4:1.58
+C6492,Olivar,Jaén,29/12/2025 13:42,Arroz:1:1.30|Huevos:1:2.83|Tomate frito:3:0.89|Queso curado:6:6.18
+C2634,Olivar,Granada,29/12/2025 17:26,Leche:2:1.01|Café molido:1:3.89|Detergente:2:8.85|Yogur natural:2:1.61|Gazpacho:4:3.07
+C6035,Olivar,Granada,29/12/2025 18:16,Huevos:1:2.83|Queso curado:3:6.18
+C8148,Marisma,Sevilla,30/12/2025 10:32,Leche:1:0.93|Arroz:3:1.27|Yogur natural:2:1.53|Agua mineral:3:0.62
